@@ -567,8 +567,7 @@ $$
 $$
 
 $$
-=
-\begin{bmatrix}
+= \begin{bmatrix}
 1\\2\\-1
 \end{bmatrix}
 +0.1(2)
