@@ -106,6 +106,15 @@ while i < len(lines):
         out.append(pre + f'![]({m.group(1)})')
         i += 1
         continue
+    m = re.match(r'<image source="([^"]+)">\s*$', s)
+    if m:   # image with a caption: <image source="…">caption</image> -> image + italic caption line
+        j = next(k for k in range(i, len(lines)) if lines[k].strip() == '</image>')
+        cap = ' '.join(x.strip() for x in lines[i + 1:j] if x.strip())
+        out.append(pre + f'![]({m.group(1)})')
+        if cap:
+            out.append(pre + f'_{inline(cap)}_')
+        i = j + 1
+        continue
     if s.startswith('<table'):
         j = next(k for k in range(i, len(lines)) if lines[k].strip() == '</table>')
         body = '\n'.join(lines[i:j + 1])
