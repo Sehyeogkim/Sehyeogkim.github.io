@@ -20,6 +20,8 @@ math: true
 | 3 | Agent, Environment, State, Observation, Action |
 | 4 | Reward와 Return의 차이 |
 | 5 | Policy란 무엇인가? |
+| 6 | Episode, Trajectory, Timestep |
+| 7 | Exploration vs. Exploitation |
 
 <div class="notion-gap" style="--gap: 1"></div>
 

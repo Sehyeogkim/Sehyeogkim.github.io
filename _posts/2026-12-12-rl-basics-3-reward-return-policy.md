@@ -18,6 +18,8 @@ math: true
 | 1 | 강화학습이란 무엇인가? |
 | 2 | 지도학습, 비지도학습, 강화학습의 차이 |
 | 3 | Agent, Environment, State, Observation, Action |
+| 4 | Reward와 Return의 차이 |
+| 5 | Policy란 무엇인가? |
 | 6 | Episode, Trajectory, Timestep |
 | 7 | Exploration vs. Exploitation |
 

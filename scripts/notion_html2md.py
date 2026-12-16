@@ -118,6 +118,8 @@ while i < len(lines):
     if s.startswith('<table'):
         j = next(k for k in range(i, len(lines)) if lines[k].strip() == '</table>')
         body = '\n'.join(lines[i:j + 1])
+        # highlighted rows (<tr color="yellow_bg">) are plain rows on the blog; without this they were dropped
+        body = re.sub(r'<tr\s+[^>]*>', '<tr>', body)
         body = re.sub(r'<td>\s*(.*?)\s*</td>', lambda m: '<td>' + inline(' '.join(m.group(1).split())) + '</td>', body, flags=re.S)
         body = re.sub(r'<tr>\s*(.*?)\s*</tr>', lambda m: '<tr>' + re.sub(r'\s*\n\s*', '', m.group(1)) + '</tr>', body, flags=re.S)
         out.extend(pre + x for x in body.split('\n'))
