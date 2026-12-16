@@ -21,7 +21,7 @@ math: true
 
 ---
 
-![](images/img-001.png)
+![](images/img-001.png){: w="860" }
 
 <div class="notion-gap" style="--gap: 2"></div>
 
@@ -38,7 +38,7 @@ math: true
 
 쭉 정리를 하다가 이 그림이 사실 핵심 그림이라서 위로 가져와 보았다. 결국에 우리는 $\theta$를 변화시키는 게 핵심인데, 실제로 받은 Return과 평균적인 예측값의 차이인 Advantage $A\_t = G\_t - V(s\_t)$를 기준으로, $A\_t$가 양수인 행동의 확률은 올리고 음수인 행동의 확률은 내리는 방향으로 변하는게 핵심이다. 즉 "평균"이라는 기준보다 나았던 행동을 더 하게 만드는 것이다.
 
-![](images/img-002.png)
+![](images/img-002.png){: w="633" }
 
 <div class="notion-gap" style="--gap: 3"></div>
 
@@ -61,7 +61,7 @@ Environment가 스스로 좋은 행동인지 판단하는 게 아니라, 연구�
 
 예를 들어서 MuJoCo에서 로봇이 큐브를 집어 올리는 작업을 한다고 가정하자.
 
-![](images/img-003.png)
+![](images/img-003.png){: w="720" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 
@@ -140,7 +140,7 @@ For example, 큐브에 접근하면 소량의 보상을 주고, 들어 올리면
 
 로봇이 성공하면 +1 을 주는 경우, 이전에 단계별로 수행한 행동들은 어떻게 평가를할지에 대한 문제가 발생한 것이다.
 
-![](images/img-004.png)
+![](images/img-004.png){: w="672" }
 
 > Return $G\_t$는 현재 시점부터 앞으로 얻게 될 보상을 할인율 $\gamma$로 깎아서 더한 합으로 정의된다. (아주 중요하다) → $G\_t = r\_t + \gamma r\_{t+1} + \gamma^2 r\_{t+2} + \cdots$
 {: .prompt-info }
@@ -178,7 +178,7 @@ For example, 큐브에 접근하면 소량의 보상을 주고, 들어 올리면
 
 여기까지 다시 정리를 해보면 하나의 테스크에 대해서, 각 프레임별로 보상점수 $r\_t$가 있고, 여기서 어떤 시간 $t$에서 이후까지 보상점수의 할인된 합 $G\_t$를 return이라고 정의했다.
 
-![](images/img-005.png)
+![](images/img-005.png){: w="600" }
 
 그러니까, $G\_t$는 한번의 에피소드에서 실제로 관측한 값이고, 그 $G\_t$를 같은 정책모델을 기준으로, 여러 에피소드에 걸쳐 평균낸 기대치가 바로 추후에 나올 value $V(s\_t)$인 것이다.
 
@@ -196,7 +196,7 @@ For example, 큐브에 접근하면 소량의 보상을 주고, 들어 올리면
 
 즉 비슷한 상태에서의 평균 $G\_t$를 아래 그림처럼 구하게 된다.
 
-![](images/img-006.png)
+![](images/img-006.png){: w="600" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 
@@ -271,7 +271,7 @@ v_loss = ((v_pred - returns) ** 2).mean()   # returns = 관측한 G_t
 > “잊지 말아야 할 우리의 목표는 기대 Return $J(\theta) = \mathbb{E}\_\pi[G]$를 최대화하는 정책 파라미터 $\theta$를 찾기 라는 것이다”
 {: .prompt-info }
 
-![](images/img-007.png)
+![](images/img-007.png){: w="620" }
 
 (정확히는 $G\_0$의 평균임. 에피소드별로 $G\_0$만 추출하고 그것의 평균)
 
@@ -325,7 +325,7 @@ $J = \sum\_a \pi\_\theta(a) G(a)$를 미분하면 $\sum\_a \nabla\_\theta \pi\_\
 > 여기서 조심할게 그러니까 정책모델, 가중치가 같아도, 결국 액션은 확률분포라는 것을 잊지말자.
 {: .prompt-info }
 
-![](images/img-008.png)
+![](images/img-008.png){: w="633" }
 
 <div class="notion-gap" style="--gap: 3"></div>
 
@@ -351,7 +351,7 @@ $J = \sum\_a \pi\_\theta(a) G(a)$를 미분하면 $\sum\_a \nabla\_\theta \pi\_\
 
 그러니까 우리가 $\sum\_a \pi\_\theta(a) G(a)$가 최대가 되는 방향으로 이동시키는 것은, 결국에는 $G(a)$가 큰 쪽으로 정책모델의 가우시안 분포(평균 $\mu$)를 조금씩 이동시키는 것으로 이해해야한다.
 
-![](images/img-009.png)
+![](images/img-009.png){: w="860" }
 
 <div class="notion-gap" style="--gap: 4"></div>
 
@@ -374,7 +374,7 @@ $$
 
 $V(s)$는 행동과 무관한 값이라 $\mathbb{E}\_\pi[\nabla\_\theta \log \pi\_\theta(a \mid s) \cdot V(s)] = 0$이다. 즉 $V$를 빼도 gradient의 기댓값은 그대로이고, 분산만 크게 줄어든다. 그래서 $V$를 baseline이라고 부르기도 한다.
 
-![](images/img-010.png)
+![](images/img-010.png){: w="633" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 
@@ -408,7 +408,7 @@ pg_loss = -(policy(s_rollout).log_prob(a_rollout) * adv).mean()
 
 ---
 
-![](images/img-011.png)
+![](images/img-011.png){: w="633" }
 
 이 업데이트는 "현재 정책으로 모은 데이터"에서만 정확하다. 한 번 크게 업데이트하면 정책이 바뀌어서 모아둔 데이터가 금방 쓸모없어지고, 한 스텝을 너무 크게 가면 정책이 망가지기도 한다.
 
