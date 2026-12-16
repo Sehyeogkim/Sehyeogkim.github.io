@@ -63,7 +63,8 @@ section 6 holds the conversion rules and they win over anything here.
    CSS in `assets/css/jekyll-theme-chirpy.scss`). Older non-RL posts still use `prompt-info/tip`; convert
    those only when asked.
 7. **Local checks:** every referenced image exists; no `prompt-` left in new posts; no raw `<p`/`<span`;
-   even number of `$$` lines.
+   even number of `$$` lines; no `$$` block whose first line is a lone `=` or `-`
+   (`grep -n -A1 '^\$\$$' <post> | grep -E -- '-[0-9]+-(=+|-+)\s*$'` must print nothing).
 8. **Commit & push** (only if asked): explicit paths, message ends with the Co-Authored-By line.
 9. **Live check** after deploy: page and `img-001` return 200; MathJax renders (`mjx-container` count > 0,
    no `merror`, no raw `$$`); callout colours show.
@@ -79,5 +80,7 @@ change, unclear image sources, unfinished sections.
 - Fetch format changed on 2026-10-21 to HTML-ish blocks — that's why `notion_html2md.py` runs first.
 - Bold split by colour spans: html2md merges `</b><b>`; notion2post's math-bold rule needs its
   `(?<!\S)` lookbehind. If bold looks wrong around `$…$`, check those two first.
+- A `$$` block starting with a line that is only `=` becomes a setext heading in kramdown and the
+  equation shows as raw text. Join it with the next line (`= \begin{bmatrix}`).
 - `<p color="…">` paragraphs and `<tr color="…">` rows are handled in html2md; if raw HTML shows up in a
   post, a new Notion attribute form is the likely cause.
