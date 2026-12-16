@@ -36,7 +36,7 @@ math: true
 이번 Chapter의 핵심 질문은 다음과 같다.
 
 > **아직 미래에 어떤 행동을 하고 어떤 보상을 받을지 확정되지 않았는데, 현재 State가 얼마나 좋은 상태인지 어떻게 평가할 수 있는가?**
-{: .prompt-info }
+{: .callout .callout-brown data-icon="💡" }
 
 여기서 미래 결과가 확률적이라는 것과 환경의 전이 확률 $P$를 모른다는 것은 구분해야 한다. $P$를 정확히 알아도 한 번의 실행 결과는 불확실할 수 있다. 반대로 $P$를 모르더라도 실제 경험으로 Value를 추정할 수 있다.
 
@@ -65,7 +65,7 @@ _같은 Policy에서의 상태별 Value 비교. 성공 확률과 수치는 학�
 **왜냐하면 같은 Policy로 행동할 때 State C에서는 앞으로 성공할 가능성이 더 높기 때문이다.**
 
 > 이처럼 **현재 상태에서 앞으로 얼마나 많은 누적 보상을 얻을 것으로 기대되는지를 수치로 나타낸 것**이 State Value이다. 이 예시에서 성공 확률이 각각 40%, 80%, 98%이면 Value는 $0.4(10)+0.6(-5)=1$, $0.8(10)+0.2(-5)=7$, $0.98(10)+0.02(-5)=9.7$이다.
-{: .prompt-info }
+{: .callout .callout-brown data-icon="💡" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 
@@ -234,7 +234,7 @@ Value Function은 이 모든 요소의 결과라고 생각하면 된다.
 아직 미래의 행동을 수행하지 않았고 환경의 정확한 Transition Probability도 모르는 경우, Value를 어떻게 계산할 수 있는가?
 
 > 가장 직관적인 방법은 **동일한 State에서 같은 Policy로 여러 번 작업을 수행하고, 실제로 얻은 Return을 평균 내는 것**이다.
-{: .prompt-info }
+{: .callout .callout-purple data-icon="💡" }
 
 예를 들어 2절의 복구 예시처럼 중간 낙하 패널티가 있고 $\gamma=1$인 별도 상황에서, 특정 State와 동일한 Policy로 다섯 번의 실험을 진행했다고 가정한다.
 
@@ -330,7 +330,7 @@ _같은 Policy에 대한 상태별 Value를 저장하는 표. 종료 이후 보�
 사과가 낙하 이후에도 복구가 가능한 비종료 상태를 가정하며, Value +6 은 그 상태에서의 미래 보상을 예측한 임의의 추정값이다.
 
 > 여기서 나도 헷갈렸던 부분은 Reward Model의 점수를 합쳐 Return을 계산하는 것과, Value Function이 Expected Return을 바로 예측하는 것이 어떻게 다른가 하는 점이다.
-{: .prompt-info }
+{: .callout .callout-purple data-icon="💡" }
 
 그러니까 `Reward Model`은 사람이 정한 보상 기준에 따라 상태, 행동, 전이 또는 시퀀스를 평가하여 Reward로 사용할 점수를 만든다. 반드시 프레임별로만 점수를 매기는 것은 아니다. 이러한 보상들을 실제 경험을 따라 할인해서 더하면 그 경험의 `Return`을 계산할 수 있다. 미래 보상까지 합산하려면 실제 미래 경로를 관측하거나 환경 모델로 경로를 예측하는 등의 추가 정보가 필요하며, 현재 시점의 Reward Model 출력만으로 미래 Return을 알 수 있는 것은 아니다.
 
@@ -339,7 +339,7 @@ _같은 Policy에 대한 상태별 Value를 저장하는 표. 종료 이후 보�
 (목적이 다르다)
 
 > Reward Model의 타깃은 보상 평가 기준에 따른 점수이고, Value의 타깃은 해당 Policy에서의 미래 Expected Return이다.
-{: .prompt-info }
+{: .callout .callout-purple data-icon="💡" }
 
 | 구분 | Reward Model | Value Network |
 |---|---|---|
@@ -427,7 +427,7 @@ $$
 성공 보상 +10은 최종 상태에 진입하는 Transition에서 이미 받았고, 종료 상태에서는 더 이상 미래 Reward가 발생하지 않기 때문이다.
 
 > 이것은 로봇 작업의 진행률과 State Value를 구분할 때도 굉장히 중요한 차이다. 작업이 완료되면 진행률은 100%이지만 종료 상태의 미래 Return은 0이다.
-{: .prompt-info }
+{: .callout .callout-purple data-icon="💡" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 
@@ -446,7 +446,7 @@ $$
 > 그리고 Agent가 선택할 수 있는 행동은 A, B, C 세 가지인 상황.
 >
 > 그런데 현재 State의 Value가 7이라는 정보만으로 A, B, C 중 어떤 행동을 선택해야 할지 알 수 있을까?
-{: .prompt-info }
+{: .callout .callout-purple data-icon="💡" }
 
 > 내 답변: 각 Action을 선택했을 때 도달하는 다음 State에서의 Return을 비교해서 골라야 하는 것 아닌가?
 

@@ -35,7 +35,7 @@ math: true
 
 > - **Reward:** 지금 순간 받은 보상.
 > - **Return:** 지금 ~ 미래까지 받는 보상의 누적값
-{: .prompt-info }
+{: .callout .callout-yellow data-icon="👉🏻" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 
@@ -94,7 +94,7 @@ $$
 > A: 5 + 2 + 0 -10 = -3
 >
 > B: -2 + 0 + 0 + 10 = 8
-{: .prompt-info }
+{: .callout .callout-yellow data-icon="📜" }
 
 ![](images/img-003.png){: w="660" }
 
@@ -138,7 +138,7 @@ $$
 > 여기서 포인트는, 아직 행동을 수행하지 않았다면 실제 미래 Return을 정확히 알 수 없고, 위 표는 **이미 경험한 행동 과정으로부터 계산한 Return인 것이다. (즉 에피소드 하나를 다 끝내고 채점)**
 >
 > (이게 비효율적이라고 생각해서, 그렇지 않은 방법론도 추후에 나온다)
-{: .prompt-info }
+{: .callout .callout-orange data-icon="💡" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 
@@ -155,7 +155,7 @@ $$
 바로 다음 보상 $r\_{t+1}$에는 1을 곱하고, 그보다 한 단계 늦는 보상부터 $\gamma$를 한 번씩 더 곱한다. 예를 들어 $\gamma=0.8$이면 $r\_{t+2}$는 80%, $r\_{t+3}$는 64%로 반영하는 것이다.
 
 > 할인율은 “그 행동이 성공에 실제로 기여한 비율”이나 “그 행동을 선택할 확률”이 아니다. 미래 보상을 현재 시점에서 얼마나 중요하게 평가할지 정하는 기준이다.
-{: .prompt-info }
+{: .callout .callout-orange data-icon="💡" }
 
 #### 할인율을 쓰는 이유 3가지
 
@@ -164,7 +164,7 @@ $$
 > 1. 끝없이 이어지는 작업에서도 보상 크기가 일정 범위 안에 있고 $0\leq\gamma<1$이면 누적 보상이 유한한 값으로 수렴한다.
 > 2. 다른 조건이 같고 최종 보상이 양수라면, 같은 보상을 더 빨리 얻는 경로를 선호하게 된다. 괜히 돌아가거나 헛손질하면서 시간을 끌 이유가 줄어드는 것이다.
 > 3. 미래를 얼마나 멀리 내다볼지 조절할 수 있다. 먼 미래의 불확실성을 덜 반영한다는 직관도 가능하지만, $\gamma$ 자체가 실제 성공 확률을 측정한 값은 아니다.
-{: .prompt-info }
+{: .callout .callout-yellow data-icon="👉🏻" }
 
 끝나는 시점이 정해진 작업에서는 $\gamma=1$로 두고 보상을 그대로 더할 수도 있다. 어떤 값을 쓸지는 우리가 원하는 목표에 따라 정하는 것이다.
 
@@ -210,7 +210,7 @@ $$
 ![](images/img-010.png){: w="671" }
 
 > 너무 중요해서 계속 말하지만, Reward 하나가 아니라 기대 Return을 최대화하는 것이 핵심이다.
-{: .prompt-info }
+{: .callout .callout-orange data-icon="💡" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 
@@ -233,7 +233,7 @@ $$
 > 1. *코드 기반: 사람이 조건문이나 규칙으로 행동을 정해 둔다.*
 > 2. *Table 기반: 상태별 행동이나 행동 확률 등을 표에 저장한다.*
 > 3. *Neural Network 기반: 신경망으로 행동이나 행동 분포를 계산한다.*
-{: .prompt-info }
+{: .callout .callout-orange data-icon="🧠" }
 
 ![](images/img-011.png){: w="720" }
 

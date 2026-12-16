@@ -76,7 +76,7 @@ Agent가 행동하고, 그 행동의 결과가 발생하는 세계이다.
 ![](images/img-003.png){: w="677" }
 
 > **Agent가 행동을 선택할 수는 있지만, 그 결과까지 마음대로 결정할 수는 없다**
-{: .prompt-info }
+{: .callout .callout-orange data-icon="💡" }
 
 너무 심플하고 직관적이니 넘어가자.
 
@@ -97,7 +97,7 @@ $$
 여기서 $q\_t$는 관절 각도, $\dot{q}\_t$는 관절 속도, $x\_{\mathrm{apple}}$은 사과의 위치 같은 정보이다.
 
 > 환경의 상태를 나타내는 정보 다시말해, state가 있다면 우리는 어떤 환경인지를 알 수 있다는 말이다.
-{: .prompt-tip }
+{: .callout .callout-green data-icon="💡" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 
@@ -123,7 +123,7 @@ State는 환경의 상태이고, Observation은 Agent가 실제로 전달받는 
 | 가려진 물체의 위치 | O | X |
 
 > 여기서 미치도록 중요한 개념이 등장한다. 관측만으로 의사결정에 필요한 State를 알 수 있으면 완전 관측(Fully Observable), 일부만 알 수 있으면 부분 관측(Partially Observable)이라고 한다.
-{: .prompt-tip }
+{: .callout .callout-green data-icon="💡" }
 
 우리가 앞서 이야기한 “엄마 모델”이 더 많은 정보를 받는다는 비유와 연결할 수는 있지만, 정보가 많다는 이유만으로 완전 관측인 것은 아니다. 학습 때만 특권 정보를 쓰는 Teacher와 실제 실행하는 Policy가 받는 정보도 구분해서 볼 필요가 있다.
 
@@ -172,7 +172,7 @@ s_t \rightarrow o_t \rightarrow a_t \rightarrow s_{t+1}
 $$
 
 > 여기서, state 중 observation이 결정되고 이를 agent에 넣으면 action이 생기고, 이 액션이 환경에 작용하면 새로운 state에 도달하게 된다.
-{: .prompt-info }
+{: .callout .callout-yellow data-icon="💡" }
 
 <div class="notion-gap" style="--gap: 2"></div>
 
@@ -200,7 +200,7 @@ _실제로는 당연히 메모리도 들어가게 된다. 하지만, 여기서 �
 > <br>• **저차원 상태 벡터(Low-dimensional state):** 픽셀 이미지($o\_t$) 대신 물체 좌표, 속도, 각도처럼 핵심 수치만 뽑아 만든 상태 표현을 `state`라고 부르는 경우이다. 시뮬레이션이나 상태 기반 정책(state-based policy) 논문에서 자주 등장한다.
 >
 > <br>• **보조 입력·특권 정보(Privileged / auxiliary state):** 학습할 때만(예: Critic이나 Value/Reward 모델에만) 물체 질량, 마찰계수, 정확한 3D pose 같은 추가 정보를 넣어주면서 이를 `state`라고 표기하는 경우도 있다.
-{: .prompt-info }
+{: .callout .callout-orange data-icon="💡" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 

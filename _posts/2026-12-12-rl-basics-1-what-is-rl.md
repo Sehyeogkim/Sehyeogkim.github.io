@@ -47,7 +47,7 @@ _사과에 접근하고, 잡고, 바구니에 넣는 작업의 개념도 · AI �
 > - 사과를 들어 올린다. → lift(apple)
 > - 바구니로 이동한다. → move(basket)
 > - 그리퍼를 연다. → gripper(on)
-{: .prompt-info }
+{: .callout .callout-yellow data-icon="💡" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 
@@ -113,7 +113,7 @@ _목표에 도달하면 +10, 함정에 빠지면 -10을 받는 미로 예시 · 
 > 강화학습의 목적은 지금 당장 가장 높은 보상을 받는 행동을 하는 것이 아니다.
 >
 > `장기적으로 가장 많은 누적 보상`을 얻는 것이 목적이다.
-{: .prompt-info }
+{: .callout .callout-yellow data-icon="💡" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 
@@ -124,7 +124,7 @@ _목표에 도달하면 +10, 함정에 빠지면 -10을 받는 미로 예시 · 
 사실 인간과 마찬가지이다. 우리가 어떤 행동을 평가할 때, 당장의 보상 뿐 아니라 미래에 기대하는 보상까지 생각한다. 예를 들어 당장 공부하는 것은 힘들고 게임을 하는 것이 즐거울 수 있다. 하지만 장기적인 목표를 고려한다면 당장의 즐거움(게임, 유튜브 보기 등)을 잠깐 포기하는 것이 더 좋은 선택일 수 있다.
 
 > 강화학습은 `장기적인` 관점으로 해석한다는 것이다.
-{: .prompt-info }
+{: .callout .callout-yellow data-icon="💡" }
 
 따라서, `Return, Value Function, Bellman Equation` 등의 개념이 필요해지는 것이다. (이후에 살펴볼 예정이다.)
 
@@ -141,7 +141,7 @@ _목표에 도달하면 +10, 함정에 빠지면 -10을 받는 미로 예시 · 
 ![](images/img-005.png){: w="669" }
 
 > 강화학습의 목적 자체는 결국 기대 누적 보상을 최대화하는 Policy를 찾는 것이라고 이해하면 된다.
-{: .prompt-info }
+{: .callout .callout-yellow data-icon="💡" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 
@@ -152,10 +152,10 @@ _목표에 도달하면 +10, 함정에 빠지면 -10을 받는 미로 예시 · 
 다시한번 목적을 최종적으로 정리해보면,
 
 > 강화학습이란 `Agent가 환경과의 상호작용`에서 얻은 경험을 이용해, `장기적인 기대 누적 보상을 최대화`하도록 `행동 방식을 학습`하는 방법이다.
-{: .prompt-info }
+{: .callout .callout-yellow data-icon="💡" }
 
 > 단순히 좋은 보상을 받은 직전 행동을 무조건 강화하는 것이 아니라, 어떤 행동이 장기적으로 좋은 결과를 만들어냈는지 판단하는 것이 강화학습의 핵심 문제이다.
-{: .prompt-info }
+{: .callout .callout-orange data-icon="💡" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 
@@ -209,7 +209,7 @@ $$
 - $\theta$: 모델의 파라미터
 
 > 사람의 원격 조작 데이터(Human Teleoperation Data)를 이용해 VLA를 미세 조정하는 행동 복제(Behavior Cloning, BC)가 대표적인 지도학습 예시다.
-{: .prompt-info }
+{: .callout .callout-orange data-icon="💡" }
 
 <div class="notion-gap" style="--gap: 4"></div>
 
@@ -282,7 +282,7 @@ $$
 **Agent가 어떤 행동을 선택하느냐에 따라 앞으로 경험할 데이터 자체가 달라진다.**
 
 > 그러니까 실제로 행동하는 과정에서 얻은 결과도 학습 데이터로 쓸 수 있다는 것이다. 특히 온라인 RL에서는 바뀐 Policy가 새로운 경험을 모으고, 그 경험으로 다시 학습한다. BC도 처음 보는 상황에서 일반화할 수 있지만, 일반적인 BC는 수집된 시연 데이터에 맞춰 학습하므로 실행 중 나온 결과가 자동으로 학습에 반영되지는 않는다.
-{: .prompt-info }
+{: .callout .callout-orange data-icon="💡" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 

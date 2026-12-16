@@ -504,3 +504,61 @@ footer a { color: var(--vc-fg-muted) !important; }
 
 /* Pages without a right panel use the available reading area. */
 .wide-workspace main, .wide-workspace #tail-wrapper { width: 100%; }
+
+@mixin nc-light {
+  --nc-gray: #f1f1ef;
+  --nc-brown: #f4eeee;
+  --nc-orange: #fbecdd;
+  --nc-yellow: #fbf3db;
+  --nc-green: #edf3ec;
+  --nc-blue: #e7f3f8;
+  --nc-purple: #f6f3f9;
+  --nc-pink: #faf1f5;
+  --nc-red: #fdebec;
+}
+@mixin nc-dark {
+  --nc-gray: #2f2f2f;
+  --nc-brown: #4a3228;
+  --nc-orange: #5c3b23;
+  --nc-yellow: #564328;
+  --nc-green: #243d30;
+  --nc-blue: #143a4e;
+  --nc-purple: #3c2d49;
+  --nc-pink: #4e2c3c;
+  --nc-red: #522e2a;
+}
+
+:root[data-bs-theme='light'] { @include nc-light; }
+:root[data-bs-theme='dark'] { @include nc-dark; }
+@media (prefers-color-scheme: light) { :root:not([data-bs-theme]) { @include nc-light; } }
+@media (prefers-color-scheme: dark) { :root:not([data-bs-theme]) { @include nc-dark; } }
+
+/* Notion-style callouts: > text + {: .callout .callout-yellow data-icon="💡" } */
+.content blockquote.callout {
+  position: relative;
+  border: 0;
+  border-radius: 8px;
+  padding: 14px 18px;
+  margin: 1rem 0;
+  color: var(--vc-fg);
+  background: var(--nc-gray);
+}
+.content blockquote.callout[data-icon] { padding-left: 50px; }
+.content blockquote.callout[data-icon]::before {
+  content: attr(data-icon);
+  position: absolute;
+  left: 18px;
+  top: 14px;
+  font-size: 1.1rem;
+  line-height: 1.8;
+}
+.content blockquote.callout > :last-child { margin-bottom: 0; }
+.content blockquote.callout-gray { background: var(--nc-gray); }
+.content blockquote.callout-brown { background: var(--nc-brown); }
+.content blockquote.callout-orange { background: var(--nc-orange); }
+.content blockquote.callout-yellow { background: var(--nc-yellow); }
+.content blockquote.callout-green { background: var(--nc-green); }
+.content blockquote.callout-blue { background: var(--nc-blue); }
+.content blockquote.callout-purple { background: var(--nc-purple); }
+.content blockquote.callout-pink { background: var(--nc-pink); }
+.content blockquote.callout-red { background: var(--nc-red); }

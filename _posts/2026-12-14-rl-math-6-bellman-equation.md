@@ -36,7 +36,7 @@ math: true
 이번 Chapter의 핵심 질문은 다음과 같다.
 
 > **미래의 모든 행동과 보상을 직접 계산하지 않고도, 현재 상태의 가치를 계산할 수 있을까?**
-{: .prompt-info }
+{: .callout .callout-yellow data-icon="💡" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 
@@ -73,7 +73,7 @@ $$
 여기서 하나의 새로운 생각이 등장한다.
 
 > **다음 State의 가치를 이미 알고 있다면, 그 이후의 미래를 다시 하나하나 계산할 필요가 없지 않을까?**
-{: .prompt-info }
+{: .callout .callout-yellow data-icon="💡" }
 
 이것이 Bellman Equation의 출발점이다.
 
@@ -234,7 +234,7 @@ $$
 > 2. 각 결과의 $R+\gamma V(s')$를 계산한다.
 > 3. 환경의 전이 확률로 가중평균하여 Q를 구한다.
 > 4. Policy의 행동 선택 확률로 가중평균하여 V를 구한다.
-{: .prompt-info }
+{: .callout .callout-yellow data-icon="💡" }
 
 이것이 Bellman Equation의 전체 계산 구조이다. 여기서 $R(s,a,s')$는 해당 전이를 조건으로 한 기대 즉각 보상이고, $R\_{t+1}$은 실제로 발생할 수 있는 보상을 나타내는 확률변수이다. 보상이 확률적이어도 그 조건부 기댓값을 평균 내면 위 식이 성립한다.
 
@@ -262,7 +262,7 @@ $$
 그런데 다음 State의 Value를 계산하려면 그다음 State의 Value를 알아야 한다.
 
 > **그러면 결국 미래의 끝까지 계산해야 하는 것 아닌가?**
-{: .prompt-info }
+{: .callout .callout-yellow data-icon="💡" }
 
 <div class="notion-gap" style="--gap: 3"></div>
 
@@ -343,7 +343,7 @@ $$
 무한히 많은 가능한 미래 경로를 계산해야 하는 문제를 단 두 개의 연립방정식으로 해결한 것이다.
 
 > **이것이 Bellman Equation의 강력한 수학적 장점이다.**
-{: .prompt-info }
+{: .callout .callout-yellow data-icon="💡" }
 
 <div class="notion-gap" style="--gap: 2"></div>
 
@@ -377,7 +377,7 @@ $$
 | 20 | 6.9230 | 7.6922 |
 
 > (이러한 방식은 이후 Chapter 18에서 배울 **Iterative Policy Evaluation**의 기본 원리가 되어서, 그때 다시 자세히 살펴볼 예정이다, 그냥 심플하게 반복법으로 해를 구한다고 생각하자 Ax = b행렬 방정식에서 우리가 iterative method 하는것과 동일 직접해를 구하기 어려우니)
-{: .prompt-info }
+{: .callout .callout-orange data-icon="💡" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 
@@ -477,7 +477,7 @@ $$
 이미 추정한 Value를 이용하여 다른 Value를 개선하는 것을 **`Bootstrapping`**이라고 한다.
 
 > 이것이 Chapter 21에서 배울 Temporal Difference Learning(TD Learning)의 핵심 원리이다.
-{: .prompt-info }
+{: .callout .callout-yellow data-icon="💡" }
 
 (새로운 용어에 당황하지말자, 이후에 계속해서 반복해서 정의를 설명해주니 반복해서 들으면 결국 체화된다)
 

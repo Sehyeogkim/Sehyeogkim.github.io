@@ -34,7 +34,7 @@ math: true
 드디어 강화학습의 수학적 기초를 마무리하는 마지막 Chapter이다. 지금까지 우리는 주어진 Policy가 얼마나 좋은지를 평가하는 방법을 배웠다.
 
 > 우리가 지금 공부하고 있는 강화학습의 최종 목적은 결국 **최적의 Policy를 찾는 것**이다.
-{: .prompt-info }
+{: .callout .callout-orange data-icon="💡" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 
@@ -42,7 +42,7 @@ math: true
 
 > - 수학적으로 최적의 Policy란 무엇인가?
 > - Bellman Equation을 이용해서 최적의 Policy를 어떻게 찾아낼 수 있는가?
-{: .prompt-info }
+{: .callout .callout-yellow data-icon="💡" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 
@@ -168,7 +168,7 @@ $$
 여기서 $R(s,a,s')$는 해당 전이에서 받는 즉시 보상의 기댓값이다. $Q^\*(s,a)$에서는 첫 행동 $a$가 지정되어 있고, 그 이후부터 최적의 Policy를 따른다. 따라서 첫 행동 $a$ 자체가 최적일 필요는 없다.
 
 > 그러니까 현재 정책의 행동 확률로 평균내던 부분을 가장 좋은 행동을 고르는 $\max\_a$로 바꾼 것이다. **고를 수 있는 것은 행동이며, 다음 상태는 환경의 전이 확률에 따라 평균내야 한다.** 가장 운 좋은 다음 상태를 마음대로 고르는 식은 아니다.
-{: .prompt-info }
+{: .callout .callout-yellow data-icon="💡" }
 
 <div class="notion-gap" style="--gap: 2"></div>
 
@@ -187,7 +187,7 @@ $$
 > $$
 > \max_{a'}Q^*(S_{t+1},a')
 > $$
-{: .prompt-info }
+{: .callout .callout-yellow data-icon="💡" }
 
 (도 알아야한다)
 
@@ -208,7 +208,7 @@ $$
 이것이 **Value Iteration(가치 반복법)**의 기본 업데이트 수식이다.
 
 > Chapter 15에서는 Policy를 고정한 채 Value를 반복 계산했지만, 이번에는 `매번 가장 높은 가치를 제공하는 Action을 기준으로 Value를 갱신`하는 것이다.
-{: .prompt-info }
+{: .callout .callout-yellow data-icon="💡" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 
@@ -251,7 +251,7 @@ $$
 ![](images/img-004.png){: w="678" }
 
 > 중요한 사실은 결국에 B 의 가치가 올라가면서, A에게 전달됐다는 사실이다. 즉, iteratively 우리가 계산을 하면, 점차 큰 value로부터 이전 state로 전달이 된다.
-{: .prompt-info }
+{: .callout .callout-yellow data-icon="💡" }
 
 <div class="notion-gap" style="--gap: 3"></div>
 
@@ -398,7 +398,7 @@ $$
 > $$
 >
 > 최적 가치에 기반한 행동 결정이다.
-{: .prompt-info }
+{: .callout .callout-yellow data-icon="💡" }
 
 <div class="notion-gap" style="--gap: 2"></div>
 

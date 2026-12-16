@@ -214,7 +214,7 @@ $$
 여기서 주의할 문제가 있다.
 
 > 이 예시에서 실제 실패의 원인이 처음의 불안정한 `Grasp`라고 가정했지만, 할인된 `Return`에서 낙하 패널티의 크기는 오히려 실패 직전의 시점에 더 크게 반영된다.
-{: .prompt-info }
+{: .callout .callout-brown data-icon="💡" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 
@@ -223,7 +223,7 @@ $$
 <div class="notion-gap" style="--gap: 1"></div>
 
 > **Discount Factor는 보상의 시간적 중요도를 조절할 뿐, 어떤 행동이 실제 원인이었는지 판별하는 장치는 아니다.**
-{: .prompt-tip }
+{: .callout .callout-green data-icon="💡" }
 
 **이러한 Credit Assignment Problem은 이후 Value Function과 Advantage 등을 배우면서 더 깊게 다루어 보자.**
 
@@ -267,7 +267,7 @@ $$
 ![](images/img-008.png){: w="676" }
 
 > 할인율에 따라서, 액션 B의 마지막 보상 10 에 할인율이 $\gamma^4$만큼 적용될 것이다. 이게 얼마나 큰지 작은지에 따라서, 결과가 아예 달라진다. 왜냐하면, 결국에 우리는 큰 return 을 주는 액션을 선택하기 때문이다.
-{: .prompt-info }
+{: .callout .callout-brown data-icon="💡" }
 
 <div class="notion-gap" style="--gap: 2"></div>
 

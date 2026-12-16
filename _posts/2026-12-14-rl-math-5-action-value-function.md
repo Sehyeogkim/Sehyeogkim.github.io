@@ -60,7 +60,7 @@ _같은 초기 상태에서 수직·왼쪽·오른쪽 접근을 선택하는 세
 하지만 이것만으로는 수직으로 접근해야 하는지, 왼쪽에서 접근해야 하는지 알 수 없다.
 
 > 따라서 `State`에 대한 평가뿐만 아니라 각각의 `Action`에 대한 평가가 필요하다.
-{: .prompt-info }
+{: .callout .callout-pink data-icon="💡" }
 
 이것을 `Action Value Function`이라고 하고, 일반적으로 $Q(s,a)$라고 표현한다.
 
@@ -84,7 +84,7 @@ _같은 초기 상태에서 수직·왼쪽·오른쪽 접근을 선택하는 세
 | 출력 | Expected Return | Expected Return |
 
 > **두 함수 모두 즉각 보상을 포함한 현재부터의 할인 누적 보상을 평가한다는 점은 동일하다. 첫 번째 행동에 대한 조건만 다르다.**
-{: .prompt-info }
+{: .callout .callout-purple data-icon="💡" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 
@@ -130,7 +130,7 @@ $$
 여기서 주의할 것은 $Q^\pi(s,a)$가 앞으로 계속 Action $a$만 수행했을 때의 가치가 아니라는 것이다.
 
 > **지금 한 번만 Action $a$를 수행하고, 그 이후에는 Policy $\pi$를 따르는 경우의 가치이다.**
-{: .prompt-info }
+{: .callout .callout-purple data-icon="💡" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 
@@ -209,7 +209,7 @@ $$
 <div class="notion-gap" style="--gap: 2"></div>
 
 > 하지만 여기서 정말정말 중요한 부분이, 같은 액션에 따라서, 펼쳐질 state가 달라질 수 있다는 것을 우리는 다루었다. (Transition Probability)
-{: .prompt-info }
+{: .callout .callout-pink data-icon="💡" }
 
 따라서 가능한 다음 State마다 즉각 보상과 미래 가치를 계산하고, `전이 확률`로 평균 내야 한다.
 
@@ -256,7 +256,7 @@ $$
 > $Q^\pi(s,a)=R(s,a)+\gamma\sum\_{s'}P(s'\mid s,a)V^\pi(s')$이다.
 >
 > Q에는 즉각 보상이 이미 포함되어 있으므로, Q에 Reward를 다시 더하면 중복 계산이 된다.
-{: .prompt-info }
+{: .callout .callout-pink data-icon="💡" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 
@@ -305,10 +305,10 @@ $$
 여기서 재미있는 사실을 발견할 수 있다.
 
 > Q-Value가 높은 행동을 더 자주 선택하도록 Policy를 변경하면 기대 Return을 높이는 방향으로 움직일 수 있다는 것이다.
-{: .prompt-info }
+{: .callout .callout-purple data-icon="💡" }
 
 > 이것이 이후에 배울 **Policy Improvement(정책 개선)**의 기본 아이디어이다. 다만 전체 Policy를 변경하면 미래의 행동 방식도 달라지므로 Q-Value도 다시 평가해야 한다. 유한한 상태·행동 공간과 $0\le\gamma<1$인 MDP에서 정확한 $Q^\pi$를 사용하여 모든 State에서 탐욕적으로 정책을 개선하면, 개선된 정책의 가치는 기존 정책보다 나빠지지 않는다는 정책 개선 성질이 성립한다. 추정 오차가 있는 신경망의 Q에 이 보장이 그대로 적용되는 것은 아니다.
-{: .prompt-info }
+{: .callout .callout-pink data-icon="💡" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 
@@ -331,7 +331,7 @@ $$
 이전 Chapter에서는 동일한 State에서 발생한 Return들을 평균 내어 V를 추정했다.
 
 > Q도 마찬가지이다. 다만 이번에는 **State뿐만 아니라 첫 번째 Action까지 동일한 경험들끼리 묶어야 한다.**
-{: .prompt-info }
+{: .callout .callout-pink data-icon="💡" }
 
 아래는 4절의 한 번에 종료되는 문제와 별개의 다단계 경험 예시이며, 표의 값은 이미 할인하여 계산한 Return이다. 다음과 같은 데이터를 얻었다고 가정한다.
 
@@ -361,7 +361,7 @@ $$
 이것도 Monte Carlo 방식의 가치 추정이다. 이 표본평균은 참 Q-Value 자체가 아니라 수집한 경험으로 얻은 추정값이다.
 
 > 중요한 것은 환경의 정확한 Transition Probability를 모르더라도 경험을 통해 Q-Value를 추정할 수 있다는 사실이다.
-{: .prompt-info }
+{: .callout .callout-pink data-icon="💡" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 

@@ -38,7 +38,7 @@ math: true
 > - Chapter 5: Policy
 > - Chapter 6: 데이터 구조(Transition, Episode, Trajectory)
 > - Chapter 7: Exploration과 Exploitation(ε-Greedy, Softmax 등 행동 선택 방법)
-{: .prompt-info }
+{: .callout .callout-orange data-icon="💡" }
 
 ---
 
@@ -182,7 +182,7 @@ $$
 | 예시 | 그리퍼를 닫을 확률 | 그리퍼를 닫았을 때 잡기에 성공할 확률 |
 
 > **Agent가 행동을 선택하는 과정과 환경에서 그 행동의 결과가 발생하는 과정은 서로 다른 확률적 과정이다.**
-{: .prompt-info }
+{: .callout .callout-orange data-icon="💡" }
 
 Policy가 Deterministic하더라도 Environment는 Stochastic할 수 있다. 다만 두 과정이 독립이라는 뜻은 아니다. 환경의 다음 State 분포는 선택한 Action을 조건으로 하므로, 결합 확률은 $\pi(a\mid s)P(s'\mid s,a)$로 연결된다.
 
@@ -253,7 +253,7 @@ $$
 | Expected Return | $\mathbb E\_\pi[G\_t]$ | 가능한 미래 경험들을 고려한 Return의 기댓값 |
 
 > 강화학습의 일반적인 목적은 하나의 Episode에서 높은 Return을 얻는 것에 그치지 않고, Policy의 Expected Return을 최대화하는 것이다.
-{: .prompt-tip }
+{: .callout .callout-green data-icon="💡" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 
@@ -268,7 +268,7 @@ $$
 이번 Chapter의 핵심 질문은 바로:
 
 > **미래를 예측하기 위해 과거의 모든 정보를 알아야 하는가? 아니면 현재의 State에 필요한 정보가 충분히 담겨 있는가?**
-{: .prompt-tip }
+{: .callout .callout-green data-icon="💡" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 
@@ -283,7 +283,7 @@ $$
 현재 위치만 알고 있다면 다음 위치를 정확하게 예측하기 어렵다. 과거 위치를 확인하면 이동 방향과 속도를 추정하는 데 도움이 된다.
 
 > 그런데 현재 위치뿐만 아니라 **`현재 속도`까지 알고 있다면 어떠한가?**
-{: .prompt-info }
+{: .callout .callout-orange data-icon="💡" }
 
 외력이 없고 등속 운동을 한다고 가정하면 다음 위치를 바로 계산할 수 있다.
 
@@ -309,7 +309,7 @@ $$
 ---
 
 > Markov Property는 **현재 State가 미래를 예측하는 데 필요한 과거 정보를 충분히 포함하고 있다는 성질**이다.
-{: .prompt-info }
+{: .callout .callout-orange data-icon="💡" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 
@@ -338,7 +338,7 @@ $$
 > 주의할 점은, Markov Property는 **과거가 미래에 영향을 미치지 않는다**는 뜻이 아니다. **과거에서 미래 예측에 필요한 정보가 이미 현재 State에 반영되어 있다는 뜻이다.**
 >
 > 또한 다음 결과를 하나로 정확히 맞힌다는 뜻이 아니라, 가능한 결과의 확률분포를 현재 State와 Action으로 표현할 수 있다는 뜻이다.
-{: .prompt-info }
+{: .callout .callout-orange data-icon="💡" }
 
 <div class="notion-gap" style="--gap: 2"></div>
 

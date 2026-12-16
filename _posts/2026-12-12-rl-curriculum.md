@@ -14,7 +14,7 @@ math: true
 ---
 
 > 총 10개의 Part, 70개의 Chapter로 구성되어 있다. 시간은 상관없다. 개념을 완전히 이해하고 남한테 설명할 수 있을 때 다음 단계로 넘어간다.
-{: .prompt-info }
+{: .callout .callout-yellow data-icon="💡" }
 
 1. RL 기본 개념(2026.12.13)
    - 강화학습의 본질과 구성 요소
@@ -143,7 +143,7 @@ math: true
 **실습:** REINFORCE와 Actor-Critic을 각각 구현하고 학습 성능 비교하기.
 
 > Critic이라는 개념을 정확하게 이해해야 한다.
-{: .prompt-info }
+{: .callout .callout-yellow data-icon="💡" }
 
 <div class="notion-gap" style="--gap: 2"></div>
 
@@ -226,7 +226,7 @@ math: true
 | 68 | Visual Reward Model & Progress Estimation |
 
 > 여기서 이제 내가 진행하고 있는 비즈니스 이야기로 넘어간다. 기존에 연구하는 VLA, Reward Model, 실패 복구, 진행률 $P(t)$ 모델까지 연결해서 살펴본다.
-{: .prompt-info }
+{: .callout .callout-yellow data-icon="💡" }
 
 **실습:** 로봇 manipulation 환경에서 Reward Model을 활용한 정책 개선.
 

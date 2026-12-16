@@ -30,7 +30,7 @@ math: true
 > - reward
 > - return
 > - policy
-{: .prompt-info }
+{: .callout .callout-orange data-icon="💡" }
 
 이번에는 그렇다면 **데이터는 어떤 스키마로 어떻게 저장**되는지를 중심으로 살펴보자.
 
@@ -137,7 +137,7 @@ $$
 > 2. 실패
 > 3. 복구 후 성공
 > 4. 시간 초과
-{: .prompt-info }
+{: .callout .callout-orange data-icon="💡" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 
@@ -206,7 +206,7 @@ transition = {
 
 > - Exploitation (활용): 이미 아는 맛, 식당 A를 간다.
 > - Exploration (탐색): B, C가 더 맛있을 수도 있으니 새로운 식당을 가 본다.
-{: .prompt-info }
+{: .callout .callout-orange data-icon="💡" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 
@@ -228,7 +228,7 @@ transition = {
 - Exploration - 경험이 부족한 Action C 등을 시도하여 새로운 정보를 얻는다.
 
 > 여기서 중요한 것은 **현재 가장 좋다고 추정한 행동과 실제로 가장 좋은 행동은 다를 수 있다는 것**
-{: .prompt-tip }
+{: .callout .callout-green data-icon="💡" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 
@@ -405,14 +405,14 @@ BC로 어느 정도 기본적인 행동을 학습시켜 놓고 RL을 수행하�
 ---
 
 > **답변.** 현재 관측 성공률이 가장 높은 Action C를 선택한다. 시도 횟수에 따른 불확실성을 별도로 고려하지 않는 Greedy Policy는 C의 추정값 1.0이 A의 0.8, B의 0.4보다 크다는 점을 기준으로 선택한다.
-{: .prompt-tip }
+{: .callout .callout-green data-icon="💡" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 
 **질문 2.** A와 C 중 어느 행동을 더 신뢰할 수 있는가? 그리고 그 이유는 무엇인가?
 
 > **답변.** 성공률 추정의 신뢰성은 100회 시도한 A가 더 높다고 볼 수 있다. C는 한 번의 성공만으로 100%가 나온 것이므로 불확실성이 크다. 현재 추정값이 가장 높다는 사실만으로 실제 성공률도 가장 높다고 결론 내릴 수는 없다.
-{: .prompt-tip }
+{: .callout .callout-green data-icon="💡" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 
@@ -427,14 +427,14 @@ BC로 어느 정도 기본적인 행동을 학습시켜 놓고 RL을 수행하�
 > $$
 >
 > A와 B를 선택할 확률은 각각 $\epsilon/3\approx6.67\%$이다. 따라서 80%는 활용 분기를 선택할 확률이며, C를 선택할 전체 확률은 86.67%이다.
-{: .prompt-tip }
+{: .callout .callout-green data-icon="💡" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 
 **질문 4.** BC로 이미 성공률 90%를 달성한 VLA가 있다고 가정한다. 이 VLA를 강화학습시킬 때 Exploration을 완전히 제거해도 되는가?
 
 > **답변.** 성공률 90%라는 수치만으로 탐색을 완전히 제거해도 된다고 판단할 수는 없다. BC가 놓친 상황에 대응하거나 더 나은 행동을 찾으려면 탐색이 필요할 수 있으므로, 탐색의 강도는 작업의 위험과 학습 목표를 고려해 정한다. 또한 $\epsilon=0$으로 설정하더라도 확률적 Policy에서 행동을 샘플링한다면 탐색이 남아 있을 수 있다.
-{: .prompt-tip }
+{: .callout .callout-green data-icon="💡" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 

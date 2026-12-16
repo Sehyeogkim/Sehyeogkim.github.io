@@ -119,8 +119,12 @@ while i < len(lines):
             if k and not (is_list(b.lstrip()) and is_list(body[k - 1].lstrip())):
                 q.append('>')
             q.append('> ' + b)
-        kind = 'prompt-tip' if 'green' in l else 'prompt-info'  # 🔑 green callout = tip (writing_style.md)
-        blocks.append(('p', '\n'.join(q) + '\n{: .' + kind + ' }'))
+        # keep the Notion callout colour and icon (styles: .callout-* in assets/css/jekyll-theme-chirpy.scss)
+        cm = re.search(r'color="(\w+?)(?:_bg)?"', l)
+        color = cm.group(1) if cm and cm.group(1) in ('gray', 'brown', 'orange', 'yellow', 'green', 'blue', 'purple', 'pink', 'red') else 'gray'
+        im = re.search(r'icon="([^"/]+)"', l)
+        icon = f' data-icon="{im.group(1)}"' if im else ''
+        blocks.append(('p', '\n'.join(q) + '\n{: .callout .callout-' + color + icon + ' }'))
         continue
     if l.startswith('<table'):
         j = next(k for k in range(i, len(lines)) if lines[k].startswith('</table>'))

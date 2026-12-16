@@ -30,7 +30,7 @@ math: true
 지난 시간에 다룬 가장 중요한 개념:
 
 > Markov Property의 핵심은 현재 State에 다음 State의 확률분포를 예측하는 데 필요한 과거 정보가 충분히 담겨 있다는 것이다.
-{: .prompt-info }
+{: .callout .callout-orange data-icon="💡" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 
@@ -52,7 +52,7 @@ Markov Chain(마르코프 연쇄)은 **Markov Property를 만족하면서 시간
 
 > - Sunny: 맑음
 > - Rainy: 비
-{: .prompt-tip }
+{: .callout .callout-green data-icon="💡" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 
@@ -67,7 +67,7 @@ Markov Chain(마르코프 연쇄)은 **Markov Property를 만족하면서 시간
 반대로 오늘 비가 온다면 내일 맑아질 확률은 40%, 계속 비가 올 확률은 60%이다.
 
 > 여기에는 Agent도 없고, Action도 없고, Reward도 없고, 단순히 **State가 일정한 확률 규칙에 따라 변화하는 시스템**만 존재하는 것이 핵심이다.
-{: .prompt-info }
+{: .callout .callout-orange data-icon="💡" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 
@@ -195,7 +195,7 @@ $$
 여기서 재미있는 사실은, State 3과 State 4에서 시작하면 자기 자신으로만 전이한다. 자기 자신으로 전이할 확률이 1인 이러한 상태를 Absorbing State(흡수 상태)라고 한다. 이 예시에서는 각각 성공과 실패를 나타내는 Terminal State이며, 실제 에피소드는 이 상태에 진입하면 종료된다. 행렬에서는 종료 이후에도 해당 상태에 머무르는 것으로 표현한 것이다.
 
 > **여기서, Markov Chain에는 한 가지가 빠져 있다. 바로, State에 도달하는 것이 좋은 것인지, 나쁜 것인지 판단할 수 없다는 것이다. 그래서 Reward를 추가하게 된다.  → MRP**
-{: .prompt-info }
+{: .callout .callout-orange data-icon="💡" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 
@@ -317,7 +317,7 @@ Markov Chain은 상태가 어떻게 변하는지를 나타내고, MRP는 그 과
 하지만 강화학습에서는 단순히 미래를 예측하고 싶은 것이 아니다.
 
 > **`행동을 선택함으로써`** 미래를 더 좋은 방향으로 변화시키고 싶은 것이다. (행동 선택을 **`결정`** 해야한다는 의무가 추가됨)
-{: .prompt-tip }
+{: .callout .callout-green data-icon="💡" }
 
 그래서 `Decision`이라는 개념이 추가되는 것이다. MC, MRP, MDP의 차이를 정리하면 다음과 같다.
 
@@ -372,7 +372,7 @@ $$
 <div class="notion-gap" style="--gap: 1"></div>
 
 > 여기서 흥미로운 점은 MDP의 구성 요소에 Policy $\pi$가 없다는 것이다.
-{: .prompt-info }
+{: .callout .callout-orange data-icon="💡" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 
@@ -457,7 +457,7 @@ $$
 <div class="notion-gap" style="--gap: 1"></div>
 
 > 같은 완전한 State에 도달했다면, 같은 Action·Policy 아래에서 이후를 예측할 때 과거 경로를 별도로 알 필요가 없다. 그 State까지 받은 보상과 걸린 시간은 경로에 따라 다를 수 있다.
-{: .prompt-tip }
+{: .callout .callout-green data-icon="💡" }
 
 Markov 성질은 같은 완전한 State에 도달했다면, 앞으로를 예측할 때 어떤 경로로 왔는지는 상관없다는 뜻이다. 같은 현재 State에서 같은 Action을 선택하면 다음 State의 확률분포는 같으며, 이후 여러 단계의 분포를 비교할 때는 같은 정책을 적용한다는 조건도 필요하다.
 
@@ -544,7 +544,7 @@ $$
 <div class="notion-gap" style="--gap: 1"></div>
 
 > 이것이 정책을 최적화하는 이유이다. → 강화학습의 궁극적 목적.
-{: .prompt-tip }
+{: .callout .callout-green data-icon="💡" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 
@@ -627,7 +627,7 @@ $$
 
 > - 지금 이 Action을 수행하면 얼마의 Reward를 얻는가?
 > - 이 Action으로 도달하는 Next State는 미래에 얼마나 많은 보상을 가져다주는가?
-{: .prompt-tip }
+{: .callout .callout-green data-icon="💡" }
 
 이 두 번째 질문에 답하기 위해서 `Value Function`이 등장한다.
 
@@ -704,7 +704,7 @@ $$
 환경의 정확한 전이 확률을 모르더라도 실제 경험을 수집해서 Policy나 Value Function을 개선할 수 있다.
 
 > **환경에 확률 법칙이 존재하는 것과 Agent가 그 법칙을 알고 있는 것은 다르다.** 예를 들어 주사위는 각 면이 나올 확률을 가지지만, 처음 사용하는 사람은 그것이 공정한 주사위인지 알지 못할 수 있다. 확률을 몰라도 실제로 던져 결과를 관찰할 수는 있다. 로봇도 정확한 $P$를 모르더라도 행동을 실행하여 다음 상태와 보상을 경험할 수 있다.
-{: .prompt-tip }
+{: .callout .callout-green data-icon="💡" }
 
 이 구분은 이후 World Model을 공부할 때도 중요하다. Model-based와 Model-free의 차이는 수학이나 Neural Network를 사용하는지 여부가 아니라 명시적인 환경 모델을 계획이나 학습에 사용하는지 여부이다. Model-free RL은 명시적인 전이 모델을 학습하여 계획에 사용하는 대신, 이렇게 얻은 경험으로 Policy나 Value Function을 학습하는 방법이다.
 
@@ -729,7 +729,7 @@ $$
 ---
 
 > MDP(Markov Decision Process)나 MRP(Markov Reward Process)는 ‘해결해야 할 현실의 문제(예: 로봇이 사과 담기)’를 수학적으로 모델링한 시스템·과정이라고 보는 것이 더 정확한 해석이라고 생각한다.
-{: .prompt-tip }
+{: .callout .callout-green data-icon="💡" }
 
 > **MRP (Markov Reward Process — 마르코프 보상 과정)**
 >
@@ -740,7 +740,7 @@ $$
 > MRP의 상태·보상 과정에 ‘에이전트가 행동 $a$를 선택하는 결정(Decision) 고리’를 추가한 시스템으로 이해할 수 있다. 행동에 따라 다음 상태와 보상의 분포가 달라지므로, ‘어떻게 행동해야 하는가’라는 제어·최적화 문제를 다루게 된다.
 >
 > 정리하면 MDP와 MRP는 ‘상태가 변하고 보상이 발생하는 확률적 과정’을 기술하는 수학적 모델이다. 그중 MDP에서 장기적인 기대 누적 보상을 최대화하는 행동 방식을 학습하는 것이 강화학습의 목적이다.
-{: .prompt-tip }
+{: .callout .callout-green data-icon="💡" }
 
 <div class="notion-gap" style="--gap: 2"></div>
 
