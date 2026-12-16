@@ -9,6 +9,8 @@ src = open(sys.argv[1]).read()
 
 
 def inline(s):
+    # adjacent runs split by colour spans (<b>x</b><b>y</b>) -> one run; otherwise "****" breaks the bold
+    s = re.sub(r'</(b|i|s|code)><\1>', '', s)
     s = re.sub(r'<code>(.*?)</code>', r'`\1`', s)
     s = re.sub(r'<b>(.*?)</b>', r'**\1**', s)
     s = re.sub(r'<i>(.*?)</i>', r'*\1*', s)
@@ -41,7 +43,7 @@ while i < len(lines):
             out.append('<empty-block/>')
         i += 1
         continue
-    if s == '<p>':                      # <p>\ntext\n</p> -> one line
+    if re.fullmatch(r'<p(\s+[^>]*)?>', s):   # <p>\ntext\n</p> -> one line (a <p color="…"> background is dropped)
         j = lines.index('</p>', i)
         txt = ' '.join(x.strip() for x in lines[i + 1:j] if x.strip())
         out.append(pre + inline(txt))
