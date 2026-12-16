@@ -50,7 +50,8 @@ def inline(s):
     # Notion splits bold around inline math: **A **$m$** B** -> **A $m$ B**
     s = re.sub(r'\*\*(\$[^$]+\$)\*\*', r'\1', s)
     # **A **$m$ (Notion closes bold right before math) -> **A $m$**
-    s = re.sub(r'\*\*([^*\n]+?)\s+\*\*(\$[^$\n]+\$)', r'**\1 \2**', s)
+    # (the opening ** must start a word, or the closing ** of an earlier bold gets paired with the next one)
+    s = re.sub(r'(?<!\S)\*\*([^*\n]+?)\s+\*\*(\$[^$\n]+\$)', r'**\1 \2**', s)
     return s
 
 
