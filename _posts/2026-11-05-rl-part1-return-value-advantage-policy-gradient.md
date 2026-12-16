@@ -53,7 +53,7 @@ math: true
 즉, 정책모델이 output → action을 도출할때마다, 그것에 의해 환경은 반응하여 변할 것이다. 뿐만아니라, 보상함수 Reward function의 결과 $r\_t$가 나오게 된다.
 
 > “강화학습은 정답 행동을 직접 알려주는 것이 아니라, 행동의 결과로 얻은 보상을 이용해 더 좋은 Policy를 학습하는 방식이다”
-{: .prompt-tip }
+{: .callout .callout-green data-icon="💡" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 
@@ -143,7 +143,7 @@ For example, 큐브에 접근하면 소량의 보상을 주고, 들어 올리면
 ![](images/img-004.png){: w="672" }
 
 > Return $G\_t$는 현재 시점부터 앞으로 얻게 될 보상을 할인율 $\gamma$로 깎아서 더한 합으로 정의된다. (아주 중요하다) → $G\_t = r\_t + \gamma r\_{t+1} + \gamma^2 r\_{t+2} + \cdots$
-{: .prompt-info }
+{: .callout .callout-brown data-icon="💡" }
 
 보통 $\gamma$는 0.95~0.99 사이를 많이 쓴다. 감각적으로는 $\frac{1}{1-\gamma}$를 "에이전트가 앞으로 내다보는 스텝 수"로 보면 된다.
 
@@ -205,7 +205,7 @@ For example, 큐브에 접근하면 소량의 보상을 주고, 들어 올리면
 > $V^\pi(s) = \mathbb{E}\_\pi[G\_t \mid s\_t = s]$,
 >
 > 여기서 $G\_t = \sum\_{k=0}^{T-t} \gamma^k r\_{t+k}$ ($t$: 현재 시점, $T$: 에피소드 끝)
-{: .prompt-info }
+{: .callout .callout-brown data-icon="💡" }
 
 비슷하게 $Q(s,a)$는 "상태 $s$에서 행동 $a$를 하고, 그 뒤는 정책대로 했을 때" Return의 기댓값이다. V는 상태의 점수, Q는 상태+행동의 점수.
 
@@ -244,7 +244,7 @@ v_loss = ((v_pred - returns) ** 2).mean()   # returns = 관측한 G_t
 ---
 
 > Advantage는 "이번 행동이 이 상태의 평균보다 얼마나 나았나"이다. $A(s,a) = Q(s,a) - V(s)$, 실제로는 $Q$ 대신 관측한 Return을 써서 $A\_t = G\_t - V(s\_t)$
-{: .prompt-info }
+{: .callout .callout-brown data-icon="💡" }
 
 앞에서 말한 "실수하고 재시도해도 결국 성공하면 실수가 벌을 안 받는" 예시로 보자. 큐브 앞 상태 $s$에서 두 행동이 반반으로 나온다고 가정하고, $\gamma = 0.9$로 두면
 
@@ -258,7 +258,7 @@ v_loss = ((v_pred - returns) ** 2).mean()   # returns = 관측한 G_t
 사실 할인율 때문에 실수한 궤적은 성공이 늦어져서 Return이 조금 작아지긴 한다. 문제는 그 값이 여전히 양수라서, Return만 쓰면 $a\_2$도 "좋았다"고 강화된다는 점이다. 비교 기준이 없기 때문이다. Advantage는 평균을 빼서 부호로 구분해준다. $a\_1$은 강화(+), $a\_2$는 억제(−).
 
 > Return은 절대 점수, Advantage는 상대 점수다. 정책은 절대 점수가 아니라 평균보다 나았던 행동을 강화해야 한다.
-{: .prompt-tip }
+{: .callout .callout-green data-icon="💡" }
 
 → 다음: 이 Advantage를 실제로 정책 업데이트에 쓰는 Policy Gradient $\nabla\_\theta \log \pi\_\theta(a\_t \mid s\_t) \cdot A\_t$
 
@@ -269,7 +269,7 @@ v_loss = ((v_pred - returns) ** 2).mean()   # returns = 관측한 G_t
 ---
 
 > “잊지 말아야 할 우리의 목표는 기대 Return $J(\theta) = \mathbb{E}\_\pi[G]$를 최대화하는 정책 파라미터 $\theta$를 찾기 라는 것이다”
-{: .prompt-info }
+{: .callout .callout-brown data-icon="💡" }
 
 ![](images/img-007.png){: w="620" }
 
@@ -284,7 +284,7 @@ v_loss = ((v_pred - returns) ** 2).mean()   # returns = 관측한 G_t
 지도학습이면 loss를 $\theta$로 미분하면 끝인데, 여기서는 $G$가 이런 경로를 거쳐서 나온다.
 
 > $\theta \rightarrow$ 행동 샘플링 $\rightarrow$ MuJoCo 물리 $\rightarrow$ 보상 규칙 $\rightarrow G$
-{: .prompt-info }
+{: .callout .callout-brown data-icon="💡" }
 
 샘플링도, 접촉 물리도, "5cm 넘으면 +1" 같은 규칙도 미분할 수 없다. 그래서 보상을 직접 미분하지 않고 $\theta$를 개선하는 방법이 필요하다.
 
@@ -301,7 +301,7 @@ v_loss = ((v_pred - returns) ** 2).mean()   # returns = 관측한 G_t
 > Advantage가 양수였던 행동은 확률을 올리고, 음수였던 행동은 확률을 내린다.
 >
 > $$ \nabla_\theta J(\theta) = \mathbb{E}_\pi\left[\nabla_\theta \log \pi_\theta(a_t \mid s_t) \cdot A_t\right] $$
-{: .prompt-info }
+{: .callout .callout-brown data-icon="💡" }
 
 - $\nabla\_\theta \log \pi\_\theta(a\_t \mid s\_t)$: 행동 $a\_t$의 확률을 올리려면 $\theta$를 어느 방향으로 움직여야 하는지. 방향만 알려준다.
 - $A\_t$: 그 방향으로 얼마나, 어느 부호로 갈지 정하는 가중치. 양수면 그 방향으로, 음수면 반대로.
@@ -323,7 +323,7 @@ $J = \sum\_a \pi\_\theta(a) G(a)$를 미분하면 $\sum\_a \nabla\_\theta \pi\_\
 <div class="notion-gap" style="--gap: 1"></div>
 
 > 여기서 조심할게 그러니까 정책모델, 가중치가 같아도, 결국 액션은 확률분포라는 것을 잊지말자.
-{: .prompt-info }
+{: .callout .callout-brown data-icon="💡" }
 
 ![](images/img-008.png){: w="633" }
 
@@ -345,7 +345,7 @@ $J = \sum\_a \pi\_\theta(a) G(a)$를 미분하면 $\sum\_a \nabla\_\theta \pi\_\
 > 그래서 본문에서는 앞부분만 떼서 "방향"으로 설명한 것이고, 코드에서는 `log_prob(a).backward()` 한 줄이 이 두 항을 자동으로 곱해준다.
 >
 > (이후 코드에서 자세하게 살펴보자)
-{: .prompt-info }
+{: .callout .callout-gray data-icon="💡" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 
@@ -358,7 +358,7 @@ $J = \sum\_a \pi\_\theta(a) G(a)$를 미분하면 $\sum\_a \nabla\_\theta \pi\_\
 여기서 항등식 $\nabla\_\theta \pi\_\theta = \pi\_\theta \nabla\_\theta \log \pi\_\theta$를 쓰면,
 
 > ($\log$를 미분하면 $\nabla\_\theta \log \pi\_\theta = \frac{\nabla\_\theta \pi\_\theta}{\pi\_\theta}$이고, 양변에 $\pi\_\theta$를 곱하면 $\nabla\_\theta \pi\_\theta = \pi\_\theta \nabla\_\theta \log \pi\_\theta$)
-{: .prompt-tip }
+{: .callout .callout-green data-icon="💡" }
 
 $$
 \nabla_\theta J = \sum_a \pi_\theta(a) \nabla_\theta \log \pi_\theta(a) G(a) = \mathbb{E}_\pi\left[\nabla_\theta \log \pi_\theta(a) \cdot G\right]
@@ -400,7 +400,7 @@ pg_loss = -(policy(s_rollout).log_prob(a_rollout) * adv).mean()
 | 가중치 | 모든 샘플 1 | 샘플마다 $A\_t$ (음수 가능) |
 
 > BC는 "시연을 따라 해라", Policy Gradient는 "내가 한 것 중 평균보다 나았던 걸 더 해라". 그래서 SmolVLA를 BC로 먼저 학습하고 RL로 넘어가는 게 자연스러운 흐름이다.
-{: .prompt-tip }
+{: .callout .callout-green data-icon="💡" }
 
 <div class="notion-gap" style="--gap: 5"></div>
 
