@@ -38,8 +38,7 @@ math: true
 
 여기서 우리의 행동을 누군가가 채점해주고 우리가 더 높은 결과에 행동들을 하도록 ‘학교’에서 배우는 것이 바로 강화학습 기본 구조이다.
 
-![](images/img-001.png)
-{: w="656" }
+![](images/img-001.png){: w="656" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 
@@ -49,8 +48,7 @@ math: true
 
 환경에서 정보를 받아 행동을 결정하는 주체이다. (인간이라고 생각하면 쉽다)
 
-![](images/img-002.png)
-{: w="658" }
+![](images/img-002.png){: w="658" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 
@@ -74,8 +72,7 @@ math: true
 
 Agent가 행동하고, 그 행동의 결과가 발생하는 세계이다.
 
-![](images/img-003.png)
-{: w="677" }
+![](images/img-003.png){: w="677" }
 
 > **Agent가 행동을 선택할 수는 있지만, 그 결과까지 마음대로 결정할 수는 없다**
 {: .prompt-info }
@@ -90,8 +87,7 @@ Agent가 행동하고, 그 행동의 결과가 발생하는 세계이다.
 
 State는 특정 시점에서 `환경의 상태를 나타내는 정보`이다. 강화학습의 기본 모델에서는 다음 상태와 보상을 예측하는 데 필요한 정보를 담는다고 볼 수 있다.
 
-![](images/img-004.png)
-{: w="659" }
+![](images/img-004.png){: w="659" }
 
 $$
 s_t=[q_t,\dot{q}_t,x_{\mathrm{apple}},\ldots]
@@ -112,11 +108,9 @@ State는 환경의 상태이고, Observation은 Agent가 실제로 전달받는 
 
 예를 들어 카메라 이미지는 환경 전체를 그대로 담지 못하고, 가려진 부분이나 질량 같은 정보는 알려주지 않는다. State는 행동하기 전에도 존재하고, 행동이나 환경의 변화에 따라 다음 State로 바뀐다.
 
-![](images/img-005.png)
-{: w="606" }
+![](images/img-005.png){: w="606" }
 
-![](images/img-006.png)
-{: w="610" }
+![](images/img-006.png){: w="610" }
 
 | 정보 | State에 포함 가능 | RGB Observation에서 직접 확인 |
 |---|---|---|
@@ -140,8 +134,7 @@ State는 환경의 상태이고, Observation은 Agent가 실제로 전달받는 
 
 위 표는 단일 RGB 이미지에서 직접 읽을 수 있는지를 단순화한 예시이다. 깊이 센서나 여러 프레임, 추정 모델을 사용하면 위치나 속도 등을 추정할 수 있고, State에 어떤 정보를 넣는지도 문제 정의에 따라 달라진다.
 
-![](images/img-007.png)
-{: w="664" }
+![](images/img-007.png){: w="664" }
 
 <div class="notion-gap" style="--gap: 2"></div>
 
@@ -171,8 +164,7 @@ $$
 
 ---
 
-![](images/img-008.png)
-{: w="661" }
+![](images/img-008.png){: w="661" }
 
 $$
 s_t \rightarrow o_t \rightarrow a_t \rightarrow s_{t+1}
@@ -185,8 +177,7 @@ $$
 
 추가적으로, memory 까지 같이 들어간다고 가정을 하게 되면 다음과 같은 흐름으로 우리가 구성할 수 있는 구조를 그릴 수 있다.
 
-![](images/img-009.svg)
-{: w="560" }
+![](images/img-009.svg){: w="560" }
 _실제로는 당연히 메모리도 들어가게 된다. 하지만, 여기서 과거 정보가 observation에 암묵적으로 담겨 있기도하다, 이것에 대해서는 나중에 깊게 생각해보고 다루어보자_
 
 <div class="notion-gap" style="--gap: 2"></div>
@@ -197,8 +188,7 @@ _실제로는 당연히 메모리도 들어가게 된다. 하지만, 여기서 �
 
 ---
 
-![](images/img-010.png)
-{: w="820" }
+![](images/img-010.png){: w="820" }
 
 [OpenPi π₀.₅ on Jetson Thor \| Jetson AI Lab](https://www.jetson-ai-lab.com/tutorials/openpi_on_thor/)
 

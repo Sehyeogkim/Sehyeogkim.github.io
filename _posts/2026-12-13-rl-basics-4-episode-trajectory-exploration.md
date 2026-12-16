@@ -42,8 +42,7 @@ math: true
 
 <div class="notion-gap" style="--gap: 1"></div>
 
-![](images/img-001.png)
-{: w="665" }
+![](images/img-001.png){: w="665" }
 
 간단하다, 하나의  Task 시작 → 끝 자체를 우리는 에피소드라고 부르고, 그 사이 timestep들마다 움직임을 경로라고 한다. 그리고 state들의 변화자체를 transition이라고 정의한다.
 
@@ -62,8 +61,7 @@ math: true
 
 하나의 Timestep에서는 현재 정보를 바탕으로 행동하고, 그다음 타임스텝에서 새로운 상태와 보상을 얻는다.
 
-![](images/img-002.png)
-{: w="674" }
+![](images/img-002.png){: w="674" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 
@@ -115,15 +113,13 @@ $$
 
 상태, 행동, 보상이 시간 순서대로 쫙 연결된 기록을 경로, 즉 Trajectory라고 한다. 부분 관측 환경에서는 상태 대신 실제로 받은 Observation을 기록하기도 한다. 여기서 재미있는 사실은,
 
-![](images/img-003.png)
-{: w="663" }
+![](images/img-003.png){: w="663" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 
 같은 작업을 시도하더라도 매 에피소드의 경로는 달라질 수 있다는 점이다.
 
-![](images/img-004.png)
-{: w="680" }
+![](images/img-004.png){: w="680" }
 
 또한 Trajectory는 반드시 전체 작업의 시작부터 끝까지를 의미하는 것은 아니다. 중간의 일부 구간만 추출한 것도 부분 경로라고 할 수 있다.
 
@@ -154,8 +150,7 @@ $$
 
 실제 에피소드별 데이터셋($D$) 저장은 다음과 같이 할 수 있다.
 
-![](images/img-005.png)
-{: w="658" }
+![](images/img-005.png){: w="658" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 
@@ -201,8 +196,7 @@ transition = {
 
 우리가 회사 근처에서 점심을 먹는다고 가정한다. 이미 맛있게 먹어 본 식당 A가 있고, 아직 가 보지 않은 B, C가 있다고 하자.
 
-![](images/img-006.png)
-{: w="665" }
+![](images/img-006.png){: w="665" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 
@@ -222,8 +216,7 @@ transition = {
 
 ---
 
-![](images/img-007.png)
-{: w="659" }
+![](images/img-007.png){: w="659" }
 
 로봇이 사과를 잡는 세 가지 방법을 학습하고 있다고 가정한다.
 
@@ -247,8 +240,7 @@ Exploration과 Exploitation을 이해하기 위해 자주 사용되는 가장 �
 
 목표는 30번의 시도 동안 최대한 많은 보상을 얻는 것이다.
 
-![](images/img-008.png)
-{: w="820" }
+![](images/img-008.png){: w="820" }
 
 아마 처음에는 여러 버튼을 눌러보고, 이후 가장 성공률이 높아 보이는 버튼을 집중적으로 선택하게 될 것이다.
 
@@ -345,8 +337,7 @@ $$
 a_t\sim\mathcal N(\mu_\theta(s_t),\sigma_\theta(s_t)^2)
 $$
 
-![](images/img-009.png)
-{: w="663" }
+![](images/img-009.png){: w="663" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 
@@ -376,8 +367,7 @@ BC로 어느 정도 기본적인 행동을 학습시켜 놓고 RL을 수행하�
 
 이것을 `Exploration` 관점에서 설명할 수 있다. 이미 성공에 가까운 행동에서 시작하면 유용한 경험을 얻기 쉬워지는 것이다. 그래도 BC가 놓친 상황이나 더 나은 행동을 찾으려면 탐색은 여전히 필요할 수 있다.
 
-![](images/img-010.png)
-{: w="667" }
+![](images/img-010.png){: w="667" }
 
 ### 7. 오늘의 핵심 정리
 
@@ -446,5 +436,4 @@ BC로 어느 정도 기본적인 행동을 학습시켜 놓고 RL을 수행하�
 
 <div class="notion-gap" style="--gap: 1"></div>
 
-![](images/img-011.png)
-{: w="666" }
+![](images/img-011.png){: w="666" }

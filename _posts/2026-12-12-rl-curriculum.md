@@ -55,8 +55,7 @@ math: true
 | 6 | Episode, Trajectory, Timestep |
 | 7 | Exploration vs. Exploitation |
 
-![](images/img-001.png)
-{: w="661" }
+![](images/img-001.png){: w="661" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 
@@ -80,8 +79,7 @@ math: true
 
 이 부분이 사실상 강화학습의 전체적인 뿌리이다. 가장 많이 보이는 개념이고, 솔직히 Part 1은 직관적으로 바로 이해되지만 이 부분은 손으로 직접 써봐야 이해가 가는 부분이다. 즉 시간을 들여서 꼭 제대로 이해하고 다음으로 넘어가야 한다. 그렇게 하지 않아서 내가 다시 여기로 돌아온 것이다.
 
-![](images/img-002.png)
-{: w="659" }
+![](images/img-002.png){: w="659" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 
@@ -140,8 +138,7 @@ math: true
 | 37 | Advantage Actor-Critic (A2C, A3C) |
 | 38 | GAE (Generalized Advantage Estimation) |
 
-![](images/img-003.png)
-{: w="654" }
+![](images/img-003.png){: w="654" }
 
 **실습:** REINFORCE와 Actor-Critic을 각각 구현하고 학습 성능 비교하기.
 
@@ -256,8 +253,7 @@ math: true
 
 ---
 
-![](images/img-004.png)
-{: w="663" }
+![](images/img-004.png){: w="663" }
 _동기 → 직관적 이해 → 시각적 이해 → 수학적 이해 → 코드 구현 → 토론 및 이해도 검증_
 
 <div class="notion-gap" style="--gap: 1"></div>
