@@ -2,7 +2,9 @@
 """Verify original article bytes, permalinks, and rendered content after migration.
 
 Run: python3 scripts/verify_site.py [path/to/built/site]
-Source bodies must remain byte-identical. Theme-generated markup may change, so
+Source bodies must remain byte-identical, except for a display width added to an
+image as `<img width="N" ...>` (2026-12-26): that exact attribute is removed
+before hashing, so the hashes still prove the original text. Theme-generated markup may change, so
 built pages are checked for ordered source text and original image references.
 """
 from pathlib import Path
@@ -16,6 +18,7 @@ import sys
 ROOT = Path(__file__).resolve().parents[1]
 manifest = json.loads((ROOT / '_data/migration.json').read_text(encoding='utf-8'))
 output = Path(sys.argv[1]).resolve() if len(sys.argv) > 1 else None
+DISPLAY_WIDTH = re.compile(rb'<img width="\d+" ')
 errors = []
 routes = {}
 
@@ -54,7 +57,8 @@ for post in manifest['posts']:
         continue
     source = path.read_bytes()
     body = re.search(rb'{% raw %}(.*){% endraw %}', source, re.S)
-    if not body or hashlib.sha256(body.group(1)).hexdigest() != post['body_sha256']:
+    original = DISPLAY_WIDTH.sub(b'<img ', body.group(1)) if body else b''
+    if not body or hashlib.sha256(original).hexdigest() != post['body_sha256']:
         errors.append(f"Archived body changed: {post['path']}")
     try:
         # Migrated front matter is JSON, which is also valid YAML.
