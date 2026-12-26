@@ -1,0 +1,22 @@
+{% assign current = page.nav %}
+{% if page.layout == 'post' or page.layout == 'journal' %}{% assign current = 'posts' %}{% endif %}
+{% if page.layout == 'tag' or page.layout == 'category' or page.layout == 'tags' or page.layout == 'categories' %}{% assign current = 'tags' %}{% endif %}
+{% if page.url == '/about/' %}{% assign current = 'about' %}{% endif %}
+{% if page.url == '/archives/' %}{% assign current = 'archives' %}{% endif %}
+<header class="wrap site-header">
+  <div class="site-header-inner">
+    <a class="site-name" href="{{ '/' | relative_url }}">{{ site.social.name }}</a>
+    <button class="icon-btn menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu" data-menu>{% include paper/icon.html name="menu" %}</button>
+    <nav id="site-nav" class="site-nav" aria-label="Primary">
+      <a href="{{ '/posts/' | relative_url }}"{% if current == 'posts' %} aria-current="page"{% endif %}>Posts</a>
+      <a href="{{ '/graphs/' | relative_url }}"{% if current == 'graphs' %} aria-current="page"{% endif %}>Graphs</a>
+      <a href="{{ '/tags/' | relative_url }}"{% if current == 'tags' %} aria-current="page"{% endif %}>Tags</a>
+      <a href="{{ '/about/' | relative_url }}"{% if current == 'about' %} aria-current="page"{% endif %}>About</a>
+      <span class="site-tools">
+        <a class="icon-btn" href="{{ '/archives/' | relative_url }}" aria-label="Archives" title="Archives"{% if current == 'archives' %} aria-current="page"{% endif %}>{% include paper/icon.html name="archive" %}</a>
+        <a class="icon-btn" href="{{ '/search/' | relative_url }}" aria-label="Search" title="Search"{% if current == 'search' %} aria-current="page"{% endif %}>{% include paper/icon.html name="search" %}</a>
+        <button class="icon-btn" type="button" aria-label="Switch light and dark" title="Switch light and dark" data-theme-toggle><span class="when-light">{% include paper/icon.html name="moon" %}</span><span class="when-dark">{% include paper/icon.html name="sun" %}</span></button>
+      </span>
+    </nav>
+  </div>
+</header>

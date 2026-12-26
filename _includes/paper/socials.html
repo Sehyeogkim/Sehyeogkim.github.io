@@ -1,0 +1,7 @@
+<span class="socials">
+{%- for entry in site.data.contact -%}
+  {%- assign url = entry.url -%}
+  {%- if entry.type == 'github' -%}{%- assign url = 'https://github.com/' | append: site.github.username -%}{%- endif -%}
+  {%- if url -%}<a class="icon-btn" href="{{ url }}" aria-label="{{ entry.type }}" title="{{ entry.type }}" target="_blank" rel="noopener noreferrer">{% include paper/icon.html name=entry.type %}</a>{%- endif -%}
+{%- endfor -%}
+</span>

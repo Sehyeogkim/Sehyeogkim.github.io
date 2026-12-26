@@ -1,0 +1,6 @@
+---
+layout: default
+---
+{% include paper/crumbs.html name="Categories" %}
+<h1 class="page-title">Categories</h1>
+<ul class="tag-row">{% for c in site.categories %}<li><a href="{{ c[0] | slugify | url_encode | prepend: '/categories/' | append: '/' | relative_url }}">{% include paper/icon.html name="hash" %}{{ c[0] }} <small>{{ c[1].size }}</small></a></li>{% endfor %}</ul>

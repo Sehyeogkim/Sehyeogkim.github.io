@@ -1,0 +1,7 @@
+---
+layout: default
+---
+{% include paper/crumbs.html parent="Categories" parent_url="/categories/" name=page.title %}
+<h1 class="page-title"><span>{{ page.title }}</span></h1>
+<p class="page-intro">{{ page.posts.size }} {% if page.posts.size == 1 %}article{% else %}articles{% endif %}.</p>
+<ul class="post-list">{% for post in page.posts %}{% include paper/post-item.html entry=post %}{% endfor %}</ul>

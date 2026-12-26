@@ -1,0 +1,16 @@
+---
+layout: default
+---
+<article class="post">
+  <a class="back" href="{{ '/posts/' | relative_url }}" data-back>{% include paper/icon.html name="left" %} Go back</a>
+  <h1 class="post-title">{{ page.title }}</h1>
+  <p class="post-item-meta">{% include paper/icon.html name="calendar" %}<time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%-d %b, %Y' }}</time>{% if page.topic %}<span>· <a href="{{ '/graphs/' | relative_url }}#{{ page.topic | slugify }}">{{ page.topic }}</a></span>{% endif %}</p>
+  <div class="content prose">{{ content }}</div>
+  <footer class="post-end">
+    {% if page.tags.size > 0 %}<ul class="tag-row">{% for tag in page.tags %}<li><a href="{{ tag | slugify | url_encode | prepend: '/tags/' | append: '/' | relative_url }}">{% include paper/icon.html name="hash" %}{{ tag }}</a></li>{% endfor %}</ul>{% endif %}
+    <nav class="post-nav" aria-label="More posts">
+      {% if page.previous %}<a rel="prev" href="{{ page.previous.url | relative_url }}">{% include paper/icon.html name="left" %}<span><small>Previous Post</small>{{ page.previous.title }}</span></a>{% else %}<span></span>{% endif %}
+      {% if page.next %}<a rel="next" class="to-right" href="{{ page.next.url | relative_url }}"><span><small>Next Post</small>{{ page.next.title }}</span>{% include paper/icon.html name="right" %}</a>{% endif %}
+    </nav>
+  </footer>
+</article>

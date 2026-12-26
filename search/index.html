@@ -1,0 +1,13 @@
+---
+layout: default
+title: Search
+nav: search
+permalink: /search/
+sitemap: false
+---
+{% include paper/crumbs.html name="Search" %}
+<h1 class="page-title">Search</h1>
+<p class="page-intro">Search any article.</p>
+<label class="search-box">{% include paper/icon.html name="search" %}<input type="search" placeholder="Titles, topics, or words inside a post" aria-label="Search posts" autocomplete="off" autofocus data-search="{{ '/assets/js/data/search.json' | relative_url }}"></label>
+<p class="search-status" role="status" data-search-status></p>
+<ul class="post-list" data-search-results></ul>

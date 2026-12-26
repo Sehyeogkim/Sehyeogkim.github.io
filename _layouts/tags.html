@@ -1,0 +1,12 @@
+---
+layout: default
+---
+{% include paper/crumbs.html name="Tags" %}
+<h1 class="page-title">Tags</h1>
+<p class="page-intro">All the topics and tags used in posts.</p>
+{% assign topic_groups = site.posts | group_by: 'topic' | sort: 'size' | reverse %}
+<h2 class="list-heading">Topics</h2>
+<ul class="tag-row">{% assign topic_slugs = '|' %}{% for group in topic_groups %}{% assign sl = group.name | slugify %}{% assign topic_slugs = topic_slugs | append: sl | append: '|' %}<li><a href="{{ '/graphs/' | relative_url }}#{{ sl }}">{% include paper/icon.html name="hash" %}{{ group.name }} <small>{{ group.size }}</small></a></li>{% endfor %}</ul>
+<h2 class="list-heading">Tags</h2>
+{% assign names = '' | split: '' %}{% for t in site.tags %}{% assign names = names | push: t[0] %}{% endfor %}{% assign names = names | sort_natural %}
+<ul class="tag-row">{% for t in names %}{% assign sl = t | slugify %}{% capture probe %}|{{ sl }}|{% endcapture %}{% unless topic_slugs contains probe %}<li><a href="{{ sl | url_encode | prepend: '/tags/' | append: '/' | relative_url }}">{% include paper/icon.html name="hash" %}{{ t }} <small>{{ site.tags[t].size }}</small></a></li>{% endunless %}{% endfor %}</ul>

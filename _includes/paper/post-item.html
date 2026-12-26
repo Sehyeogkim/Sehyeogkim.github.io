@@ -1,0 +1,9 @@
+{%- comment -%} One line in a post list. Archived summaries repeat the title, so it is removed. {%- endcomment -%}
+{%- assign entry = include.entry -%}
+{%- assign summary = entry.description | default: entry.excerpt | strip_html | strip -%}
+{%- if entry.legacy_html -%}{%- assign summary = summary | remove_first: entry.title | strip -%}{%- endif -%}
+<li class="post-item" {{ include.attrs }}>
+  <a class="post-item-title" href="{{ entry.url | relative_url }}">{{ entry.title }}</a>
+  <p class="post-item-meta">{% include paper/icon.html name="calendar" %}{% if entry.date %}<time datetime="{{ entry.date | date_to_xmlschema }}">{{ entry.date | date: '%-d %b, %Y' }}</time>{% endif %}{% if entry.topic %}<span>· {{ entry.topic }}</span>{% endif %}</p>
+  {% if summary != '' %}<p class="post-item-summary">{{ summary | truncate: 150 | escape }}</p>{% endif %}
+</li>

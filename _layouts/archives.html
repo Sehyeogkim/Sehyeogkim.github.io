@@ -1,31 +1,11 @@
 ---
-layout: page
-# The Archives of posts.
+layout: default
 ---
-
-{% include lang.html %}
-
-{% assign df_strftime_m = site.data.locales[lang].df.archives.strftime | default: '/ %m' %}
-{% assign df_dayjs_m = site.data.locales[lang].df.archives.dayjs | default: '/ MM' %}
-
-<div id="archives" class="pl-xl-3">
-  {% for post in site.posts %}
-    {% assign cur_year = post.date | date: '%Y' %}
-
-    {% if cur_year != last_year %}
-      {% unless forloop.first %}</ul>{% endunless %}
-
-      <time class="year lead d-block">{{ cur_year }}</time>
-      {{ '<ul class="list-unstyled">' }}
-
-      {% assign last_year = cur_year %}
-    {% endif %}
-
-    <li>
-      <time class="vc-archive-date" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%b %d' }}</time>
-      <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
-    </li>
-
-    {% if forloop.last %}</ul>{% endif %}
-  {% endfor %}
-</div>
+{% include paper/crumbs.html name="Archives" %}
+<h1 class="page-title">Archives</h1>
+<p class="page-intro">All the articles I've archived.</p>
+{% assign years = site.posts | group_by_exp: 'post', "post.date | date: '%Y'" %}
+{% for year in years %}<section class="archive-year"><h2>{{ year.name }} <sup>{{ year.items.size }}</sup></h2>
+{% assign months = year.items | group_by_exp: 'post', "post.date | date: '%B'" %}
+{% for month in months %}<div class="archive-month"><h3>{{ month.name }} <sup>{{ month.items.size }}</sup></h3>
+<ul>{% for post in month.items %}<li><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%d' }}</time><a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>{% endfor %}</ul></div>{% endfor %}</section>{% endfor %}

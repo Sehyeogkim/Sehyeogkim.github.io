@@ -1,0 +1,21 @@
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  {% seo title=false %}
+  <title>{% unless page.url == '/' %}{{ page.title }} | {% endunless %}{{ site.social.name }}</title>
+  {% include_cached favicons.html %}
+  <link rel="alternate" type="application/atom+xml" title="{{ site.title }}" href="{{ '/feed.xml' | relative_url }}">
+  {% assign version = site.time | date: '%s' %}
+  <script>(function(){var t;try{t=localStorage.getItem('theme')}catch(e){}if(t!=='light'&&t!=='dark')t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t})()</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans+Code:ital,wght@0,400..700;1,400..700&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="{{ '/assets/css/jekyll-theme-chirpy.css' | relative_url }}?v={{ version }}">
+  <script defer src="{{ '/assets/js/paper.js' | relative_url }}?v={{ version }}"></script>
+  {% if page.layout == 'post' and page.math %}{% if content contains '$' or content contains '\(' or content contains '\[' %}
+  <script src="{{ '/assets/js/data/mathjax.js' | relative_url }}"></script>
+  <script async src="{{ site.data.origin.cors.mathjax.js }}"></script>
+  {% endif %}{% endif %}
+  {% if page.mermaid %}<script defer src="{{ site.data.origin.cors.mermaid.js }}"></script>{% endif %}
+</head>

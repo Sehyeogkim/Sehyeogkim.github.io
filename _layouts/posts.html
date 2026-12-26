@@ -1,0 +1,14 @@
+---
+layout: default
+---
+{% capture crumb %}Posts (Page {{ page.page_number }}){% endcapture %}
+{% include paper/crumbs.html name=crumb %}
+<h1 class="page-title">Posts</h1>
+<p class="page-intro">All the articles I've posted.</p>
+<ul class="post-list">{% for post in page.page_posts %}{% include paper/post-item.html entry=post %}{% endfor %}</ul>
+{% assign prev = page.page_number | minus: 1 %}{% assign next = page.page_number | plus: 1 %}
+<nav class="pager" aria-label="Pages">
+  {% if prev > 0 %}<a rel="prev" href="{% if prev == 1 %}{{ '/posts/' | relative_url }}{% else %}{{ '/posts/' | append: prev | append: '/' | relative_url }}{% endif %}">{% include paper/icon.html name="left" %} Prev</a>{% else %}<span class="off">{% include paper/icon.html name="left" %} Prev</span>{% endif %}
+  <span>{{ page.page_number }} / {{ page.page_total }}</span>
+  {% if next <= page.page_total %}<a rel="next" href="{{ '/posts/' | append: next | append: '/' | relative_url }}">Next {% include paper/icon.html name="right" %}</a>{% else %}<span class="off">Next {% include paper/icon.html name="right" %}</span>{% endif %}
+</nav>

@@ -1,17 +1,10 @@
 ---
-layout: page
+layout: default
 ---
-{% unless page.collection == 'tabs' %}<h1 class="dynamic-title">{{ page.title }}</h1>{% endunless %}
-{% include study-context.html %}
-{% if page.intro and study_context == false %}<p class="journal-intro">{{ page.intro }}</p>{% endif %}
+{% include paper/crumbs.html parent="Posts" parent_url="/posts/" name=page.title %}
+<h1 class="page-title">{{ page.title }}</h1>
+{% if page.intro %}<p class="page-intro">{{ page.intro }}</p>{% endif %}
 {{ content }}
-{% if page.show_sections %}
-<nav class="journal-sections" aria-label="Browse sections">
-  <a href="{{ '/study/' | relative_url }}"><strong>Study</strong><span>AI · Mechanical · CS</span></a>
-  <a href="{{ '/essay/' | relative_url }}"><strong>Essay</strong><span>Thoughts and direction</span></a>
-  <a href="{{ '/leisure/' | relative_url }}"><strong>Leisure</strong><span>Fitness · Hiking · Travel</span></a>
-</nav>
-{% endif %}
 {% assign journal_pages = site.pages | where: 'journal', true %}
 {% assign journal_posts = site.posts | where: 'journal', true %}
 {% assign entries = journal_pages | concat: journal_posts %}
@@ -24,28 +17,8 @@ layout: page
 {% assign sorted_dated = '' | split: ',' %}
 {% for key in ordered_keys %}{% assign index = key | split: '|' | last | plus: 0 %}{% assign one_entry = dated | slice: index, 1 %}{% assign sorted_dated = sorted_dated | concat: one_entry %}{% endfor %}
 {% assign entries = sorted_dated | concat: undated %}
-<section class="journal-browser" data-journal aria-label="Article collection">
-  <div class="journal-tools" hidden>
-    <label for="journal-search">Search these notes</label>
-    <input id="journal-search" type="search" placeholder="Search titles, topics, or keywords" autocomplete="off" data-journal-search>
-    <p class="journal-status" data-journal-status role="status" aria-live="polite"></p>
-  </div>
-  <div id="post-list" class="journal-grid vc-grid" data-journal-grid>
-    {% assign shown = 0 %}
-    {% for entry in entries %}
-      {% assign include_entry = true %}
-      {% if page.path_filter %}
-        {% assign prefix_length = page.path_filter | size %}
-        {% assign prefix = entry.url | slice: 0, prefix_length %}
-        {% if prefix != page.path_filter %}{% assign include_entry = false %}{% endif %}
-      {% endif %}
-      {% if include_entry %}
-        {% include journal-card.html entry=entry %}
-        {% assign shown = shown | plus: 1 %}
-      {% endif %}
-    {% endfor %}
-  </div>
-  {% if shown == 0 %}<p class="journal-empty">No posts in this section yet.</p>{% endif %}
-  <p class="journal-empty" data-journal-empty hidden>No posts match your search.</p>
-  <button class="vc-button journal-more" data-journal-more type="button" hidden>Show more</button>
-</section>
+{% assign shown = 0 %}
+<ul class="post-list">
+{% for entry in entries %}{% assign include_entry = true %}{% if page.path_filter %}{% assign prefix_length = page.path_filter | size %}{% assign prefix = entry.url | slice: 0, prefix_length %}{% if prefix != page.path_filter %}{% assign include_entry = false %}{% endif %}{% endif %}{% if include_entry %}{% include paper/post-item.html entry=entry %}{% assign shown = shown | plus: 1 %}{% endif %}{% endfor %}
+</ul>
+{% if shown == 0 %}<p>No posts in this section yet.</p>{% endif %}

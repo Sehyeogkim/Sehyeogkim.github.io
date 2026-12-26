@@ -1,0 +1,60 @@
+# The map on /graphs/. Dots (posts) are added by themselves from each post's `topic`.
+# When a new topic appears, give it an area here and link it to what it builds on.
+#   areas: the three colours. Topics not listed anywhere use their study_area.
+#   links: from = the foundation, to = what builds on it, why = shown on the page.
+areas:
+  - id: engineering
+    name: Engineering & Math
+    topics: [Engineering Mathematics, Thermodynamics, Heat transfer, Gas Dynamics, Fluid Mechanics, Viscous Flow, Computational Fluid Dynamics, Continuum Mechanics, Solid Mechanics, Finite Element Method, Computational Linear Algebra, Blood Flow and Metabolism, CardioVascular Diseases]
+  - id: ai
+    name: AI
+    topics: [Machine Learning, Deep learning, Sensitivity Analysis, Transformer, LLM, Agentic AI Theory, Claude, Game]
+  - id: robotics
+    name: Robotics
+    topics: [VLA, Pi series, WAM, Cosmos, Industry, Reinforcement Learning]
+# Posts filed under another topic, shown on the map where their content belongs.
+moves:
+  /blog/ai/machine-learning/ch4-laminar-flow/: Viscous Flow
+  /blog/ai/machine-learning/ch4-laminar-flow-stokes-first-theorem/: Viscous Flow
+  /blog/ai/machine-learning/ch4-laminar-flow-hele-shaw-flow/: Viscous Flow
+  /blog/ai/machine-learning/ch5-low-reynolds-number-flow-stokes-flow-part1/: Viscous Flow
+links:
+  - { from: Thermodynamics, to: Gas Dynamics, why: "압축성 유동은 엔트로피와 상태방정식 위에 서 있다" }
+  - { from: Fluid Mechanics, to: Gas Dynamics, why: "유체의 보존 법칙에 압축성을 더한다" }
+  - { from: Thermodynamics, to: Heat transfer, why: "에너지 보존에서 열이 얼마나 빨리 전달되는지로" }
+  - { from: Fluid Mechanics, to: Heat transfer, why: "대류 열전달은 유동이 결정한다" }
+  - { from: Engineering Mathematics, to: Fluid Mechanics, why: "지배방정식은 미분방정식이다" }
+  - { from: Engineering Mathematics, to: Viscous Flow, why: "점성 유동의 해석해를 미분방정식으로 구한다" }
+  - { from: Fluid Mechanics, to: Viscous Flow, why: "Navier-Stokes를 점성 중심으로 깊게" }
+  - { from: Fluid Mechanics, to: Blood Flow and Metabolism, why: "혈류는 관 속을 흐르는 맥동 유동이다" }
+  - { from: Viscous Flow, to: Blood Flow and Metabolism, why: "Poiseuille 유동과 혈액 점도" }
+  - { from: Blood Flow and Metabolism, to: CardioVascular Diseases, why: "혈류 이상이 플라크와 동맥류로 이어진다" }
+  - { from: Solid Mechanics, to: CardioVascular Diseases, why: "혈관벽과 플라크가 받는 응력" }
+  - { from: Continuum Mechanics, to: Solid Mechanics, why: "응력, 변형률 텐서가 공통 언어" }
+  - { from: Continuum Mechanics, to: Viscous Flow, why: "같은 보존 법칙, 다른 구성방정식" }
+  - { from: Solid Mechanics, to: Finite Element Method, why: "평형방정식을 약형식으로 바꿔 푼다" }
+  - { from: Viscous Flow, to: Computational Fluid Dynamics, why: "Navier-Stokes를 격자 위에서 이산화" }
+  - { from: Heat transfer, to: Computational Fluid Dynamics, why: "열전도 문제가 이산화의 첫 예제" }
+  - { from: Computational Fluid Dynamics, to: Computational Linear Algebra, why: "이산화하면 결국 큰 Ax=b를 풀게 된다" }
+  - { from: Finite Element Method, to: Computational Linear Algebra, why: "강성 행렬을 푸는 문제" }
+  - { from: Engineering Mathematics, to: Computational Linear Algebra, why: "선형계와 고유값" }
+  - { from: Computational Linear Algebra, to: Machine Learning, why: "최소제곱, SVD가 회귀와 차원축소의 바탕" }
+  - { from: Machine Learning, to: Deep learning, why: "손실함수, 최적화, 확률 모델을 신경망으로 확장" }
+  - { from: Machine Learning, to: Sensitivity Analysis, why: "가우시안 프로세스, 랜덤 포레스트로 변수의 영향을 본다" }
+  - { from: Computational Fluid Dynamics, to: Sensitivity Analysis, why: "시뮬레이션 입력 중 무엇이 결과를 바꾸는지" }
+  - { from: Deep learning, to: Transformer, why: "Attention으로 가는 신경망" }
+  - { from: Transformer, to: LLM, why: "언어 모델의 뼈대" }
+  - { from: LLM, to: Agentic AI Theory, why: "LLM에 도구와 기억을 붙인다" }
+  - { from: Agentic AI Theory, to: Claude, why: "에이전트 개념을 실제 도구로" }
+  - { from: Agentic AI Theory, to: Game, why: "AI가 게임을 만들고 즐기는 방식을 바꾼다" }
+  - { from: Transformer, to: VLA, why: "시각, 언어, 행동을 토큰으로 묶는다" }
+  - { from: Deep learning, to: VLA, why: "Diffusion에서 flow matching 행동 생성으로" }
+  - { from: VLA, to: Pi series, why: "VLA의 대표 계보 π₀ → π₀.₇" }
+  - { from: VLA, to: WAM, why: "행동과 함께 미래 장면까지 예측한다" }
+  - { from: Deep learning, to: WAM, why: "비디오 생성 모델이 월드 모델이 된다" }
+  - { from: WAM, to: Cosmos, why: "월드 모델로 로봇 데이터를 생성한다" }
+  - { from: VLA, to: Industry, why: "연구가 실제 로봇 제품으로" }
+  - { from: WAM, to: Industry, why: "Dyna의 월드 액션 모델" }
+  - { from: Machine Learning, to: Reinforcement Learning, why: "기댓값, 추정, 함수 근사" }
+  - { from: Deep learning, to: Reinforcement Learning, why: "Q-Table을 신경망으로 바꾸면 DQN" }
+  - { from: Reinforcement Learning, to: Pi series, why: "π*₀.₆ RECAP은 경험으로 VLA를 개선한다" }

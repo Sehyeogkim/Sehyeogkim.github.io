@@ -1,0 +1,41 @@
+---
+layout: default
+title: Graphs
+nav: graphs
+permalink: /graphs/
+---
+{% include paper/crumbs.html name="Graphs" %}
+<h1 class="page-title">Graphs</h1>
+<p class="page-intro">What I've studied, how it connects, and when.</p>
+
+<div class="kg" data-kg>
+  <div class="kg-bar">
+    <div class="kg-views" role="group" aria-label="View">
+      <button type="button" data-view="graph" data-note="Each circle is a topic, each dot is a post. Pick a topic to see what it builds on." aria-pressed="true">Connections</button>
+      <button type="button" data-view="time" data-note="Each dot is a post. Posts written within days of each other are stacked side by side." aria-pressed="false">Timeline</button>
+    </div>
+    <ul class="kg-legend">{% for area in site.data.knowledge_graph.areas %}<li><i style="background:var(--g-{{ area.id }})"></i>{{ area.name }}</li>{% endfor %}</ul>
+  </div>
+  <p class="kg-note" data-kg-note>Each circle is a topic, each dot is a post. Pick a topic to see what it builds on.</p>
+  <div class="kg-time">
+    <button type="button" class="kg-play" data-kg-play>Play</button>
+    <input type="range" min="0" step="1" data-kg-range aria-label="Show what I had studied by this month">
+    <output data-kg-now></output>
+  </div>
+  <div class="kg-stage">
+    <svg data-kg-svg role="group" aria-label="Map of study topics. Each large circle is a topic, each dot is a post."></svg>
+    <div class="kg-tip" data-kg-tip hidden></div>
+  </div>
+  <section class="kg-panel" data-kg-panel aria-live="polite"></section>
+</div>
+
+<noscript><p>The map needs JavaScript. All posts are on the <a href="{{ '/archives/' | relative_url }}">Archives</a> page.</p></noscript>
+
+<script type="application/json" id="kg-data">
+{"areas":{{ site.data.knowledge_graph.areas | jsonify }},"moves":{{ site.data.knowledge_graph.moves | jsonify }},"links":{{ site.data.knowledge_graph.links | jsonify }},"posts":[
+{%- assign ordered = site.posts | where_exp: 'p', 'p.topic != nil' | reverse -%}
+{%- for p in ordered -%}[{{ p.title | jsonify }},{{ p.url | relative_url | jsonify }},"{{ p.date | date: '%Y-%m-%d' }}",{{ p.topic | jsonify }},{{ p.study_area | jsonify }}]{% unless forloop.last %},{% endunless %}{%- endfor -%}
+]}
+</script>
+{% assign version = site.time | date: '%s' %}
+<script defer src="{{ '/assets/js/graph.js' | relative_url }}?v={{ version }}"></script>
