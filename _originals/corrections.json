@@ -184,6 +184,18 @@
 ]
 },
 "2024-03-24-gas-dynamics-ch-3-control-volume-analysis-pressure-e-eqbernoullis-eq-0f377567.html": {
+"content": [
+[
+1411,
+"dq=",
+""
+],
+[
+1450,
+"열역학제1법칙은시스템에작용하는모든열에관한",
+"Tds식은Reversible,Irreversible모두성립하는"
+]
+],
 "spelling": [
 [
 66,
@@ -276,6 +288,16 @@
 [
 804,
 "반",
+""
+],
+[
+1276,
+"이유는Darc",
+"리고Mood"
+],
+[
+1325,
+"기때문이",
 ""
 ],
 [
@@ -540,6 +562,23 @@
 ]
 },
 "2024-03-25-gas-dynamics-ch-5-varying-area-adiabatic-flow-part4-converging-diverging-nozzle-8002fdfc.html": {
+"content": [
+[
+1327,
+"4.",
+".4"
+],
+[
+1343,
+"",
+"(위그림의64.26은6.426이맞다)"
+],
+[
+1387,
+"4.",
+".4"
+]
+],
 "markup": [
 [
 "<em>",
@@ -1269,6 +1308,13 @@
 ]
 },
 "2024-03-28-heat-and-mass-transfer-ch-3-1-dimensional-steady-state-conduction-area-change-48d60ae2.html": {
+"content": [
+[
+496,
+",b'",
+""
+]
+],
 "spelling": [
 [
 654,
@@ -1646,6 +1692,16 @@
 "d"
 ],
 [
+749,
+"발산",
+"gradient"
+],
+[
+799,
+"발산",
+"gradient"
+],
+[
 917,
 "x/∂ϕ",
 "ϕ/∂x"
@@ -1777,6 +1833,16 @@
 },
 "2024-03-31-fluid-mechanics-ch-6-turbulence-modeling-62f07462.html": {
 "content": [
+[
+415,
+"또란들Prandtl은",
+"Boussinesq는"
+],
+[
+770,
+"Karman",
+"또란들Prandtl"
+],
 [
 1672,
 "",
@@ -1935,6 +2001,16 @@
 "2024-04-02-fluid-mechanics-ch-7-flow-past-immersed-bodies-flow-separation-8975f264.html": {
 "content": [
 [
+151,
+"로",
+"에"
+],
+[
+184,
+"이발생하고",
+"까지더해지면"
+],
+[
 608,
 "x",
 "y"
@@ -1943,6 +2019,21 @@
 643,
 "y/du",
 "u/dy"
+],
+[
+780,
+"",
+"dp/dx=0이라"
+],
+[
+792,
+"→Adver",
+"만있고Flow"
+],
+[
+801,
+"ressuregradient였",
+"aration은없"
 ]
 ],
 "spelling": [
@@ -2510,6 +2601,18 @@
 ]
 },
 "2024-04-10-engineering-mathematics-ch-6-laplace-transform-concepts-113ae7c6.html": {
+"content": [
+[
+299,
+"(e^st)^2",
+"e^(t^2)"
+],
+[
+333,
+"st",
+"(t^2-st)"
+]
+],
 "spelling": [
 [
 243,
@@ -2534,6 +2637,11 @@
 181,
 "*",
 ""
+],
+[
+467,
+"IntegralMethod를",
+"Convolution을"
 ]
 ],
 "spelling": [
@@ -2893,6 +3001,16 @@
 "2024-04-18-thermodynamics-ch-3-energy-equation-and-1st-law-of-td-c8ad81cb.html": {
 "content": [
 [
+632,
+"Flowwork(",
+""
+],
+[
+653,
+")",
+""
+],
+[
 1267,
 "거리가",
 "상호작용이"
@@ -3030,6 +3148,21 @@
 1826,
 "h/Ql",
 "l/Qh"
+],
+[
+1856,
+"",
+"("
+],
+[
+1861,
+"^k/",
+")^(("
+],
+[
+1867,
+"이용",
+")/k)이용,밑의그림의지수도(k-1)/k가맞다"
 ],
 [
 2014,
@@ -3988,6 +4121,18 @@
 ]
 },
 "2024-09-21-cerebral-circulation-composition-372bd07a.html": {
+"content": [
+[
+955,
+"반지름이큰",
+"큰artery의"
+],
+[
+1624,
+"근육",
+"탄성"
+]
+],
 "spelling": [
 [
 59,
@@ -4052,6 +4197,11 @@
 216,
 "",
 "대"
+],
+[
+246,
+"15~20%의",
+"인구의2~5%정도"
 ],
 [
 303,
@@ -4180,6 +4330,11 @@
 46,
 "대",
 ""
+],
+[
+311,
+"증가",
+"급변"
 ],
 [
 1032,
@@ -4397,6 +4552,23 @@
 ]
 },
 "2024-09-24-cardiovascular-disease-aneurysm-part2-mra-0ceb2151.html": {
+"content": [
+[
+381,
+"결국,",
+"하지만여기서"
+],
+[
+389,
+"점점비동기화",
+"RF펄스를계속받아서종축으로회복이덜된"
+],
+[
+558,
+"화상태-비동기",
+""
+]
+],
 "spelling": [
 [
 192,
@@ -4511,6 +4683,13 @@
 ]
 },
 "2024-09-24-ch3-1-classification-perceptron-eb9930c0.html": {
+"content": [
+[
+501,
+"h(x)=",
+""
+]
+],
 "spelling": [
 [
 415,
@@ -4585,6 +4764,16 @@
 160,
 "소",
 "대"
+],
+[
+287,
+"logistic",
+"sigmoid"
+],
+[
+332,
+"sigmoid",
+"logistic"
 ]
 ],
 "spelling": [
@@ -4616,6 +4805,13 @@
 ]
 },
 "2024-09-25-ch4-gradient-decent-algorithm-bb636507.html": {
+"content": [
+[
+1014,
+"",
+"(momentum)"
+]
+],
 "spelling": [
 [
 24,
@@ -4945,6 +5141,13 @@
 ]
 },
 "2024-09-30-ch2-conservation-laws-part1-b81ae9a1.html": {
+"content": [
+[
+761,
+"gradient",
+"divergence"
+]
+],
 "spelling": [
 [
 129,
@@ -4981,9 +5184,19 @@
 "2024-09-30-ch2-conservation-laws-part2-bd80a4d3.html": {
 "content": [
 [
+571,
+"",
+"1/2"
+],
+[
 962,
 "shear",
 "normal"
+],
+[
+1482,
+"in",
+""
 ]
 ],
 "spelling": [
@@ -5295,6 +5508,16 @@
 1332,
 "",
 ")"
+],
+[
+1382,
+"점성",
+"운동량"
+],
+[
+1811,
+"O",
+"P"
 ]
 ],
 "markup": [
@@ -5999,6 +6222,16 @@
 "2024-11-24-ch4-laminar-flow-c9d7693c.html": {
 "content": [
 [
+1428,
+"0일때",
+"R_1벽면에서"
+],
+[
+1434,
+"가무한으로가는것은불가능하",
+"=0이"
+],
+[
 2013,
 "-",
 ""
@@ -6299,6 +6532,21 @@
 "2024-11-26-ch5-low-reynolds-number-flow-stokes-flow-part1-f1b8c02a.html": {
 "content": [
 [
+508,
+"okes",
+"rouhal"
+],
+[
+518,
+"",
+"의역수"
+],
+[
+1383,
+"이거울로mirroring한",
+"을방향만반대로뒤집은"
+],
+[
 1454,
 "Body",
 "Surface"
@@ -6594,6 +6842,16 @@
 670,
 "*",
 "i"
+],
+[
+841,
+"dΦ/dy",
+"Φ"
+],
+[
+849,
+"",
+"수직방향"
 ]
 ],
 "markup": [
@@ -6645,6 +6903,11 @@
 2727,
 "2",
 "1"
+],
+[
+2804,
+"-",
+"와"
 ],
 [
 2927,
@@ -6830,6 +7093,18 @@
 ]
 },
 "2024-12-11-generative-adversarial-networkgan-8fff5d99.html": {
+"content": [
+[
+110,
+"데이터를",
+"정답을"
+],
+[
+137,
+"",
+"정답"
+]
+],
 "spelling": [
 [
 263,
@@ -7007,6 +7282,11 @@
 },
 "2024-12-11-pre-trained-model-transfer-learning-89cf8306.html": {
 "content": [
+[
+620,
+"segment",
+"classific"
+],
 [
 1106,
 "분류",
@@ -7692,6 +7972,11 @@
 "2025-01-31-ch1-kinematics-part5-time-rate-of-change-of-a-material-element-faf22351.html": {
 "content": [
 [
+680,
+"초기",
+"현재"
+],
+[
 797,
 "",
 "의trace"
@@ -7924,9 +8209,24 @@
 "A"
 ],
 [
+1369,
+"B",
+"A"
+],
+[
+1441,
+"orFragment",
+""
+],
+[
 1801,
 "빛",
 "X선"
+],
+[
+2022,
+"OCT",
+"microCT,histology"
 ],
 [
 2048,
@@ -8188,6 +8488,13 @@
 ]
 },
 "2025-04-11-ch1-introduction-to-vectors-and-tensors-part1b-731f41f1.html": {
+"content": [
+[
+1192,
+"평면",
+"직선"
+]
+],
 "spelling": [
 [
 45,
@@ -10234,6 +10541,11 @@
 "U"
 ],
 [
+3021,
+"이",
+"의선형결합이항상"
+],
+[
 3266,
 "vector",
 "matrix"
@@ -11294,6 +11606,13 @@
 ]
 },
 "2025-09-04-gaussian-process-regressiongrp-adba6ddf.html": {
+"content": [
+[
+1773,
+"linear",
+"smooth"
+]
+],
 "markup": [
 [
 "<em>",
@@ -11409,6 +11728,16 @@
 },
 "2025-09-04-random-forest-64bd6dc2.html": {
 "content": [
+[
+215,
+"치기로",
+"를뻗어"
+],
+[
+254,
+"tion",
+"nce"
+],
 [
 2518,
 "randomfores",
@@ -11556,6 +11885,16 @@
 1350,
 "",
 "가fullrank면A"
+],
+[
+1874,
+"",
+"sparse"
+],
+[
+1890,
+"",
+"0을최대한유지하면"
 ]
 ],
 "markup": [
@@ -12348,6 +12687,31 @@
 "-1"
 ],
 [
+1182,
+"모든학과의평균으",
+"학과별"
+],
+[
+1226,
+"경쟁력이높은",
+""
+],
+[
+1235,
+"기준으로",
+"구분하지않고"
+],
+[
+1249,
+"경쟁력",
+"합격률"
+],
+[
+1259,
+"의대,",
+""
+],
+[
 1402,
 "공분산",
 "상관계수"
@@ -12523,6 +12887,11 @@
 821,
 "제약조건",
 "항"
+],
+[
+1002,
+"Trapezoidalrule을활용하여",
+""
 ],
 [
 1047,
@@ -12882,6 +13251,11 @@
 1798,
 "가속해있는",
 "와conjugate인"
+],
+[
+2813,
+"AP",
+"LE"
 ]
 ],
 "spelling": [
@@ -13025,6 +13399,11 @@
 "-"
 ],
 [
+1663,
+"차수를더적",
+"weight를더작"
+],
+[
 1927,
 "gna",
 ""
@@ -13151,6 +13530,11 @@
 "2025-09-28-ch7-state-of-equation-last-of-direct-method-b040537e.html": {
 "content": [
 [
+518,
+"QR분해가가능한",
+"well-conditioned인"
+],
+[
 623,
 "ingular",
 "quare"
@@ -13199,6 +13583,11 @@
 2556,
 "열",
 "행"
+],
+[
+2631,
+"대각성분을1로만들고,",
+""
 ]
 ],
 "spelling": [
@@ -13412,6 +13801,16 @@
 350,
 "ambridge",
 "hicago,Chalmers"
+],
+[
+1357,
+"++",
+""
+],
+[
+1381,
+"++",
+""
 ],
 [
 2356,

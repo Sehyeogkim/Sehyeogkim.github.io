@@ -43,7 +43,7 @@ b. iterative methods. → for large sparse matrix</p>
 </ol>
 <p>자 지난시간에는 아주 빠르게 Linear Algebra를 한번 쭉 살펴보았고, 이제 진짜 computer을 이용해서 Matrix Eq을 어떻게 효과적으로 구할 수 있을지에 대해서 살펴보자. 그 전에 projector Matrix를 정의하고<br />
 jeffdissel.tistory.com</p>
-<p>A가 QR분해가 가능한지 아닌지를 판별하기 위해 (condition Number)를 정의하였고, 이를 위해 EVD가 필요하였다.</p>
+<p>A가 well-conditioned인지 아닌지를 판별하기 위해 (condition Number)를 정의하였고, 이를 위해 EVD가 필요하였다.</p>
 <p><strong>Eigen Value Decomposition(EVD)</strong></p>
 <p>뿐만아니라, A가 m x n (m &gt; n) nonsquare Matrix인 경우에는 EVD가 사용불가능하므로, SVD를 이용하여 spectral norm(tool to get condition Number)를 구하여, 해의 존재가능성을 살펴보았다.</p>
 <p><strong>Singular Value Decomposition(SVD)</strong></p>
@@ -111,7 +111,7 @@ jeffdissel.tistory.com</p>
 <p><img width="840" alt="Ch7 State of Equation - last of direct method." src="./images/img-015.png" /></p>
 <p>하지만, 여기서 Gaussian elimination을 잘생각해보면, 우리가 하나의 행에서 다른 행을 빼는 연산을 통해서, left non diagonal component를 0으로 만들어주는 작업을 계속 진행하였다.</p>
 <p><img width="340" alt="Ch7 State of Equation - last of direct method." src="./images/img-016.png" /></p>
-<p>위 loop를 잘보면, 빼는 연산을 하기 이전에 대각 성분을 1로 만들고, 모든 다른 요소들을 대각성분으로 나누는 작업을 진행하였다.</p>
+<p>위 loop를 잘보면, 빼는 연산을 하기 이전에 모든 다른 요소들을 대각성분으로 나누는 작업을 진행하였다.</p>
 <p><img width="240" alt="Ch7 State of Equation - last of direct method." src="./images/img-017.png" /></p>
 <p>여기서 나누는 숫자를 <strong>Pivot</strong>이라 부르고 위 경우 uk,k 대각성분이 pivot인 상황.</p>
 <p>문제는 만약에 나누는 숫자가 0 or 굉장히 작은 숫자라면, → inf error.</p>

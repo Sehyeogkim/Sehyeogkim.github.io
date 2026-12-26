@@ -76,9 +76,9 @@ github.com</p>
 <p>Example of Linear elastic Weak form Ufl equation.</p>
 <p><img width="860" alt="ch (?) Fenicsx and Parallel Computing" src="./images/img-010.png" /></p>
 <p>fem의 핵심은 Strong form → weak form이고, 최종적인 weakform의 식을 그대로 ufl library를 이용해서 구현할 수 있다. (가장 큰 장점: 수학적 문법이 python 코드로 가능)</p>
-<h2>2. Inner Kernel FFCX changes Python to C++</h2>
+<h2>2. Inner Kernel FFCX changes Python to C</h2>
 <p><img width="440" alt="ch (?) Fenicsx and Parallel Computing" src="./images/img-011.png" /></p>
-<p>결국 컴퓨터 CPU 노드 연산을 하기 위해서 우리는 C++로 언어를 바꾸어야한다. 이 작업을 이제 <strong>FFCX library</strong>가 진행을 해준다.</p>
+<p>결국 컴퓨터 CPU 노드 연산을 하기 위해서 우리는 C로 언어를 바꾸어야한다. 이 작업을 이제 <strong>FFCX library</strong>가 진행을 해준다.</p>
 <p>더하여 <strong>Basix</strong>는 FEM의 가장 cornerstone인 Basis function을 정의하고, domain에 맞게 함수를 설정한다.</p>
 <p><img alt="ch (?) Fenicsx and Parallel Computing" src="./images/img-012.png" /></p>
 <p>Simple hat form basis function(Linear)</p>

@@ -36,7 +36,7 @@ jeffdissel.tistory.com</p>
 <p>벽근처의 stress를 크게 laminar, turbulent stress로 분할 할 수 있었다.</p>
 <p>지금도 그렇고, 난류에 대해서 연구하는 사람들이 굉장히 많다. Time average Reynolds stress를 수학적으로 표현하고 싶어서...</p>
 <p>한번 과거에서 현대까지, <strong>Reynolds stress를 어떻게 표현 했는지</strong> 알아보는 시간을 가지자.</p>
-<p>먼저 또란들 Prandtl 은 turbulence stress를 다음과 같이 표현했다.</p>
+<p>먼저 Boussinesq 는 turbulence stress를 다음과 같이 표현했다.</p>
 <p><img width="290" alt="[Fluid mechanics] Ch 6. Turbulence modeling" src="./images/img-001.png" /></p>
 <p>어디서 많이 본 식 아닌가? 그냥 Laminar stress에서 앞에 점성계수만 바꾼 거다 ㅋㅋ</p>
 <p>근데 그럴싸하다. 그니까 turbulent stress라는 개념 자체를 생각해보면, 유체가 위아래로 요동치니까, 위아래로 Momentum exchange를 더더더더 하게 된다. Momentum exchange가 결국 위아래 속도의 y방향 gradient라고 생각 할 수 있다.</p>
@@ -45,7 +45,7 @@ jeffdissel.tistory.com</p>
 <p>하지만 질문의 답은 질문을 낳는다. Eddy viscosity 는 어케 정의?</p>
 <p>먼저 <strong>Eddy</strong>의 정의는 지표면위로 유체가 오른쪽으로 지나가고 있을때, 빨간색으로 회전하는 녀석들이다.</p>
 <p><img width="480" alt="[Fluid mechanics] Ch 6. Turbulence modeling" src="./images/img-002.jpg" /></p>
-<p>Karman은 이 'Eddy의 사이즈가 클 수록 turbulent stress가 크다'라고 하였고 이 사이즈 = <strong>Mixing length (l)</strong> 로 정의 하였다. 각 eddy마다 지름이나, 반지름 같은 mixing length가 있다고 한것이다.</p>
+<p>또란들 Prandtl 은 이 'Eddy의 사이즈가 클 수록 turbulent stress가 크다'라고 하였고 이 사이즈 = <strong>Mixing length (l)</strong> 로 정의 하였다. 각 eddy마다 지름이나, 반지름 같은 mixing length가 있다고 한것이다.</p>
 <p>여기까지는 뭔가 술술 이해가 된다.</p>
 <p>마지막으로 mixing length에 관한 식을 세우는 데 karman은 Mixing length = ky( k = 0.41상수, y 는 벽으로부터 떨어진 거리) 라고 정의한다.</p>
 <p>Karman은 이렇게 생각한 것이다.</p>

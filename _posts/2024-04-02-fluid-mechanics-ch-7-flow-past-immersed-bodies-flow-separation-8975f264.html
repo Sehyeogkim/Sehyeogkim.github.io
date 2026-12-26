@@ -5,7 +5,7 @@
   "journal": true,
   "section": "Study",
   "topic": "Fluid Mechanics",
-  "excerpt": "유동박리 란? 유체가 어떤 wall위를 흐르고 있다고 가정하자. 그때, wall과의 마찰로 당연히 속도가 감소하며 boundary layer를 형성 할 것이다. 그런데, 여기서 계속되는 Momentum loss로 adverse pre",
+  "excerpt": "유동박리 란? 유체가 어떤 wall위를 흐르고 있다고 가정하자. 그때, wall과의 마찰로 당연히 속도가 감소하며 boundary layer를 형성 할 것이다. 그런데, 여기서 계속되는 Momentum loss에 adverse pre",
   "permalink": "/blog/mechanical-engineering/fluid-mechanics/fluid-mechanics-ch-7-flow-past-immersed-bodies-flow-separation/",
   "study_area": "Mechanical",
   "date": "2024-04-02",
@@ -17,7 +17,7 @@
   "tags": [
     "fluid-mechanics"
   ],
-  "description": "유동박리 란? 유체가 어떤 wall위를 흐르고 있다고 가정하자. 그때, wall과의 마찰로 당연히 속도가 감소하며 boundary layer를 형성 할 것이다. 그런데, 여기서 계속되는 Momentum loss로 adverse pre",
+  "description": "유동박리 란? 유체가 어떤 wall위를 흐르고 있다고 가정하자. 그때, wall과의 마찰로 당연히 속도가 감소하며 boundary layer를 형성 할 것이다. 그런데, 여기서 계속되는 Momentum loss에 adverse pre",
   "toc": true,
   "math": true,
   "image": {
@@ -29,7 +29,7 @@
 ---
 {% raw %}<p class="kicker">[Fluid mechanics] Ch 7. Flow past immersed bodies - flow separation</p>
 <p><strong>유동박리</strong>란? 유체가 어떤 wall위를 흐르고 있다고 가정하자. 그때, wall과의 마찰로 당연히 속도가 감소하며 boundary layer를 형성 할 것이다.</p>
-<p>그런데, 여기서 계속되는 Momentum loss로 adverse pressure gradient(dp/dx &gt; 0)이 발생하고, 결국 유체는 벽면에서 떨어진다는 것이다.</p>
+<p>그런데, 여기서 계속되는 Momentum loss에 adverse pressure gradient(dp/dx &gt; 0)까지 더해지면, 결국 유체는 벽면에서 떨어진다는 것이다.</p>
 <p>원문에서는 →</p>
 <blockquote class="callout callout-yellow" data-icon="💡"><p>Prandtl showed that flow separation is caused by 'excessive momentum loss near the wall'</p></blockquote>
 <p>아직 감이 안온다면, 이제, 수식과 figure을 가지고 정확히 해석해보자.</p>
@@ -43,7 +43,7 @@
 <p><img width="610" alt="[Fluid mechanics] Ch 7. Flow past immersed bodies - flow separation" src="./images/img-003.png" /></p>
 <p>(d)의 경우, 벽에서 du/dy = 0 이 되고, 결국 shear stress 가 zero인 순간이 된다. 즉, 벽이 더이상 유체를 잡아주지 않는다는 말이므로, (e) <strong>Back flow</strong>가 발생하게 된다.</p>
 <blockquote class="callout callout-yellow" data-icon="💡"><p>Flow separation 은 결국, Adverse pressure gradient 로 발생한다.</p></blockquote>
-<p>Flat plate의 경우, Momentum loss → Adverse pressure gradient였다.</p>
+<p>Flat plate의 경우, dp/dx = 0 이라 Momentum loss만 있고 Flow separation은 없다.</p>
 <p>another example로 Diffuser 같은 경우, dV / dx &lt; 0, dp/dx &gt; 0 이므로, Flow separation 이 다음과 같이 존재한다.</p>
 <p><img width="720" alt="[Fluid mechanics] Ch 7. Flow past immersed bodies - flow separation" src="./images/img-004.png" /></p>
 <p>그리고, Flow separation 은</p>

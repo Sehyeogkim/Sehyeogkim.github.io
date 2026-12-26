@@ -100,4 +100,4 @@
 <p>Normal equation method via Cholesky Factorization.</p>
 <blockquote class="callout callout-yellow" data-icon="💡"><p>(여기서 주의할 점은 A* A 를 구성하는게, <strong>numerical issue</strong>를 발생할 수 가 있다. 이런 경우는 QR 분해를 실행하는게 더 안정적.)</p></blockquote>
 <p>A* A 를 구성하는게 Numerical error 가 증폭되는 A를 <strong>ill conditioned Matrix</strong> 라고 부르고, 이를 판단하는 기준이 바로 condition number (추후에 자세히 다룰 예정)</p>
-<p>또한, A - sparse Matrix (요소에 0이 많이 존재하는 경우) → QR factorization ( computational effective)</p>{% endraw %}
+<p>또한, A - sparse Matrix (요소에 0이 많이 존재하는 경우) → sparse QR factorization (0을 최대한 유지하면 computational effective)</p>{% endraw %}
