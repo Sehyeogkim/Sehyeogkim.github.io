@@ -81,6 +81,8 @@ main.wrap { flex: 1; padding-bottom: 3rem; }
 .hero { padding: 2.2rem 0 1.6rem; border-bottom: 1px solid var(--border); }
 .hero h1 { font-size: 2.6rem; font-weight: 700; line-height: 1.25; margin-bottom: 1rem; }
 .hero p + p { margin-top: 1rem; }
+.prose img.about-photo { float: right; width: 190px; height: auto; margin: .4rem 0 1rem 1.6rem; border-radius: 10px; }
+@media (max-width: 639px) { .prose img.about-photo { float: none; display: block; width: 160px; margin: 0 0 1.2rem; } }
 .hero p a:not(.icon-btn) { text-decoration: underline dashed; text-underline-offset: 4px; }
 .hero-social { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; margin-top: 1rem; }
 .home-section { padding-top: 2.2rem; }
@@ -145,6 +147,7 @@ mark { background: color-mix(in srgb, var(--accent) 25%, transparent); color: in
 .prose iframe, .prose video { max-width: 100%; }
 /* Images can be a little wider than the text on large screens, so labels stay readable. */
 @media (min-width: 920px) { .prose > .img-link, .prose > p > .img-link { margin-inline: -62px; } }
+@media (min-width: 920px) { .prose .img-link:has(> .about-photo) { margin-inline: 0; } }
 .prose code { font-family: 'Google Sans Code', ui-monospace, Menlo, monospace; font-size: .9em; }
 .prose :not(pre):not(.highlight) > code { background: var(--code-bg); padding: .15em .35em; border-radius: 4px; }
 .prose .highlighter-rouge:is(div), .prose figure.highlight, .prose > pre { position: relative; background: var(--code-bg); border: 1px solid var(--border); border-radius: 6px; overflow: hidden; }

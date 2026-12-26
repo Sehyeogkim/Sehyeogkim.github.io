@@ -8,6 +8,8 @@ order: 6
 ---
 
 
+<img class="about-photo" src="{{ '/assets/images/profile-selfie.jpg' | relative_url }}" alt="Jeff taking a selfie by a lake" width="600" height="800">
+
 Hi, I'm Sehyeog Kim. You can call me Jeff.
 
 I want to understand how the world works right now, and where today's technology really stands. What interests me most is the place where the real and digital worlds meet, especially sim-to-real for robots: getting something that works in simulation to work on a real machine.
