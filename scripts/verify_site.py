@@ -4,7 +4,11 @@
 Run: python3 scripts/verify_site.py [path/to/built/site]
 Source bodies must remain byte-identical, except for a display width added to an
 image as `<img width="N" ...>` (2026-12-26): that exact attribute is removed
-before hashing, so the hashes still prove the original text. Theme-generated markup may change, so
+before hashing, so the hashes still prove the original text.
+A post may get a more readable layout (headings, paragraphs, lists) if its original body is
+kept in `_originals/` under the same file name: the hash is checked on that copy, and the
+post must have the same characters and images in the same order, apart from spaces,
+invisible control characters, and the dashes and arrows used as bullets. Theme-generated markup may change, so
 built pages are checked for ordered source text and original image references.
 """
 from pathlib import Path
@@ -46,6 +50,14 @@ def ordered_in(expected, actual):
     actual = iter(actual)
     return all(any(word == value for value in actual) for word in expected)
 
+def characters(content):
+    return re.sub(r'[-\u2192>\x00-\x1f]', '', ''.join(content.words))
+
+def parse(markup):
+    content = Content()
+    content.feed(markup.decode('utf-8'))
+    return content
+
 def image_key(src, page_url):
     url = urlsplit(urljoin('https://sehyeogkim.github.io' + page_url, src))
     return (url.netloc.lower(), unquote(url.path), url.query)
@@ -57,9 +69,15 @@ for post in manifest['posts']:
         continue
     source = path.read_bytes()
     body = re.search(rb'{% raw %}(.*){% endraw %}', source, re.S)
-    original = DISPLAY_WIDTH.sub(b'<img ', body.group(1)) if body else b''
+    kept = ROOT / '_originals' / path.name
+    unedited = kept.read_bytes() if kept.is_file() else body.group(1) if body else b''
+    original = DISPLAY_WIDTH.sub(b'<img ', unedited)
     if not body or hashlib.sha256(original).hexdigest() != post['body_sha256']:
         errors.append(f"Archived body changed: {post['path']}")
+    if kept.is_file() and body:
+        before, after = parse(unedited), parse(body.group(1))
+        if characters(before) != characters(after) or before.images != after.images:
+            errors.append(f"New layout changed the text or images: {post['path']}")
     try:
         # Migrated front matter is JSON, which is also valid YAML.
         metadata = json.loads(source.split(b'---', 2)[1])
