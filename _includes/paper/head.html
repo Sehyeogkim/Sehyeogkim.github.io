@@ -2,7 +2,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   {% seo title=false %}
-  <title>{% unless page.url == '/' %}{{ page.title }} | {% endunless %}{{ site.social.name }}</title>
+  <title>{% unless page.url == '/' %}{{ page.title }} | {% endunless %}{{ site.title }}</title>
   {% include_cached favicons.html %}
   <link rel="alternate" type="application/atom+xml" title="{{ site.title }}" href="{{ '/feed.xml' | relative_url }}">
   {% assign version = site.time | date: '%s' %}
