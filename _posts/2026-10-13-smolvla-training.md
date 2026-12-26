@@ -232,7 +232,7 @@ def set_requires_grad(self):
 
 <div class="notion-gap" style="--gap: 2"></div>
 
-**(3) 숨은 디테일: `train()` 오버라이드**
+### (3) 숨은 디테일: `train()` 오버라이드
 
 ```python
 def train(self, mode: bool = True):
@@ -448,7 +448,7 @@ def forward(
 
 <div class="notion-gap" style="--gap: 1"></div>
 
-**train / val 분리**
+### train / val 분리
 
 영상(에피소드) 50개를 45개는 학습, 5개는 시험용으로 나눴다. 포인트는 frame 단위가 아니라 **에피소드 단위**로 나눈거다. frame 단위로 랜덤하게 나누면 같은 영상의 바로 옆 frame(1/30초 차이)이 train / val 에 섞여서, 기출문제 숫자만 바꿔서 시험 내는거랑 같아진다.
 
@@ -461,7 +461,7 @@ VAL_EPS = list(range(45, 50))
 
 <div class="notion-gap" style="--gap: 2"></div>
 
-**DataLoader → 책갈피 꽂기 - iter()**
+### DataLoader → 책갈피 꽂기 - iter()
 
 Dataset 은 정돈된 창고라서 `ds[230]` 처럼 frame 1개씩만 꺼내준다. DataLoader 는 창고에서 **랜덤으로 64개를 골라서 쟁반에 담아오는 직원**. (`[50, 6]` x 64 → `[64, 50, 6]`)
 
@@ -507,7 +507,7 @@ for step in range(1, args.steps + 1):
 
 <div class="notion-gap" style="--gap: 1"></div>
 
-**Evaluation (val)**
+### Evaluation (val)
 
 학습 중에 처음 보는 에피소드(45~49)로 시험을 본다. 2가지다.
 

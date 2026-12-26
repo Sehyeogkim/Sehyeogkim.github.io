@@ -557,7 +557,7 @@ Diffusion·Flow Matching 기반 VLA에서는 행동의 로그 확률밀도를 �
 
 <div class="notion-gap" style="--gap: 1"></div>
 
-**다음 Chapter 34. REINFORCE**
+### 다음 Chapter 34. REINFORCE
 
 에피소드를 수집하고 Return을 계산한 뒤, 실제 표본의 평균으로 정책을 업데이트하는 방법을 살펴본다.
 

@@ -76,7 +76,7 @@ export MUJOCO_GL=egl PYOPENGL_PLATFORM=egl      # 모니터 없는 서버에서 
 
 **진행하면서 얻은 꿀팁들을 정리해보자.**
 
-**1. 카메라 이름이 모델마다 다르다**
+### 1. 카메라 이름이 모델마다 다르다
 
 환경은 카메라를 `image` / `image2` 로 주는데, 모델은 학습 때 쓴 이름을 기대한다. 이름이 안 맞으면 바로 `Feature mismatch` 에러.
 
@@ -85,7 +85,7 @@ export MUJOCO_GL=egl PYOPENGL_PLATFORM=egl      # 모니터 없는 서버에서 
 | SmolVLA (`lerobot/smolvla_libero`) | `camera1` | `camera2` | image → camera1, image2 → camera2 |
 | GR00T (`nvidia/gr00t17-lerobot-libero_spatial-640`) | `image` | `wrist_image` | image2 → wrist\_image |
 
-**2. 진행바의 성공률은 믿으면 안 된다**
+### 2. 진행바의 성공률은 믿으면 안 된다
 
 `lerobot-eval` 을 돌리면 진행바에 `running_success_rate=0.0%` 가 계속 찍힌다. 그래서 처음엔 다 실패하는 줄 알았는데, 영상을 보니 로봇이 그릇을 접시 위에 정확히 놓고 episode 가 일찍 끝나 있었다 (LIBERO 는 성공하면 바로 끝남). 끝나고 저장되는 `eval_info.json` 을 보니 `successes: [True, True, True]`. **진행바 표시만 버그**고 최종 집계는 정상이다. 그래서 점수는 항상 `eval_info.json` 에서 읽는다.
 
@@ -172,7 +172,7 @@ RunPod A40 (\$0.59/h) 한 장, setup 5 분 + eval 약 38 분 (episode 당 약 23
 
 <div class="notion-gap" style="--gap: 1"></div>
 
-**task 5 - SmolVLA 0 / 10 인 곳에서 GR00T 성공 장면**
+### task 5 - SmolVLA 0 / 10 인 곳에서 GR00T 성공 장면
 
 그릇이 작은 ramekin 위에 얹혀 있어서 집기 까다로운 task. GR00T 는 위에서 내려와 그릇만 집어 올리고, 접시까지 옮겨서 내려놓는다.
 
@@ -180,7 +180,7 @@ RunPod A40 (\$0.59/h) 한 장, setup 5 분 + eval 약 38 분 (episode 당 약 23
 
 <div class="notion-gap" style="--gap: 1"></div>
 
-**task 9 - GR00T 실패 장면 (ep 0)**
+### task 9 - GR00T 실패 장면 (ep 0)
 
 그릇이 나무 캐비닛 **위** 에 있는 task. 팔이 캐비닛 쪽으로 가서 손을 뻗지만 그릇을 못 잡고 280 step (최대) 이 끝난다. GR00T 가 제일 낮았던 task (8 / 10).
 
@@ -196,7 +196,7 @@ part1 에서 내 DiT 는 attention 을 `torch.nn.MultiheadAttention` 에 맡겼�
 
 <div class="notion-gap" style="--gap: 1"></div>
 
-**1) mask 의 출처: Qwen processor 의 attention\_mask**
+### 1) mask 의 출처: Qwen processor 의 attention\_mask
 
 ---
 
@@ -216,7 +216,7 @@ self.att_1d_mask = torch.zeros_like(self.pad_mask)
 
 <div class="notion-gap" style="--gap: 2"></div>
 
-**2) self-attention: mask 없음**
+### 2) self-attention: mask 없음
 
 ---
 
@@ -231,7 +231,7 @@ h = self.self_attn(h, h, h, need_weights=False)[0] + x          # mask 없음 ->
 
 <div class="notion-gap" style="--gap: 2"></div>
 
-**3) cross-attention: key\_padding\_mask 에 pad 만**
+### 3) cross-attention: key\_padding\_mask 에 pad 만
 
 ---
 
@@ -255,7 +255,7 @@ y = self.cross_attn(
 
 <div class="notion-gap" style="--gap: 2"></div>
 
-**정리: 내 SmolVLA 구조 vs 내 GR00T**
+### 정리: 내 SmolVLA 구조 vs 내 GR00T
 
 |  | 내 SmolVLA 구조 | GR00T DiT |
 |---|---|---|

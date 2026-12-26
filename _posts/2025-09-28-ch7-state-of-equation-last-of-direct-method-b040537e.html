@@ -44,27 +44,27 @@ b. iterative methods. → for large sparse matrix</p>
 <p>자 지난시간에는 아주 빠르게 Linear Algebra를 한번 쭉 살펴보았고, 이제 진짜 computer을 이용해서 Matrix Eq을 어떻게 효과적으로 구할 수 있을지에 대해서 살펴보자. 그 전에 projector Matrix를 정의하고<br />
 jeffdissel.tistory.com</p>
 <p>A가 well-conditioned인지 아닌지를 판별하기 위해 (condition Number)를 정의하였고, 이를 위해 EVD가 필요하였다.</p>
-<p><strong>Eigen Value Decomposition(EVD)</strong></p>
+<h3>Eigen Value Decomposition(EVD)</h3>
 <p>뿐만아니라, A가 m x n (m &gt; n) nonsquare Matrix인 경우에는 EVD가 사용불가능하므로, SVD를 이용하여 spectral norm(tool to get condition Number)를 구하여, 해의 존재가능성을 살펴보았다.</p>
-<p><strong>Singular Value Decomposition(SVD)</strong></p>
+<h3>Singular Value Decomposition(SVD)</h3>
 <p>여기서 주의할 점은, A의 state(상태)가 어떠냐에 따라서, 우리는 Ax = b를 푸는 방식이 달라졌다.</p>
 <h3>1. A is a square matrix (n x n)</h3>
-<p><strong>1a) Full rank, rank(A) = n 인 경우 ( non-singular Matrix)</strong><br />
-유일한 해가 존재.</p>
-<p><strong>1b) rank(A) &lt; n 인 경우, (singular Matrix)</strong></p>
+<h4>1a) Full rank, rank(A) = n 인 경우 ( non-singular Matrix)</h4>
+<p>유일한 해가 존재.</p>
+<h4>1b) rank(A) &lt; n 인 경우, (singular Matrix)</h4>
 <p><img width="330" alt="Ch7 State of Equation - last of direct method." src="./images/img-002.png" /></p>
 <h3>2. A is a non square matrix (m x n) and m &gt; n</h3>
-<p><strong>2a) Full rank, rank(A) = n 인 경우</strong><br />
-즉, 연립방정식의 수(m) &gt; 해 변수 수 (n) 이므로, Ax =b를 만족하는 해가 존재하지 않는다.</p>
+<h4>2a) Full rank, rank(A) = n 인 경우</h4>
+<p>즉, 연립방정식의 수(m) &gt; 해 변수 수 (n) 이므로, Ax =b를 만족하는 해가 존재하지 않는다.</p>
 <p>따라서, residual 을 가장 최소로하는 x를 찾는 <strong>Least Squared Problem</strong>으로 전환 (정확한 해가 존재하지 않으니)</p>
 <p><img width="200" alt="Ch7 State of Equation - last of direct method." src="./images/img-003.png" /></p>
 <p>Least squared problem.</p>
-<p><strong>2b) rank(A) &lt; n 인 경우</strong><br />
-위의 경우처럼 연립방정식의 수가 많으므로 대부분 해가 존재하지 않는다. 단, b가 col(A) 중 하나일 경우는 수많은 해가 존재.</p>
+<h4>2b) rank(A) &lt; n 인 경우</h4>
+<p>위의 경우처럼 연립방정식의 수가 많으므로 대부분 해가 존재하지 않는다. 단, b가 col(A) 중 하나일 경우는 수많은 해가 존재.</p>
 <p><img width="330" alt="Ch7 State of Equation - last of direct method." src="./images/img-002.png" /></p>
 <h3>3. A is a non square matrix (m x n) and m &lt; n</h3>
-<p><strong>3a) Full rank, rank(A) = m 인 경우</strong><br />
-이번 경우는 해변수갯수(n) &gt; 연립방정식의 수 (m) 이므로 해가 무수히 많이 존재한다.</p>
+<h4>3a) Full rank, rank(A) = m 인 경우</h4>
+<p>이번 경우는 해변수갯수(n) &gt; 연립방정식의 수 (m) 이므로 해가 무수히 많이 존재한다.</p>
 <p><strong>3b) rank(A) &lt; m 인 경우,</strong> 위와 마찬가지로 대부분 해가 존재하지 않지만 b가 column space의 벡터와 같다면, 무수히 많은 해가 존재함.</p>
 <p><img width="330" alt="Ch7 State of Equation - last of direct method." src="./images/img-002.png" /></p>
 <p>자 여러 A의 시나리오 중에서 direct method를 활용해서 계산할때, 우리는 다음의 절차를 통해서 계산하였다.</p>

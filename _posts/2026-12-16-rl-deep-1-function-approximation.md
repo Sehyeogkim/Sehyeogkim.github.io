@@ -287,7 +287,7 @@ Value는 Weight를 이용한 계산 결과이기 때문이다.
 
 <div class="notion-gap" style="--gap: 1"></div>
 
-**Q. 그렇다면 Weight를 어느 방향으로 수정해야 할까?**
+#### Q. 그렇다면 Weight를 어느 방향으로 수정해야 할까?
 
 > 우리가 원하는 Value와 현재 예측한 Value의 차이가 줄어드는 방향으로 갱신하면 된다.
 {: .callout .callout-orange data-icon="💡" }
@@ -425,7 +425,7 @@ $$
 
 #### 7.1 Tabular TD와 Function Approximation TD
 
-**기존 Tabular TD**
+#### 기존 Tabular TD
 
 $$
 V(s_t)\leftarrow V(s_t)+\alpha\delta_t
@@ -433,7 +433,7 @@ $$
 
 Table에 저장된 Value를 직접 업데이트한다.
 
-**Function Approximation TD**
+#### Function Approximation TD
 
 $$
 \mathbf w\leftarrow\mathbf w+
@@ -893,25 +893,25 @@ V[state] += alpha * td_error
 
 모든 State의 값을 개별적으로 저장하는 대신, 학습 가능한 파라미터를 가진 함수로 가치를 예측하는 방법이다.
 
-**Linear Function Approximation**
+#### Linear Function Approximation
 
 $$
 \hat V(s;\mathbf w)=\mathbf w^\top\mathbf x(s)
 $$
 
-**Neural Network Function Approximation**
+#### Neural Network Function Approximation
 
 $$
 \hat V(s;\theta)=f_\theta(s)
 $$
 
-**TD Error**
+#### TD Error
 
 $$
 \delta_t=r_{t+1}+\gamma\hat V(s_{t+1})-\hat V(s_t)
 $$
 
-**Semi-gradient Parameter Update**
+#### Semi-gradient Parameter Update
 
 $$
 \boxed{
@@ -928,7 +928,7 @@ $$
 
 <div class="notion-gap" style="--gap: 1"></div>
 
-**다음 챕터: Chapter 27. Q-Table의 한계와 신경망의 필요성**
+### 다음 챕터: Chapter 27. Q-Table의 한계와 신경망의 필요성
 
 다음 챕터에서는 실제 로봇의 고차원 State Space와 연속적인 Action Space에서 Q-table이 왜 한계에 도달하는지 살펴보고, DQN을 이해할 수 있는 기반을 마련한다.
 

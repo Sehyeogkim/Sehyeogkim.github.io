@@ -247,19 +247,19 @@ $$
 > - $\alpha=0.1$
 {: .callout .callout-orange data-icon="💡" }
 
-**① TD Target (예상)**
+#### ① TD Target (예상)
 
 $$
 y_t=2+0.9\times8=9.2
 $$
 
-**② TD Error (예상 - real)**
+#### ② TD Error (예상 - real)
 
 $$
 \delta_t=9.2-5=4.2
 $$
 
-**③ Q Value 업데이트** 
+#### ③ Q Value 업데이트
 
 $$
 Q_{\text{new}}=5+0.1\times4.2
@@ -415,7 +415,7 @@ $$
 
 ![](images/img-006.png){: w="622" }
 
-**그래서 어떤 의미가 있나????**
+#### 그래서 어떤 의미가 있나????
 
 → **SARSA는 "지금의 나로 살면 얼마나 좋은가"를, Q-learning은 "최선을 다한다면 얼마나 좋을 수 있는가"를 배워.** 행동은 둘 다 같은 ε-greedy로.
 

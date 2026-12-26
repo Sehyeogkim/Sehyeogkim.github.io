@@ -556,7 +556,7 @@ def generate(self, pixel_values, gen_ids, eos_id, max_new_tokens=20):
 
 <div class="notion-gap" style="--gap: 1"></div>
 
-**✅ 맞은 예시**
+#### ✅ 맞은 예시
 
 ---
 
@@ -573,7 +573,7 @@ def generate(self, pixel_values, gen_ids, eos_id, max_new_tokens=20):
 
 <div class="notion-gap" style="--gap: 1"></div>
 
-**❌ 틀린 예시**
+#### ❌ 틀린 예시
 
 ---
 

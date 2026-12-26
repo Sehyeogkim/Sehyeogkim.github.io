@@ -452,6 +452,6 @@ $$
 
 <div class="notion-gap" style="--gap: 2"></div>
 
-**다음 Chapter 35. Baseline, Bias, Variance**
+### 다음 Chapter 35. Baseline, Bias, Variance
 
 왜 Return 대신 평균적인 기대 가치와 비교한 Advantage를 사용하는지 수학적으로 이해한다.

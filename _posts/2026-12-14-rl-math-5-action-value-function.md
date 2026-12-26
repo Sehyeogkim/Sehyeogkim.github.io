@@ -526,7 +526,7 @@ Q를 이용한 Policy Gradient 학습도 가능하다. 다만 행동에 의존�
 
 ![](images/img-018.png){: w="562" }
 
-**참고 자료**
+### 참고 자료
 
 - [OpenAI Spinning Up — Value Functions](https://spinningup.openai.com/en/latest/spinningup/rl_intro.html#value-functions)
 - [OpenAI Spinning Up — 강화학습 알고리즘의 구분](https://spinningup.openai.com/en/latest/spinningup/rl_intro2.html)

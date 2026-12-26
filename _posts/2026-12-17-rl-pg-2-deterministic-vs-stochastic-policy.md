@@ -328,7 +328,7 @@ Autoregressive 모델은 샘플링이나 Greedy decoding 같은 생성 규칙에
 
 ---
 
-**다음 Chapter 33. Policy Gradient Theorem**
+### 다음 Chapter 33. Policy Gradient Theorem
 
 샘플링한 행동과 그 결과를 바탕으로 정책 파라미터를 어떻게 갱신하는지 유도한다.
 

@@ -184,7 +184,7 @@ snapshot_download(repo_id="lerobot/libero", repo_type="dataset", local_dir="data
 
 <div class="notion-gap" style="--gap: 1"></div>
 
-**state 8 개 / action 7 개를 정확하게 열어보자.**
+#### state 8 개 / action 7 개를 정확하게 열어보자.
 
 ```py
 # observation.state [8]  = 지금 로봇 손이 어디 있나
@@ -203,7 +203,7 @@ snapshot_download(repo_id="lerobot/libero", repo_type="dataset", local_dir="data
 
 <div class="notion-gap" style="--gap: 1"></div>
 
-**task 40 개 = suite 4 개 × 10 개**
+#### task 40 개 = suite 4 개 × 10 개
 
 ---
 

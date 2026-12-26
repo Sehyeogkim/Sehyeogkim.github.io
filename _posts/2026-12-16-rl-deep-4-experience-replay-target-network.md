@@ -404,6 +404,6 @@ for _ in range(100000):
 
 <div class="notion-gap" style="--gap: 1"></div>
 
-**다음 Chapter 30. Double DQN, Dueling DQN & Prioritized Experience Replay**
+### 다음 Chapter 30. Double DQN, Dueling DQN & Prioritized Experience Replay
 
 Double DQN은 Q-value 과대평가를 완화하고, Dueling DQN은 상태 가치와 행동 Advantage를 구분하여 추정한다. Prioritized Experience Replay는 학습에 활용할 전이의 샘플링 확률을 조정한다.

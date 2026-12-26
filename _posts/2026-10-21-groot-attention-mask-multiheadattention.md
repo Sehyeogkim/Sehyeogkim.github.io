@@ -303,7 +303,7 @@ _, w = sa(x, x, x, attn_mask=causal, need_weights=True)
 
 <div class="notion-gap" style="--gap: 1"></div>
 
-**결론: 둘 다 맞다. 버그가 아니라 설계 선택이다.**
+### 결론: 둘 다 맞다. 버그가 아니라 설계 선택이다.
 
 - `causal mask` 는 원래 **"정답 훔쳐보기" 를 막으려고** 있는 것이다. VLM 학습 (teacher forcing) 에서는 입력에 정답 토큰이 그대로 들어가니까 뒤를 보면 답을 베낀다.
 - 그런데 flow matching 은 입력이 40 칸 전부 **noise 섞인 x\_t** 다. 정답 (깨끗한 action) 은 입력 어디에도 없다. 옆 칸을 봐도 "다른 칸의 noisy 버전" 뿐이라 **베낄 답이 없다.**

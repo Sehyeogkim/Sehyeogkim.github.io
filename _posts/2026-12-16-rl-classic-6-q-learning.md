@@ -495,7 +495,7 @@ if __name__ == "__main__":
 
 [로봇 팔 참고 이미지](https://images.openai.com/static-rsc-4/uzj-50E0v9UK4ovf0hNY9jIpgJ757l8fIDE3FRA3hlBvH5v-jlUhlcxGgzKlFFJSwQD0MjKYhnxi9VHFrDhufZspDlxxbYbz2YthW_yvo94S6xYzuysW4J-G1Wo_szGXLhn7WAKZOsIG4K45o1lInPBpssAjFdi_e-DXLlVFvHk?purpose=inline)
 
-**현재 상태**
+#### 현재 상태
 
 현재는 물건을 떨어뜨린 실패 상태이다.
 

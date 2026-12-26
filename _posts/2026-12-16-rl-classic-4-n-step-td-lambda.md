@@ -424,7 +424,7 @@ $$
 
 여기서 중간 State의 Value가 서로 상쇄된다.
 
-**중간 Value 항의 상쇄**
+#### 중간 Value 항의 상쇄
 
 $$
 \delta_t=r_{t+1}+\textcolor{#dc2626}{\gamma \hat V(s_{t+1})}-\hat V(s_t)

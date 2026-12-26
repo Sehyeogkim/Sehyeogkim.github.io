@@ -271,7 +271,7 @@ $$
 
 <div class="notion-gap" style="--gap: 2"></div>
 
-**참고 자료**
+### 참고 자료
 
 - [RL Theory — 할인된 Return과 유효 시간 범위](https://rltheory.github.io/2024/lecture-notes/planning-in-mdps/lec1/)
 - [RL Theory — Bellman 연산자의 수축 성질](https://rltheory.github.io/lecture-notes/planning-in-mdps/lec2/)

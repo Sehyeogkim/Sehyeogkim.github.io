@@ -41,14 +41,14 @@
 <p>s → s-a로 Laplace 변환값을 이동하고 싶은 경우, f(t) 대신 <strong>e^at f(t)</strong>를 넣어주어야 한다.</p>
 <p><img width="700" alt="[Engineering Mathematics] Ch 6. Laplace Transform - Concepts" src="./images/img-004.png" /></p>
 <h3>3. 해 존재 유무</h3>
-<p><strong>a) Growth restriction</strong></p>
+<h4>a) Growth restriction</h4>
 <p><img width="860" alt="[Engineering Mathematics] Ch 6. Laplace Transform - Concepts" src="./images/img-005.png" /></p>
 <p>쉽게 풀어보면, 적분 안쪽을 살펴보자.</p>
 <p><img width="340" alt="[Engineering Mathematics] Ch 6. Laplace Transform - Concepts" src="./images/img-001.png" /></p>
 <p>f(t) 가 만약에 e^(t^2) 이라고 생각해보자. 그렇다면 integral 안에는 e^(t^2-st) 가 될 것이다.</p>
 <p>그 경우, Integral 값은 발산하므로, Laplace 해가 존재 하지 않을 것이다.</p>
 <p>그니까 f(t)가 e^st를 소거하고도 증가하는 함수라면 → Laplace 해 발산 존재 x</p>
-<p><strong>b) Piecewise continuous.</strong></p>
+<h4>b) Piecewise continuous.</h4>
 <p>결국, Laplace solution은 적분 한 값이다. 따라서, 적분이 모든 구간 내에서 가능해야 한다.</p>
 <p>사실, 적분은 불연속적이어도 가능하다. 하지만, 밑의 그림처럼, 불연속인 점들이 존재하지만, 연속적인 구간들로 나눌 수 있어야 한다.</p>
 <p>즉, 총 t의 구간을 불연속인 점들을 기준으로 구분 했을때, 연속적인 interval 들의 합으로 총 t의 구간을 표현 할 수 있으면 → <strong>Piecewise continuous</strong> 라 정의한다.</p>

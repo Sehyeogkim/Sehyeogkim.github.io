@@ -214,13 +214,13 @@ $$
 
 처음 보면 복잡하지만, 이미 Chapter 14에서 배웠던 두 수식을 합친 것이다.
 
-**첫 번째 수식:**
+#### 첫 번째 수식:
 
 $$
 V^\pi(s)=\sum_a\pi(a\mid s)Q^\pi(s,a)
 $$
 
-**두 번째 수식:**
+#### 두 번째 수식:
 
 $$
 Q^\pi(s,a)=
@@ -557,7 +557,7 @@ $$
 
 <div class="notion-gap" style="--gap: 1"></div>
 
-**참고 자료**
+### 참고 자료
 
 - [OpenAI Spinning Up — Bellman Equations](https://spinningup.openai.com/en/latest/spinningup/rl_intro.html#bellman-equations)
 - [RL Theory — Bellman 갱신의 수축 성질](https://rltheory.github.io/lecture-notes/planning-in-mdps/lec2/)

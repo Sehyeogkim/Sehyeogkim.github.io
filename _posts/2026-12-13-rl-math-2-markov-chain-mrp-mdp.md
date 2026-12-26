@@ -744,7 +744,7 @@ $$
 
 <div class="notion-gap" style="--gap: 2"></div>
 
-**참고 자료**
+### 참고 자료
 
 - [David Silver — Lecture 2: Markov Decision Processes](https://web.stanford.edu/class/cme241/lecture_slides/david_silver_slides/MDP.pdf)
 - [OpenAI Spinning Up — 강화학습 핵심 개념](https://spinningup.openai.com/en/latest/spinningup/rl_intro.html)

@@ -67,7 +67,7 @@ for _ in range(10):
 
 <div class="notion-gap" style="--gap: 1"></div>
 
-**핵심 아이디어: action 을 bin 으로 쪼개서 단어로 만든다**
+### 핵심 아이디어: action 을 bin 으로 쪼개서 단어로 만든다
 
 - action 7 차원 (xyz 이동 3 + 회전 3 + gripper 1) 각각을 **256 칸 (bin)** 으로 나눈다. 칸 범위는 데이터의 1% ~ 99% 분위수 (극단값 무시).
 - 각 칸 번호를 Llama 단어장에서 **거의 안 쓰는 단어 256 개**에 덮어씌운다. → action 1 개 = 토큰 7 개.
@@ -75,7 +75,7 @@ for _ in range(10):
 
 <div class="notion-gap" style="--gap: 2"></div>
 
-**!!!내 코드에서 바뀌는 곳**
+### !!!내 코드에서 바뀌는 곳
 
 ---
 
@@ -125,7 +125,7 @@ OpenVLA 를 그대로 두고 **fine-tuning 방법만** 바꿔서 성능과 속�
 
 <div class="notion-gap" style="--gap: 1"></div>
 
-**!!!내 코드에서 바뀌는 곳**
+### !!!내 코드에서 바뀌는 곳
 
 ---
 
@@ -183,7 +183,7 @@ OpenVLA 처럼 토큰으로 가는데, **step 마다 bin** 으로 쪼개는 게 
 
 <div class="notion-gap" style="--gap: 1"></div>
 
-**FAST tokenizer: chunk 를 주파수로 바꿔서 압축**
+### FAST tokenizer: chunk 를 주파수로 바꿔서 압축
 
 1. action chunk 정규화
 2. 차원마다 **DCT** (이산 코사인 변환, JPEG 압축이랑 같은 원리) → 부드러운 곡선은 **저주파 계수 몇 개**로 거의 다 표현됨

@@ -286,7 +286,7 @@ loss = ((v_t - u_t) ** 2 * valid).sum() / (valid.sum() * self.config.action_dim)
 
 <div class="notion-gap" style="--gap: 1"></div>
 
-**Optimizer: lr 을 두 그룹으로**
+### Optimizer: lr 을 두 그룹으로
 
 ---
 
@@ -313,7 +313,7 @@ optimizer = torch.optim.AdamW([
 
 <div class="notion-gap" style="--gap: 1"></div>
 
-**Scheduler: warmup + cosine**
+### Scheduler: warmup + cosine
 
 ---
 
@@ -334,7 +334,7 @@ params = [p for g in optimizer.param_groups for p in g["params"]]               
 
 <div class="notion-gap" style="--gap: 1"></div>
 
-**val_loss: seed 고정**
+### val_loss: seed 고정
 
 ---
 
@@ -616,7 +616,7 @@ for step in range(300):
 
 <div class="notion-gap" style="--gap: 2"></div>
 
-**❌ 거의 다 왔는데 실패한 예시 (ep 0, coverage 0.96)**
+#### ❌ 거의 다 왔는데 실패한 예시 (ep 0, coverage 0.96)
 
 ---
 

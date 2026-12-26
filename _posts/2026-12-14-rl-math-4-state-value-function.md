@@ -512,7 +512,7 @@ $$
 
 <div class="notion-gap" style="--gap: 3"></div>
 
-**참고 자료**
+### 참고 자료
 
 - [OpenAI Spinning Up — Value Function과 핵심 개념](https://spinningup.openai.com/en/latest/spinningup/rl_intro.html)
 - [David Silver — Markov Decision Processes](https://web.stanford.edu/class/cme241/lecture_slides/david_silver_slides/MDP.pdf)

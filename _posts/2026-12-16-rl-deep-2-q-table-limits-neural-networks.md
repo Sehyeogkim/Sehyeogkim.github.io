@@ -109,7 +109,7 @@ $$
 
 ---
 
-**7-DOF Robot Arm**
+#### 7-DOF Robot Arm
 
 $$
 \mathbf q=(q_1,q_2,\ldots,q_7)
@@ -616,7 +616,7 @@ Parameters: 5322
 
 <div class="notion-gap" style="--gap: 1"></div>
 
-**다음 Chapter: Chapter 28. DQN (Deep Q-Network)**
+### 다음 Chapter: Chapter 28. DQN (Deep Q-Network)
 
 **DQN의 전체 아키텍처, Loss Function, 학습 과정**을 수학적으로 살펴본다.
 

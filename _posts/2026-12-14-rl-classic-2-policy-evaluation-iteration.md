@@ -651,7 +651,7 @@ $$
 | A | 50% | 50% |
 | B | 80% | 20% |
 
-**첫 번째 Policy Evaluation**
+#### 첫 번째 Policy Evaluation
 
 $$
 V^{\pi_0}(B)=0.8(0)+0.2(10)=2
@@ -661,7 +661,7 @@ $$
 V^{\pi_0}(A)=0.5(5)+0.5(0.9\times2)=3.4
 $$
 
-**첫 번째 Policy Improvement**
+#### 첫 번째 Policy Improvement
 
 기존 정책을 기준으로 평가한 Q에 따르면 State A에서는 포기하는 것이 유리하다.
 
@@ -679,7 +679,7 @@ State B에서는 완료하는 것이 유리하다.
 
 <div class="notion-gap" style="--gap: 1"></div>
 
-**두 번째 Evaluation & Improvement**
+#### 두 번째 Evaluation & Improvement
 
 정책 $\pi\_1$을 다시 평가하면 다음과 같다.
 
@@ -719,7 +719,7 @@ $$
 
 아래 계산에서는 모든 상태의 값을 이전 반복의 $V\_k$에서 읽어 $V\_{k+1}$로 함께 갱신한다. 갱신한 값을 같은 반복에서 즉시 사용하는 방식이라면 중간 계산 결과는 달라질 수 있다.
 
-**Iteration 1**
+#### Iteration 1
 
 $$
 V_1(A)=\max(5,0.9\times0)=5
@@ -729,7 +729,7 @@ $$
 V_1(B)=\max(0,10)=10
 $$
 
-**Iteration 2**
+#### Iteration 2
 
 $$
 V_2(A)=\max(5,0.9\times10)=9
@@ -739,7 +739,7 @@ $$
 V_2(B)=10
 $$
 
-**Iteration 3**
+#### Iteration 3
 
 $$
 V_3(A)=9,\qquad V_3(B)=10
