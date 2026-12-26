@@ -5,7 +5,7 @@
   "journal": true,
   "section": "Study",
   "topic": "Viscous Flow",
-  "excerpt": "ch4에서는 Laminar flow, 흐름이 uniform한 유체의 흐름에 대해서 다루어 보았다. 이번에는 Reynolds number <<1 인 상황에서 유체의 흐름이 어떤 특징을 가지는 지를 살펴보자. 'Reynolds 수가 작다",
+  "excerpt": "ch4에서는 Laminar flow, 흐름이 uniform한 유체의 흐름에 대해서 다루어 보았다. 이번에는 Reynolds number <<1 인 상황에서 유체의 흐름이 어떤 특징을 가지는지를 살펴보자. 'Reynolds 수가 작다'",
   "permalink": "/blog/ai/machine-learning/ch5-low-reynolds-number-flow-stokes-flow-part1/",
   "study_area": "Mechanical",
   "date": "2024-11-26",
@@ -17,7 +17,7 @@
   "tags": [
     "viscous-flow"
   ],
-  "description": "ch4에서는 Laminar flow, 흐름이 uniform한 유체의 흐름에 대해서 다루어 보았다. 이번에는 Reynolds number <<1 인 상황에서 유체의 흐름이 어떤 특징을 가지는 지를 살펴보자. 'Reynolds 수가 작다",
+  "description": "ch4에서는 Laminar flow, 흐름이 uniform한 유체의 흐름에 대해서 다루어 보았다. 이번에는 Reynolds number <<1 인 상황에서 유체의 흐름이 어떤 특징을 가지는지를 살펴보자. 'Reynolds 수가 작다'",
   "toc": true,
   "math": true,
   "image": {
@@ -27,124 +27,71 @@
   "legacy_html": true
 }
 ---
-{% raw %}<p>ch4에서는<br />
-Laminar flow,<br />
-흐름이 uniform한 유체의<br />
-흐름에 대해서 다루어 보았다.<br />
-이번에는<br />
-Reynolds number &lt;&lt;1<br />
-인 상황에서<br />
-유체의 흐름이 어떤 특징을<br />
-가지는 지를 살펴보자.<br />
-'Reynolds 수가 작다'<br />
-라는 말은<br />
-밑의 예시를 통해서<br />
-쉽게 이해하실 수 있다.<br />
-<img width="700" alt="Ch5 Low Reynolds number flow - Stokes Flow part1" src="./images/img-001.png" /><br />
-Reynods number = Inertia force / Viscous force<br />
-Re&lt;&lt;1 :<br />
-즉 유체의 움직임의 관성보다<br />
-점성효과가 더 훨씬 크다는 말이다.<br />
-위의<br />
-실린더를 가로질러 흐르는 유동에서<br />
-우측의 Stokes flow의 경우<br />
-점성효과가 굉장히 커<br />
-(고체 표면과의 shear stress 가 크다)<br />
-flow separation이 일어나지 않는다.</p>
-<h1>flow separation</h1>
-<p>고체면과 유체 사이에 shear stress =0 이 되어,<br />
-유체가 더이상 고체표면에 붙어있지 않고,<br />
-떨어져 나가는 지점.<br />
-(자세한 것은 ch6 boundary layer에서)<br />
-우리는 이 Stokes flow를<br />
-analytically<br />
-분석하기 위해서,<br />
-우리의 대국민 방정식<br />
--연속방정식<br />
--모멘텀보존방정식<br />
-<img width="450" alt="Ch5 Low Reynolds number flow - Stokes Flow part1" src="./images/img-002.png" /><br />
-non-dimensionalize해주자.<br />
-<img width="700" alt="Ch5 Low Reynolds number flow - Stokes Flow part1" src="./images/img-003.png" /><br />
-먼저 연속방저식은 똑같은 형태로 변환되며,<br />
-<img width="490" alt="Ch5 Low Reynolds number flow - Stokes Flow part1" src="./images/img-004.png" /><br />
-두개의 대국민 무차원수,<br />
-Reynolds number: Re<br />
-Stokes number: S<br />
-로 모멘텀 방정식을 무차원 방정식으로 정리해주자.<br />
-<img width="700" alt="Ch5 Low Reynolds number flow - Stokes Flow part1" src="./images/img-005.png" /><br />
-여기서 우리는,<br />
-Low Reynolds number인<br />
-Stokes flow에 대해서 분석하고 싶으므로,<br />
-Re를 0 으로 수렴시키면 방정식3,4는 다음과 같다.<br />
-<img width="220" alt="Ch5 Low Reynolds number flow - Stokes Flow part1" src="./images/img-006.png" /><br />
-신기하게도 3번, 4번_x방향, y방향, z방향<br />
-이렇게 총 4가지의 방정식이 있고,<br />
-variable : u_x, u_y, u_z<br />
-총 3개이다.<br />
-즉, 위 풀이는 잘못됬다는 것을 암시한다.<br />
-위 과정<br />
-중 무엇이 잘못되었을까?<br />
-바로, Pressure non dimensionalize<br />
-과정에서 실수가 있었다.<br />
-<img width="140" alt="Ch5 Low Reynolds number flow - Stokes Flow part1" src="./images/img-007.png" /><br />
-위 식에서 P는 유체의 압력,<br />
-ρU^2는 dynamic pressure을 뜻한다.</p>
-<h1>Dynmaic pressure</h1>
-<p>즉, 유체의 관성에 의한 유체의 움직임<br />
-을 압력으로 표현한 것이다.<br />
-하지만, 맨처음의 예시를 통해서,<br />
-Stoke's flow에서 관성은 무시되고,<br />
-점성이 유체의 흐름에 지배적인 역할을<br />
-한다는 것을 확인하였다.<br />
-따라서, 우리는 압력을 다음과 같이<br />
-점성을 이용하여 non-dimensionalize 해주어야 한다.<br />
-<img width="480" alt="Ch5 Low Reynolds number flow - Stokes Flow part1" src="./images/img-008.png" /><br />
-이제, 다시 Naviers stokes 식을 정리해주자.<br />
-<img width="650" alt="Ch5 Low Reynolds number flow - Stokes Flow part1" src="./images/img-009.png" /><br />
-이후, Stokes flow를 분석하는게 목적이므로,<br />
-Re -&gt; 0으로 수렴시키면,<br />
-다음 식이 도출된다.<br />
-<img width="640" alt="Ch5 Low Reynolds number flow - Stokes Flow part1" src="./images/img-010.png" /><br />
-특이한 점은, 시간 term이 소거되었으므로,<br />
-stokes flow자체가<br />
-1. time independent<br />
-2. Linear equation<br />
--&gt;<br />
-(u',p')이 만약 5번 식의 해라면,<br />
-(-u', -p')도 해라는 점<br />
-이 2가지 사실이 위로부터 알 수 있는<br />
-가장 큰 특징이다.</p>
-<h1>Linear dependent -&gt; Kinematic Reversibility</h1>
-<p>solution의 reversibility를 예시를 통해서 쉽게 이해해보자.<br />
-아래의 2D flow에서 유체가 오른쪽으로 흐른다고 가정하자.<br />
-<img width="530" alt="Ch5 Low Reynolds number flow - Stokes Flow part1" src="./images/img-011.png" /><br />
-<img width="210" alt="Ch5 Low Reynolds number flow - Stokes Flow part1" src="./images/img-012.png" /><br />
-<img width="530" alt="Ch5 Low Reynolds number flow - Stokes Flow part1" src="./images/img-011.png" /><br />
-<img width="210" alt="Ch5 Low Reynolds number flow - Stokes Flow part1" src="./images/img-012.png" /><br />
-위 흐름의 Boundary condition<br />
-이때, 1번 그림의 위치에서 해가 u,p라면,<br />
--u,-p도 같은 위치에서 해라는 것을 Linear 성질을 이용해서<br />
-쉽게 알 수 있다.<br />
-<img width="350" alt="Ch5 Low Reynolds number flow - Stokes Flow part1" src="./images/img-013.png" /><br />
-중요한것은, boundary condition도 *-1을 해주어야 하므로,<br />
-유체가 왼쪽으로 흐르는 경우의 해가 -u,-p인 것이.<br />
-따라서, 1번의 모든 흐름이 거울로 mirroring 한<br />
-흐름이 2번 흐름이라는 것이다.<br />
-속도 압력이 전부 대칭적이다???<br />
-속도 -&gt; shear stress -&gt; cauchy stress -&gt; Body force<br />
-즉, 물체에 작용하는 힘도 대칭적이다.<br />
-(A 대칭, B)<br />
-<img width="440" alt="Ch5 Low Reynolds number flow - Stokes Flow part1" src="./images/img-014.png" /><br />
-<img width="440" alt="Ch5 Low Reynolds number flow - Stokes Flow part1" src="./images/img-015.png" /><br />
-한편,<br />
-무차원 방정식으로 바뀐 결과를 보고,<br />
-우리는 결론적으로 압력과 점성항만이<br />
-stokes flow의 흐름에 영향을 준다는 것을 확인하였으므로,<br />
-다시 원래 방정식(Navier's stokes Eq)에서 두항만 남겨주자.<br />
-<img width="410" alt="Ch5 Low Reynolds number flow - Stokes Flow part1" src="./images/img-016.png" /><br />
-이후, 7번식을 gradient와 외적,내적을 통해서<br />
-8,9번식을 유도할 수 있다.<br />
-<img width="740" alt="Ch5 Low Reynolds number flow - Stokes Flow part1" src="./images/img-017.png" /><br />
-8,9번 식을 다음 블로그글에서,<br />
-sphere주변을 흐르는<br />
-Stokes flow 분석을 위해서 사용해보자.</p>{% endraw %}
+{% raw %}<p>ch4에서는 Laminar flow, 흐름이 uniform한 유체의 흐름에 대해서 다루어 보았다.</p>
+<p>이번에는 <strong>Reynolds number &lt;&lt;1</strong> 인 상황에서 유체의 흐름이 어떤 특징을 가지는지를 살펴보자.</p>
+<p>'Reynolds 수가 작다' 라는 말은 밑의 예시를 통해서 쉽게 이해하실 수 있다.</p>
+<p><img width="700" alt="Ch5 Low Reynolds number flow - Stokes Flow part1" src="./images/img-001.png" /></p>
+<p>Reynolds number = Inertia force / Viscous force</p>
+<blockquote class="callout callout-yellow" data-icon="💡"><p>Re&lt;&lt;1 : 즉 유체의 움직임의 관성보다 점성효과가 더 훨씬 크다는 말이다.</p></blockquote>
+<p>위의 실린더를 가로질러 흐르는 유동에서 우측의 Stokes flow의 경우 점성효과가 굉장히 커 (고체 표면과의 shear stress 가 크다) flow separation이 일어나지 않는다.</p>
+<h2>flow separation</h2>
+<p>고체면과 유체 사이에 shear stress =0 이 되어, 유체가 더이상 고체표면에 붙어있지 않고, 떨어져 나가는 지점. (자세한 것은 ch6 boundary layer에서)</p>
+<p>우리는 이 Stokes flow를 analytically 분석하기 위해서, 우리의 대국민 방정식</p>
+<ul>
+<li>연속방정식</li>
+<li>모멘텀보존방정식</li>
+</ul>
+<p><img width="450" alt="Ch5 Low Reynolds number flow - Stokes Flow part1" src="./images/img-002.png" /></p>
+<p>non-dimensionalize해주자.</p>
+<p><img width="700" alt="Ch5 Low Reynolds number flow - Stokes Flow part1" src="./images/img-003.png" /></p>
+<p>먼저 연속방정식은 똑같은 형태로 변환되며,</p>
+<p><img width="490" alt="Ch5 Low Reynolds number flow - Stokes Flow part1" src="./images/img-004.png" /></p>
+<p>두개의 대국민 무차원수,</p>
+<p>Reynolds number: Re<br />
+Stokes number: S</p>
+<p>로 모멘텀 방정식을 무차원 방정식으로 정리해주자.</p>
+<p><img width="700" alt="Ch5 Low Reynolds number flow - Stokes Flow part1" src="./images/img-005.png" /></p>
+<p>여기서 우리는, Low Reynolds number인 Stokes flow에 대해서 분석하고 싶으므로, Re를 0 으로 수렴시키면 방정식3,4는 다음과 같다.</p>
+<p><img width="220" alt="Ch5 Low Reynolds number flow - Stokes Flow part1" src="./images/img-006.png" /></p>
+<p>신기하게도 3번, 4번_x방향, y방향, z방향 이렇게 총 4가지의 방정식이 있고, variable : u_x, u_y, u_z 총 3개이다. 즉, 위 풀이는 잘못됐다는 것을 암시한다.</p>
+<p>위 과정 중 무엇이 잘못되었을까? 바로, <strong>Pressure non dimensionalize</strong> 과정에서 실수가 있었다.</p>
+<p><img width="140" alt="Ch5 Low Reynolds number flow - Stokes Flow part1" src="./images/img-007.png" /></p>
+<p>위 식에서 P는 유체의 압력, ρU^2는 dynamic pressure을 뜻한다.</p>
+<h2>Dynamic pressure</h2>
+<p>즉, 유체의 관성에 의한 유체의 움직임을 압력으로 표현한 것이다.</p>
+<p>하지만, 맨처음의 예시를 통해서, Stokes flow에서 관성은 무시되고, 점성이 유체의 흐름에 지배적인 역할을 한다는 것을 확인하였다.</p>
+<p>따라서, 우리는 압력을 다음과 같이 <strong>점성을 이용하여</strong> non-dimensionalize 해주어야 한다.</p>
+<p><img width="480" alt="Ch5 Low Reynolds number flow - Stokes Flow part1" src="./images/img-008.png" /></p>
+<p>이제, 다시 Navier stokes 식을 정리해주자.</p>
+<p><img width="650" alt="Ch5 Low Reynolds number flow - Stokes Flow part1" src="./images/img-009.png" /></p>
+<p>이후, Stokes flow를 분석하는게 목적이므로, Re → 0으로 수렴시키면, 다음 식이 도출된다.</p>
+<p><img width="640" alt="Ch5 Low Reynolds number flow - Stokes Flow part1" src="./images/img-010.png" /></p>
+<p>특이한 점은, 시간 term이 소거되었으므로, stokes flow자체가</p>
+<ol>
+<li>time independent</li>
+<li>Linear equation
+<br />→ (u',p')이 만약 5번 식의 해라면, (-u', -p')도 해라는 점</li>
+</ol>
+<p>이 2가지 사실이 위로부터 알 수 있는 가장 큰 특징이다.</p>
+<h2>Linear dependent → Kinematic Reversibility</h2>
+<p>solution의 reversibility를 예시를 통해서 쉽게 이해해보자. 아래의 2D flow에서 유체가 오른쪽으로 흐른다고 가정하자.</p>
+<p><img width="530" alt="Ch5 Low Reynolds number flow - Stokes Flow part1" src="./images/img-011.png" /></p>
+<p><img width="210" alt="Ch5 Low Reynolds number flow - Stokes Flow part1" src="./images/img-012.png" /></p>
+<p><img width="530" alt="Ch5 Low Reynolds number flow - Stokes Flow part1" src="./images/img-011.png" /></p>
+<p><img width="210" alt="Ch5 Low Reynolds number flow - Stokes Flow part1" src="./images/img-012.png" /></p>
+<p>위 흐름의 Boundary condition</p>
+<p>이때, 1번 그림의 위치에서 해가 u,p라면,<br />
+-u,-p도 같은 위치에서 해라는 것을 Linear 성질을 이용해서 쉽게 알 수 있다.</p>
+<p><img width="350" alt="Ch5 Low Reynolds number flow - Stokes Flow part1" src="./images/img-013.png" /></p>
+<p>중요한것은, boundary condition도 *-1을 해주어야 하므로, 유체가 왼쪽으로 흐르는 경우의 해가 -u,-p인 것이다.</p>
+<blockquote class="callout callout-yellow" data-icon="💡"><p>따라서, 1번의 모든 흐름이 거울로 mirroring 한 흐름이 2번 흐름이라는 것이다.</p></blockquote>
+<p>속도 압력이 전부 대칭적이다???</p>
+<p>속도 → shear stress → cauchy stress → Body force</p>
+<p>즉, 물체에 작용하는 힘도 대칭적이다. (A 대칭, B)</p>
+<p><img width="440" alt="Ch5 Low Reynolds number flow - Stokes Flow part1" src="./images/img-014.png" /></p>
+<p><img width="440" alt="Ch5 Low Reynolds number flow - Stokes Flow part1" src="./images/img-015.png" /></p>
+<p>한편, 무차원 방정식으로 바뀐 결과를 보고, 우리는 결론적으로 <strong>압력과 점성항만</strong>이 stokes flow의 흐름에 영향을 준다는 것을 확인하였으므로, 다시 원래 방정식(Navier Stokes Eq)에서 두항만 남겨주자.</p>
+<p><img width="410" alt="Ch5 Low Reynolds number flow - Stokes Flow part1" src="./images/img-016.png" /></p>
+<p>이후, 7번식을 gradient와 외적,내적을 통해서 8,9번식을 유도할 수 있다.</p>
+<p><img width="740" alt="Ch5 Low Reynolds number flow - Stokes Flow part1" src="./images/img-017.png" /></p>
+<p>8,9번 식을 다음 블로그글에서, sphere주변을 흐르는 Stokes flow 분석을 위해서 사용해보자.</p>{% endraw %}

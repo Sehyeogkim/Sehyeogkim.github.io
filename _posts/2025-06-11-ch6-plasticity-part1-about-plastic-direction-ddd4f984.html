@@ -5,7 +5,7 @@
   "journal": true,
   "section": "Study",
   "topic": "Solid Mechanics",
-  "excerpt": "Plasticity 가정들. [Isotropic Elastic - Plasticity of engineerign Materials] 1. When dislocation move, the crystal deforms plasticall",
+  "excerpt": "Plasticity 가정들. [Isotropic Elastic - Plasticity of engineering Materials] When dislocation move, the crystal deforms plastically P",
   "permalink": "/blog/mechanical-engineering/solid-mechanics/ch6-plasticity-part1-about-plastic-direction/",
   "study_area": "Mechanical",
   "date": "2025-06-11",
@@ -17,7 +17,7 @@
   "tags": [
     "solid-mechanics"
   ],
-  "description": "Plasticity 가정들. [Isotropic Elastic - Plasticity of engineerign Materials] 1. When dislocation move, the crystal deforms plasticall",
+  "description": "Plasticity 가정들. [Isotropic Elastic - Plasticity of engineering Materials] When dislocation move, the crystal deforms plastically P",
   "toc": true,
   "math": true,
   "image": {
@@ -27,75 +27,59 @@
   "legacy_html": true
 }
 ---
-{% raw %}<p>Plasticity 가정들.<br />
-[Isotropic Elastic - Plasticity of engineerign Materials]<br />
-1. When dislocation move, the crystal deforms plastically<br />
-2. Poly crystalline materials are regarded to be isotropic elasitc - plaasstic<br />
-3. Assmed to be Incompressible plastic deformation<br />
-4. For small deformation, the total strain decomposes into its elastic and plastic part<br />
-Elastic과 동일하게<br />
-small deformation, Equilibrium motion, Thermodynamic 2nd law를 그대로 적용된다.<br />
-<img width="310" alt="CH6 Plasticity- part1 - about plastic direction" src="./images/img-001.png" /><br />
-여기서 4번 가정을 수식으로 표현하면, small deformation에서 우리는<br />
-elastic, plastic strain을 나누고, independent하다고 가정한다.<br />
-<img width="470" alt="CH6 Plasticity- part1 - about plastic direction" src="./images/img-002.png" /><br />
-여기서 재밌는 사실은, decompose한 strain을 그대로 Thermodynamic 2nd law방정식에 대입해주면,<br />
-<img width="340" alt="CH6 Plasticity- part1 - about plastic direction" src="./images/img-003.png" /><br />
-여기서 우리가 elasitc strain과 plasitc strain은 독립적이다라고 했으므로,<br />
-rate of Helmoltz free Energy는 Elasit stress-strain power와 동일하다<br />
-(탄성영역의 핵심)<br />
-<img width="130" alt="CH6 Plasticity- part1 - about plastic direction" src="./images/img-004.png" /><br />
-그렇다면, Dissipation은 전부 plastic stress-strain power로 부터 유도된는 것!!!!<br />
-한발짝 더 나아가 사고해보면, 결국<br />
-Stress tensor는 elastic 규칙을 만족한다.<br />
-(우리가 Linear elastic에서 했던 방식 그대로)<br />
-<img width="430" alt="CH6 Plasticity- part1 - about plastic direction" src="./images/img-005.png" /><br />
-그리고 똑같은 stress tensor가 plastic deformation에서도 쓰인다는 것이다!!!<br />
-(이게 핵심이다).<br />
-여기서 만약에 isotropic인 상황이라면, 우리가 계속해서 BVP문제에서 사용하던,<br />
-Constitutive EQ도 사용가능하다는 말이다.<br />
-<img width="490" alt="CH6 Plasticity- part1 - about plastic direction" src="./images/img-006.jpg" /><br />
-자 이제, Plastic strain (핵심임) 을 분석해보자.<br />
-먼저 direction of plastic flow (np)를 다음과 같이 정의한다.<br />
-단순하게 plastic strain tensor의 방향텐서이다.<br />
-<img width="110" alt="CH6 Plasticity- part1 - about plastic direction" src="./images/img-007.png" /><br />
-여기서 정말 어려운 개념이 나온다. 바로,<br />
-np // Deviatoric stress tensor<br />
-의 방향<br />
-(이해하기 어렵습니다 정말)<br />
-<img width="450" alt="CH6 Plasticity- part1 - about plastic direction" src="./images/img-008.png" /><br />
-압축적으로 강력하게 표현하면,<br />
-결국 plastic을 일으키는 원동력이 바로,<br />
-deviatoric stress 라는 것!!!<br />
-from Mises Theory.<br />
-어떻게 아는가?? 추후에 나오겠지만,<br />
-결국 Yield strength(항복강도)가 plastic strain에 따라서, 변하게 됩니다.<br />
-그리고 그 항복강도를 결정하는 것이 바로 Deviatoric Stress임을<br />
-Mises가 실험적으로 증명하였다.<br />
-따라서, Deviatoric stress - &gt; Y (yield Strength)결정<br />
--&gt; it is driving force of the plastic flow.<br />
-drirving force = F 라고하면,<br />
-그 방향은 결국 acceleration(a) 이고 여기서<br />
-F -&gt; Deviatoric Stress tensor<br />
-a -&gt; rate of plastic strain<br />
-따라서!!!!! 'Coaxiality'!!!!<br />
-np // rate of plasitc strain // Deviatoric Stress<br />
-<img width="440" alt="CH6 Plasticity- part1 - about plastic direction" src="./images/img-009.png" /><br />
-따라서, 우리는 Deviatoric Stress, rate of plastic strain, np를 자유롭게 치환할 수 있다.(flow rule)<br />
-<img width="430" alt="CH6 Plasticity- part1 - about plastic direction" src="./images/img-010.png" /><br />
-자 여기서, 이제 Deviatoric stress tensor를 스칼라로 표현한 Von-Miese Stress 의 정의가 나온다.<br />
-<img width="440" alt="CH6 Plasticity- part1 - about plastic direction" src="./images/img-011.png" /><br />
-<img width="580" alt="CH6 Plasticity- part1 - about plastic direction" src="./images/img-012.png" /><br />
-<img width="540" alt="CH6 Plasticity- part1 - about plastic direction" src="./images/img-013.png" /><br />
-<img width="580" alt="CH6 Plasticity- part1 - about plastic direction" src="./images/img-012.png" /><br />
-<img width="540" alt="CH6 Plasticity- part1 - about plastic direction" src="./images/img-013.png" /><br />
-최종식으로 한번 유도해보았습니다.<br />
-결국 Deviatoric stress tensor의 크기를 스칼라로 나타낸 값이다!!!<br />
-AKA Von mises stress or 'The Mises Equivalent Tensile Stress'<br />
-두번째, rate of plastic strain도 결국 텐서이므로, 크기로 나타내는 스칼라를 다음과 같이 정의하자.<br />
-Equivalent tensile plasitc strain rate<br />
-<img width="440" alt="CH6 Plasticity- part1 - about plastic direction" src="./images/img-014.png" /><br />
-위 정의를 가지고, 다음과 같이 D를 스칼라의 곱으로 전환할 수가 있다!!<br />
-<img width="340" alt="CH6 Plasticity- part1 - about plastic direction" src="./images/img-015.png" /><br />
-[Overall Flow Rules]<br />
-<img alt="CH6 Plasticity- part1 - about plastic direction" src="./images/img-016.png" /></p>{% endraw %}
+{% raw %}<h2>Plasticity 가정들.</h2>
+<p>[Isotropic Elastic - Plasticity of engineering Materials]</p>
+<ol>
+<li>When dislocation move, the crystal deforms plastically</li>
+<li>Poly crystalline materials are regarded to be isotropic elastic - plastic</li>
+<li>Assumed to be Incompressible plastic deformation</li>
+<li>For small deformation, the total strain decomposes into its elastic and plastic part</li>
+</ol>
+<p>Elastic과 동일하게 small deformation, Equilibrium motion, Thermodynamic 2nd law가 그대로 적용된다.</p>
+<p><img width="310" alt="CH6 Plasticity- part1 - about plastic direction" src="./images/img-001.png" /></p>
+<p>여기서 4번 가정을 수식으로 표현하면, small deformation에서 우리는 <strong>elastic, plastic strain을 나누고, independent하다고 가정</strong>한다.</p>
+<p><img width="470" alt="CH6 Plasticity- part1 - about plastic direction" src="./images/img-002.png" /></p>
+<p>여기서 재밌는 사실은, decompose한 strain을 그대로 Thermodynamic 2nd law방정식에 대입해주면,</p>
+<p><img width="340" alt="CH6 Plasticity- part1 - about plastic direction" src="./images/img-003.png" /></p>
+<p>여기서 우리가 elastic strain과 plastic strain은 독립적이다라고 했으므로, rate of Helmholtz free Energy는 Elastic stress-strain power와 동일하다 (탄성영역의 핵심)</p>
+<p><img width="130" alt="CH6 Plasticity- part1 - about plastic direction" src="./images/img-004.png" /></p>
+<p>그렇다면, <strong>Dissipation은 전부 plastic stress-strain power로부터 유도되는 것</strong>!!!!</p>
+<p>한발짝 더 나아가 사고해보면, 결국 Stress tensor는 elastic 규칙을 만족한다. (우리가 Linear elastic에서 했던 방식 그대로)</p>
+<p><img width="430" alt="CH6 Plasticity- part1 - about plastic direction" src="./images/img-005.png" /></p>
+<blockquote class="callout callout-yellow" data-icon="💡"><p>그리고 똑같은 stress tensor가 plastic deformation에서도 쓰인다는 것이다!!! (이게 핵심이다).</p></blockquote>
+<p>여기서 만약에 isotropic인 상황이라면, 우리가 계속해서 BVP문제에서 사용하던, Constitutive EQ도 사용가능하다는 말이다.</p>
+<p><img width="490" alt="CH6 Plasticity- part1 - about plastic direction" src="./images/img-006.jpg" /></p>
+<p>자 이제, Plastic strain (핵심임) 을 분석해보자.</p>
+<p>먼저 <strong>direction of plastic flow (np)</strong>를 다음과 같이 정의한다. 단순하게 plastic strain tensor의 방향텐서이다.</p>
+<p><img width="110" alt="CH6 Plasticity- part1 - about plastic direction" src="./images/img-007.png" /></p>
+<p>여기서 정말 어려운 개념이 나온다. 바로, <strong>np // Deviatoric stress tensor</strong>의 방향 (이해하기 어렵습니다 정말)</p>
+<p><img width="450" alt="CH6 Plasticity- part1 - about plastic direction" src="./images/img-008.png" /></p>
+<p>압축적으로 강력하게 표현하면,</p>
+<blockquote class="callout callout-yellow" data-icon="💡"><p>결국 plastic을 일으키는 원동력이 바로, deviatoric stress 라는 것!!!</p></blockquote>
+<p>from Mises Theory.</p>
+<p>어떻게 아는가?? 추후에 나오겠지만, 결국 Yield strength(항복강도)가 plastic strain에 따라서, 변하게 됩니다. 그리고 그 항복강도를 결정하는 것이 바로 Deviatoric Stress임을 Mises가 실험적으로 증명하였다.</p>
+<p>따라서, Deviatoric stress - &gt; Y (yield Strength)결정<br />
+→ it is driving force of the plastic flow.</p>
+<p>driving force = F 라고하면, 그 방향은 결국 acceleration(a) 이고 여기서</p>
+<p>F → Deviatoric Stress tensor<br />
+a → rate of plastic strain</p>
+<p>따라서!!!!! <strong>'Coaxiality'</strong>!!!!</p>
+<p>np // rate of plastic strain // Deviatoric Stress</p>
+<p><img width="440" alt="CH6 Plasticity- part1 - about plastic direction" src="./images/img-009.png" /></p>
+<p>따라서, 우리는 Deviatoric Stress, rate of plastic strain, np를 자유롭게 치환할 수 있다.(flow rule)</p>
+<p><img width="430" alt="CH6 Plasticity- part1 - about plastic direction" src="./images/img-010.png" /></p>
+<p>자 여기서, 이제 Deviatoric stress tensor를 스칼라로 표현한 <strong>Von-Mises Stress</strong> 의 정의가 나온다.</p>
+<p><img width="440" alt="CH6 Plasticity- part1 - about plastic direction" src="./images/img-011.png" /></p>
+<p><img width="580" alt="CH6 Plasticity- part1 - about plastic direction" src="./images/img-012.png" /></p>
+<p><img width="540" alt="CH6 Plasticity- part1 - about plastic direction" src="./images/img-013.png" /></p>
+<p><img width="580" alt="CH6 Plasticity- part1 - about plastic direction" src="./images/img-012.png" /></p>
+<p><img width="540" alt="CH6 Plasticity- part1 - about plastic direction" src="./images/img-013.png" /></p>
+<p>최종식으로 한번 유도해보았습니다.</p>
+<p>결국 <strong>Deviatoric stress tensor의 크기를 스칼라로 나타낸 값</strong>이다!!! AKA Von mises stress or 'The Mises Equivalent Tensile Stress'</p>
+<p>두번째, rate of plastic strain도 결국 텐서이므로, 크기로 나타내는 스칼라를 다음과 같이 정의하자.</p>
+<h2>Equivalent tensile plastic strain rate</h2>
+<p><img width="440" alt="CH6 Plasticity- part1 - about plastic direction" src="./images/img-014.png" /></p>
+<p>위 정의를 가지고, 다음과 같이 D를 스칼라의 곱으로 전환할 수가 있다!!</p>
+<p><img width="340" alt="CH6 Plasticity- part1 - about plastic direction" src="./images/img-015.png" /></p>
+<h2>[Overall Flow Rules]</h2>
+<p><img alt="CH6 Plasticity- part1 - about plastic direction" src="./images/img-016.png" /></p>{% endraw %}

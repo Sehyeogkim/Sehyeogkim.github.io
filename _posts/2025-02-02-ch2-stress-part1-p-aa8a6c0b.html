@@ -5,7 +5,7 @@
   "journal": true,
   "section": "Study",
   "topic": "Continuum Mechanics",
-  "excerpt": "So far, in Chapter 1. Kinematics 연속체의 motion, deformation 에 대해서만 분석하였다. 사실 그 motion과 deformation을 유도하는 것은, 연속체에 가해지는 '힘' 인 사실. 지금 ",
+  "excerpt": "So far, in Chapter 1. Kinematics 연속체의 motion, deformation 에 대해서만 분석하였다. 사실 그 motion과 deformation을 유도하는 것은, 연속체에 가해지는 '힘' 인 사실. 지금",
   "permalink": "/blog/mechanical-engineering/continuum-mechanics/ch2-stress-part1-p/",
   "study_area": "Mechanical",
   "date": "2025-02-02",
@@ -17,7 +17,7 @@
   "tags": [
     "continuum-mechanics"
   ],
-  "description": "So far, in Chapter 1. Kinematics 연속체의 motion, deformation 에 대해서만 분석하였다. 사실 그 motion과 deformation을 유도하는 것은, 연속체에 가해지는 '힘' 인 사실. 지금 ",
+  "description": "So far, in Chapter 1. Kinematics 연속체의 motion, deformation 에 대해서만 분석하였다. 사실 그 motion과 deformation을 유도하는 것은, 연속체에 가해지는 '힘' 인 사실. 지금",
   "toc": true,
   "math": true,
   "image": {
@@ -27,128 +27,79 @@
   "legacy_html": true
 }
 ---
-{% raw %}<p>So far, in Chapter 1.<br />
-Kinematics<br />
-연속체의<br />
-motion, deformation<br />
-에 대해서만 분석하였다.<br />
-사실 그 motion과 deformation을 유도하는 것은,<br />
-연속체에 가해지는<br />
-'힘'<br />
-인 사실.<br />
-지금 부터는 연속체에 가해지는 힘의 두 종류(body,surface force)중에서<br />
-surface force를 분석하도록 하겠다.<br />
-Surface force(표면력)을 정의하기에는<br />
-Surface의 면적의 곡률이 존재하기 때문에<br />
-면적 정의, 측정에 어려움이 있다.<br />
-따라서, 우리는 다음과 같이 Stress를 정의한다.<br />
-<img alt="Ch2 Stress - part1 (σ, P)" src="./images/img-001.png" /><br />
-연속체에 Surface force가 가해지는 상황.<br />
-Δ F: Resultant force<br />
-Δ S: Surface Area<br />
-<img width="160" alt="Ch2 Stress - part1 (σ, P)" src="./images/img-002.png" /><br />
-Cauchy traction vector정의.<br />
-여기서 핵심은, Force자체가 벡터이기 때문에,<br />
-Stress도 벡터임을 명심하자.<br />
-그리고, 힘은 어떤 면적에 작용하지만,<br />
-stress는 그 면적을<br />
-0으로 수렴시켰으므로,<br />
-어떤 임의의 점 P에서 작용한다.<br />
-저렇게 간단하게 stress를 정의하였지만,<br />
-우리는 Ch1에서부터,<br />
-변형전과 변형후로 나누어서 생각해야함을 알고 있다.<br />
-(면적, 법선벡터... 들이 모두 바뀌기 때문에)<br />
-<img width="670" alt="Ch2 Stress - part1 (σ, P)" src="./images/img-003.png" /><br />
-왼쪽: 변형전, 오른쪽: 변형후<br />
-변형전, 후 작용한힘은 같을 것이고,<br />
-그때 면적이 달리지기 때문에 traction vector도<br />
-다르게 정의된다.<br />
-<img width="450" alt="Ch2 Stress - part1 (σ, P)" src="./images/img-004.png" /><br />
-t: Cauchy Traction Vector<br />
-(변형후, Spatial coordinate)<br />
-T: 1st Piola-Kirchhoff traction vector<br />
-(변형전, Reference coordinate)<br />
-여기서 정말정말 중요한 개념이 등장한다.<br />
-Linearity of Traction vector.<br />
-<img width="720" alt="Ch2 Stress - part1 (σ, P)" src="./images/img-005.png" /><br />
-위 figure에서, 법선벡터의 방향이 반대로 바뀌면<br />
-그대로 stress vector도 반대로 바뀜을 알 수 있다.<br />
-(뉴턴 3법칙의 작용반작용)<br />
-따라서, 우리는 stress vector와<br />
-법선벡터가 linear한 관계에 있음을 알 수 있다.<br />
-t(x,t, n) = -t(x,t,-n)이므로<br />
-아직 감이 안오신 분들을 위해서,<br />
-더 자세하게 증명해보겠다.<br />
-<img width="700" alt="Ch2 Stress - part1 (σ, P)" src="./images/img-006.png" /><br />
-tetrahedrone material.<br />
-위와 같이, 사면체의 미소물체가 있다고 가정하자.<br />
-알자힘 = ma 뉴턴2법칙을 사용하면,<br />
-<img width="530" alt="Ch2 Stress - part1 (σ, P)" src="./images/img-007.png" /><br />
-여서 우리는 단위길이 delta x 를 0으로 수렴시켜 굉장히<br />
-작은 상황을 가정할 것이다.<br />
-<img width="370" alt="Ch2 Stress - part1 (σ, P)" src="./images/img-008.png" /><br />
-재밌는 사실은 부피가,<br />
-면적보다 더빨리 0으로 수렴한다는 것이다.<br />
-<img width="350" alt="Ch2 Stress - part1 (σ, P)" src="./images/img-009.png" /><br />
-따라서, 우리는 1식의 우항을 0으로 설정할 수 있다.<br />
-면적비율을 단위벡터 성분으로 표기할 수 있으므로,<br />
-<img width="290" alt="Ch2 Stress - part1 (σ, P)" src="./images/img-010.png" /><br />
-1번식에서 2번식으로 정리 할 수 있다.<br />
-<img width="570" alt="Ch2 Stress - part1 (σ, P)" src="./images/img-011.png" /><br />
-여기서 우리가 traction vector와 n(법선벡터)가 linear 한 관계다라고<br />
-가저을 한후, 2번식에 대입해주면, 성립함을 확인할 수 있다.<br />
-<img width="460" alt="Ch2 Stress - part1 (σ, P)" src="./images/img-012.png" /><br />
-따라서, 우리는<br />
-각 stress vector와 normal vector는 linear 관계에 있다 라고 가정하고,<br />
-각각 tensor와 normal vector(법선벡터)와의 식으로 다음과 같이 나타낸다.<br />
-<img width="680" alt="Ch2 Stress - part1 (σ, P)" src="./images/img-013.png" /><br />
-σ : Cauchy stress tensor<br />
-(변형후, Spatial coordinate)<br />
-P: 1st Piola-Kirchhoff stress tensor<br />
-(변형전, Reference coordinate)<br />
-중요한것은, 새롭게 정의한 것은 tensor라는 것이다.<br />
-<img width="700" alt="Ch2 Stress - part1 (σ, P)" src="./images/img-014.png" /><br />
-새롭게 정의한 tensor들을<br />
-처음의 force와 stress관계식에 대입해주자.<br />
-<img width="120" alt="Ch2 Stress - part1 (σ, P)" src="./images/img-015.png" /><br />
-<img width="230" alt="Ch2 Stress - part1 (σ, P)" src="./images/img-016.png" /><br />
-<img width="210" alt="Ch2 Stress - part1 (σ, P)" src="./images/img-017.png" /><br />
-<img width="120" alt="Ch2 Stress - part1 (σ, P)" src="./images/img-015.png" /><br />
-<img width="230" alt="Ch2 Stress - part1 (σ, P)" src="./images/img-016.png" /><br />
-<img width="210" alt="Ch2 Stress - part1 (σ, P)" src="./images/img-017.png" /><br />
-여기서 우리는 nds 와 NdS의 관계식을 통해서<br />
-두 stress tensor의 관계를 유도할 것이다.</p>
-<h1>먼저 nds, NdS 관계식을 유도해보자.</h1>
-<p><img width="290" alt="Ch2 Stress - part1 (σ, P)" src="./images/img-018.png" /><br />
-Nanson's Formula<br />
-<img width="280" alt="Ch2 Stress - part1 (σ, P)" src="./images/img-019.png" /><br />
-변형전, 후 미소 면적과 법선벡터.<br />
-변형전후, 부피변화(part4에서 다룸)<br />
-<img width="160" alt="Ch2 Stress - part1 (σ, P)" src="./images/img-020.png" /><br />
-두 변형전후, 부피변화를 연립해주면,<br />
-<img width="490" alt="Ch2 Stress - part1 (σ, P)" src="./images/img-021.png" /><br />
-<img width="240" alt="Ch2 Stress - part1 (σ, P)" src="./images/img-022.png" /><br />
-Relationship between Cauchy stress and 1st Piola-Kirchoof Stress tensor<br />
-이번 포스터에서 다룬 내용은 정말정말 제일 중요한 내용이므로,<br />
-요약을 하고 다음 포스터로 넘아보도록 하자.</p>
-<h1>Summary</h1>
-<p>물체에 가해지는 힘(df)은 변형 전, 후 동일하다.<br />
-하지만, 변형전, 후 힘이 작용하는<br />
-미소면적은 변화<br />
-하므로,<br />
-어떤 면적을 기준으로 하느냐 에 따라서, stress vector는 달라지게 된다.<br />
-stress vector = Force / Area ( Area -&gt; 0) 이므로<br />
-( Cauchy stress definition)<br />
-<img width="300" alt="Ch2 Stress - part1 (σ, P)" src="./images/img-023.png" /><br />
-dS: 변형 전 미소면적, ds: 변형 후 미소면적<br />
-즉, T는 변형전, t는 변형 후 Traction vector이다.<br />
-(여기까지는 벡터이다)<br />
-하지만 여기서 우리는 Traction vector가<br />
-'면적의 법선벡터와 linear하다' 라는 관계식을 이용해서<br />
-Traction vector = Stress tensor * Normal Vector<br />
-핵심은 왼쪽의 Cauchy stress tensor는 변형 후를 기준<br />
-오른쪽의 first piola kirchhoff tensor는 변형 전을 기준<br />
-임을 잊지 말자.<br />
-가장 흔히 쓰이는 Cauchy stress tensor는 3*3형태이고,<br />
-다음과 같다.<br />
-<img width="690" alt="Ch2 Stress - part1 (σ, P)" src="./images/img-024.png" /></p>{% endraw %}
+{% raw %}<p>So far, in Chapter 1. Kinematics 연속체의 <strong>motion, deformation</strong>에 대해서만 분석하였다.</p>
+<p>사실 그 motion과 deformation을 유도하는 것은, 연속체에 가해지는 <strong>'힘'</strong>인 사실.</p>
+<p>지금 부터는 연속체에 가해지는 힘의 두 종류(body,surface force)중에서 <strong>surface force</strong>를 분석하도록 하겠다.</p>
+<p>Surface force(표면력)을 정의하기에는 Surface의 면적의 곡률이 존재하기 때문에 면적 정의, 측정에 어려움이 있다. 따라서, 우리는 다음과 같이 Stress를 정의한다.</p>
+<p><img alt="Ch2 Stress - part1 (σ, P)" src="./images/img-001.png" /></p>
+<p>연속체에 Surface force가 가해지는 상황.</p>
+<p>Δ F: Resultant force<br />
+Δ S: Surface Area</p>
+<p><img width="160" alt="Ch2 Stress - part1 (σ, P)" src="./images/img-002.png" /></p>
+<h2>Cauchy traction vector정의.</h2>
+<p>여기서 핵심은, Force자체가 벡터이기 때문에, <strong>Stress도 벡터</strong>임을 명심하자.</p>
+<p>그리고, 힘은 어떤 면적에 작용하지만, stress는 그 면적을 0으로 수렴시켰으므로, 어떤 임의의 점 P에서 작용한다.</p>
+<p>저렇게 간단하게 stress를 정의하였지만, 우리는 Ch1에서부터, 변형전과 변형후로 나누어서 생각해야함을 알고 있다. (면적, 법선벡터... 들이 모두 바뀌기 때문에)</p>
+<p><img width="670" alt="Ch2 Stress - part1 (σ, P)" src="./images/img-003.png" /></p>
+<p>왼쪽: 변형전, 오른쪽: 변형후</p>
+<p>변형전, 후 작용한힘은 같을 것이고, 그때 면적이 달라지기 때문에 <strong>traction vector도 다르게 정의</strong>된다.</p>
+<p><img width="450" alt="Ch2 Stress - part1 (σ, P)" src="./images/img-004.png" /></p>
+<p>t: Cauchy Traction Vector (변형후, Spatial coordinate)<br />
+T: 1st Piola-Kirchhoff traction vector (변형전, Reference coordinate)</p>
+<p>여기서 정말정말 중요한 개념이 등장한다.</p>
+<h2>Linearity of Traction vector.</h2>
+<p><img width="720" alt="Ch2 Stress - part1 (σ, P)" src="./images/img-005.png" /></p>
+<p>위 figure에서, 법선벡터의 방향이 반대로 바뀌면 그대로 stress vector도 반대로 바뀜을 알 수 있다. (뉴턴 3법칙의 작용반작용)</p>
+<p>따라서, 우리는 <strong>stress vector와 법선벡터가 linear한 관계</strong>에 있음을 알 수 있다. t(x,t, n) = -t(x,t,-n)이므로</p>
+<p>아직 감이 안오신 분들을 위해서, 더 자세하게 증명해보겠다.</p>
+<p><img width="700" alt="Ch2 Stress - part1 (σ, P)" src="./images/img-006.png" /></p>
+<p>tetrahedron material.</p>
+<p>위와 같이, 사면체의 미소물체가 있다고 가정하자. 알짜힘 = ma 뉴턴2법칙을 사용하면,</p>
+<p><img width="530" alt="Ch2 Stress - part1 (σ, P)" src="./images/img-007.png" /></p>
+<p>여기서 우리는 단위길이 delta x 를 0으로 수렴시켜 굉장히 작은 상황을 가정할 것이다.</p>
+<p><img width="370" alt="Ch2 Stress - part1 (σ, P)" src="./images/img-008.png" /></p>
+<p>재밌는 사실은 <strong>부피가, 면적보다 더빨리 0으로 수렴</strong>한다는 것이다.</p>
+<p><img width="350" alt="Ch2 Stress - part1 (σ, P)" src="./images/img-009.png" /></p>
+<p>따라서, 우리는 1식의 우항을 0으로 설정할 수 있다. 면적비율을 단위벡터 성분으로 표기할 수 있으므로,</p>
+<p><img width="290" alt="Ch2 Stress - part1 (σ, P)" src="./images/img-010.png" /></p>
+<p>1번식에서 2번식으로 정리 할 수 있다.</p>
+<p><img width="570" alt="Ch2 Stress - part1 (σ, P)" src="./images/img-011.png" /></p>
+<p>여기서 우리가 traction vector와 n(법선벡터)가 linear 한 관계다라고 가정을 한후, 2번식에 대입해주면, 성립함을 확인할 수 있다.</p>
+<p><img width="460" alt="Ch2 Stress - part1 (σ, P)" src="./images/img-012.png" /></p>
+<p>따라서, 우리는 각 stress vector와 normal vector는 linear 관계에 있다 라고 가정하고, 각각 tensor와 normal vector(법선벡터)와의 식으로 다음과 같이 나타낸다.</p>
+<p><img width="680" alt="Ch2 Stress - part1 (σ, P)" src="./images/img-013.png" /></p>
+<p>σ : Cauchy stress tensor (변형후, Spatial coordinate)<br />
+P: 1st Piola-Kirchhoff stress tensor (변형전, Reference coordinate)</p>
+<p>중요한것은, 새롭게 정의한 것은 <strong>tensor</strong>라는 것이다.</p>
+<p><img width="700" alt="Ch2 Stress - part1 (σ, P)" src="./images/img-014.png" /></p>
+<p>새롭게 정의한 tensor들을 처음의 force와 stress관계식에 대입해주자.</p>
+<p><img width="120" alt="Ch2 Stress - part1 (σ, P)" src="./images/img-015.png" /></p>
+<p><img width="230" alt="Ch2 Stress - part1 (σ, P)" src="./images/img-016.png" /></p>
+<p><img width="210" alt="Ch2 Stress - part1 (σ, P)" src="./images/img-017.png" /></p>
+<p><img width="120" alt="Ch2 Stress - part1 (σ, P)" src="./images/img-015.png" /></p>
+<p><img width="230" alt="Ch2 Stress - part1 (σ, P)" src="./images/img-016.png" /></p>
+<p><img width="210" alt="Ch2 Stress - part1 (σ, P)" src="./images/img-017.png" /></p>
+<p>여기서 우리는 nds 와 NdS의 관계식을 통해서 두 stress tensor의 관계를 유도할 것이다.</p>
+<h2>먼저 nds, NdS 관계식을 유도해보자.</h2>
+<p><img width="290" alt="Ch2 Stress - part1 (σ, P)" src="./images/img-018.png" /></p>
+<p><strong>Nanson's Formula</strong></p>
+<p><img width="280" alt="Ch2 Stress - part1 (σ, P)" src="./images/img-019.png" /></p>
+<p>변형전, 후 미소 면적과 법선벡터.</p>
+<p>변형전후, 부피변화(part4에서 다룸)</p>
+<p><img width="160" alt="Ch2 Stress - part1 (σ, P)" src="./images/img-020.png" /></p>
+<p>두 변형전후, 부피변화를 연립해주면,</p>
+<p><img width="490" alt="Ch2 Stress - part1 (σ, P)" src="./images/img-021.png" /></p>
+<p><img width="240" alt="Ch2 Stress - part1 (σ, P)" src="./images/img-022.png" /></p>
+<p>Relationship between Cauchy stress and 1st Piola-Kirchhoff Stress tensor</p>
+<p>이번 포스트에서 다룬 내용은 정말정말 제일 중요한 내용이므로, 요약을 하고 다음 포스트로 넘어보도록 하자.</p>
+<h2>Summary</h2>
+<blockquote class="callout callout-yellow" data-icon="💡"><p>물체에 가해지는 힘(df)은 변형 전, 후 동일하다. 하지만, 변형전, 후 힘이 작용하는 미소면적은 변화하므로, 어떤 면적을 기준으로 하느냐 에 따라서, stress vector는 달라지게 된다.</p></blockquote>
+<p>stress vector = Force / Area ( Area → 0) 이므로 ( Cauchy stress definition)</p>
+<p><img width="300" alt="Ch2 Stress - part1 (σ, P)" src="./images/img-023.png" /></p>
+<p>dS: 변형 전 미소면적, ds: 변형 후 미소면적</p>
+<p>즉, T는 변형전, t는 변형 후 Traction vector이다. (여기까지는 벡터이다)</p>
+<p>하지만 여기서 우리는 Traction vector가 '면적의 법선벡터와 linear하다' 라는 관계식을 이용해서</p>
+<p><strong>Traction vector = Stress tensor * Normal Vector</strong></p>
+<p>핵심은 왼쪽의 Cauchy stress tensor는 변형 후를 기준 오른쪽의 first piola kirchhoff tensor는 변형 전을 기준 임을 잊지 말자.</p>
+<p>가장 흔히 쓰이는 Cauchy stress tensor는 3*3형태이고, 다음과 같다.</p>
+<p><img width="690" alt="Ch2 Stress - part1 (σ, P)" src="./images/img-024.png" /></p>{% endraw %}

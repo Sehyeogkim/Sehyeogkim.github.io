@@ -5,7 +5,7 @@
   "journal": true,
   "section": "Study",
   "topic": "Gas Dynamics",
-  "excerpt": "[Gas Dynamics] Ch 8 Prandtl-Meyer Flow - Compression flow 이전 포스터에서는 ch7 oblique shock에 대해서 배웠다. Oblique shock의 역할 두가지를 remind 해보면 ",
+  "excerpt": "이전 포스트에서는 ch7 oblique shock에 대해서 배웠다. Oblique shock의 역할 두가지를 remind 해보면 Normal shock 보다 약한 압력상승 Deflection angle 만큼 속도 방향전환 따라서 왼쪽",
   "permalink": "/blog/mechanical-engineering/gas-dynamics/gas-dynamics-ch-8-prandtl-meyer-flow-compression-flow/",
   "study_area": "Mechanical",
   "date": "2024-03-26",
@@ -17,7 +17,7 @@
   "tags": [
     "gas-dynamics"
   ],
-  "description": "[Gas Dynamics] Ch 8 Prandtl-Meyer Flow - Compression flow 이전 포스터에서는 ch7 oblique shock에 대해서 배웠다. Oblique shock의 역할 두가지를 remind 해보면 ",
+  "description": "이전 포스트에서는 ch7 oblique shock에 대해서 배웠다. Oblique shock의 역할 두가지를 remind 해보면 Normal shock 보다 약한 압력상승 Deflection angle 만큼 속도 방향전환 따라서 왼쪽",
   "toc": true,
   "math": true,
   "image": {
@@ -27,176 +27,129 @@
   "legacy_html": true
 }
 ---
-{% raw %}<p>[Gas Dynamics] Ch 8 Prandtl-Meyer Flow - Compression flow<br />
-이전 포스터에서는 ch7 oblique shock에<br />
-대해서 배웠다.<br />
-Oblique shock의 역할 두가지를 remind 해보면<br />
-1. Normal shock 보다 약한 압력상승<br />
-2. Deflection angle 만큼 속도 방향전환<br />
-따라서 왼쪽 사진과 같은 상황에서 우리는 oblique shock이 발생해<br />
-유체의 흐름을 바꿔주었다.<br />
-하지만, 만약에 오른쪽 그림처럼 Deflection angle이 점점 변한다면???<br />
-Round한 Geometry에서 Shock은 어떻게 형성이 될까???<br />
-<img width="700" alt="[Gas Dynamics] Ch 8 Prandtl-Meyer Flow - Compression flow" src="./images/img-001.png" /><br />
-<img width="720" alt="[Gas Dynamics] Ch 8 Prandtl-Meyer Flow - Compression flow" src="./images/img-002.png" /><br />
-<img width="700" alt="[Gas Dynamics] Ch 8 Prandtl-Meyer Flow - Compression flow" src="./images/img-001.png" /><br />
-<img width="720" alt="[Gas Dynamics] Ch 8 Prandtl-Meyer Flow - Compression flow" src="./images/img-002.png" /><br />
-아주 천재적인 과학자들의 접근법은 다음과 같다.<br />
-deflection angle = 0 -&gt; δT 로 점점 증가하는 상황에서<br />
-둥근 벽을 밑 사진처럼 4개의 직선으로 토막내보자<br />
-그렇다면 기울어진 벽면이므로 Oblique shock 이 4개 생기고<br />
-δ = δT /4<br />
-<img width="720" alt="[Gas Dynamics] Ch 8 Prandtl-Meyer Flow - Compression flow" src="./images/img-003.jpg" /><br />
-만약 n개의 직선으로 토막내면?<br />
-δ = δT /n, n개의 Oblique shock<br />
-그렇다면, n = infinity인 경우,<br />
-둥근 벽면 =무한개로 쪼갠 직선 벽면<br />
-In that case, δ = 0에 근접 할 것이고,<br />
-Oblique shock은 무수히 많을 것이다.<br />
-참 신기하게 질문의 해답은 또 다른 질문을 낳는다;;<br />
-Q. Deflection angle δ = 0에 근접 한 경우,<br />
-Oblique shock은 원래 특징 그대로 맞을까??<br />
-이제 이 질문을 머리속에 품고 해결하기 위해 수학식으로 들어가보자.<br />
-Oblique shock으로 인한 압력 변화, 엔트로피 변화 두가지를 한번 봐보자<br />
-(주목해야 할 것) Oblique shock도 결국 Normal shock relationship에서 파생 되었으므로<br />
-Normal shock equation 먼저 살펴보자.<br />
-1. 압력 변화<br />
-Ch6에서 증명 하였던<br />
-압력비율 식<br />
-in Normal shock<br />
-에서 양변을 1로 빼주면<br />
-<img width="430" alt="[Gas Dynamics] Ch 8 Prandtl-Meyer Flow - Compression flow" src="./images/img-004.png" /><br />
-압력차이에 관한 식이 나온다.<br />
-2. 엔트로피 변화<br />
-[ch3. Entropy-Stagnation Pressure Equation-Ideal gas]<br />
-<img width="280" alt="[Gas Dynamics] Ch 8 Prandtl-Meyer Flow - Compression flow" src="./images/img-005.png" /><br />
-+<br />
-[ch6. Stagnation pressure ratio bf and after Normal shock]<br />
-<img width="810" alt="[Gas Dynamics] Ch 8 Prandtl-Meyer Flow - Compression flow" src="./images/img-006.png" /><br />
-위 식을 연립 해주면<br />
-<img width="720" alt="[Gas Dynamics] Ch 8 Prandtl-Meyer Flow - Compression flow" src="./images/img-007.png" /><br />
-일단<br />
-m=M1^2-1으로 치환<br />
-하고 정리해보면<br />
-<img width="760" alt="[Gas Dynamics] Ch 8 Prandtl-Meyer Flow - Compression flow" src="./images/img-008.png" /><br />
-ln을 분해해주고 지수를 앞으로 빼주자<br />
-<img width="860" alt="[Gas Dynamics] Ch 8 Prandtl-Meyer Flow - Compression flow" src="./images/img-009.png" /><br />
-이 식을 다항식 형태로 정리하기 위해서<br />
-Taylor Expansin<br />
-을 사용해 ln 함수 -&gt; 다항식<br />
-<img width="440" alt="[Gas Dynamics] Ch 8 Prandtl-Meyer Flow - Compression flow" src="./images/img-010.png" /><br />
-엔트로피식 우항을 모두<br />
-Taylor expansion<br />
-적용하면<br />
-<img width="860" alt="[Gas Dynamics] Ch 8 Prandtl-Meyer Flow - Compression flow" src="./images/img-011.png" /><br />
-이제 이 식을 전부 더하면 third power 항 빼고 모두 소거됨을 알 수 있다.<br />
-따라서 최종적으로,<br />
-<img width="610" alt="[Gas Dynamics] Ch 8 Prandtl-Meyer Flow - Compression flow" src="./images/img-012.png" /></p>
+{% raw %}<p class="kicker">[Gas Dynamics] Ch 8 Prandtl-Meyer Flow - Compression flow</p>
+<p>이전 포스트에서는 ch7 oblique shock에 대해서 배웠다. Oblique shock의 역할 두가지를 remind 해보면</p>
+<ol>
+<li>Normal shock 보다 약한 압력상승</li>
+<li>Deflection angle 만큼 속도 방향전환</li>
+</ol>
+<p>따라서 왼쪽 사진과 같은 상황에서 우리는 oblique shock이 발생해 유체의 흐름을 바꿔주었다.</p>
+<p>하지만, 만약에 오른쪽 그림처럼 Deflection angle이 점점 변한다면???<br />
+<strong>Round한 Geometry에서 Shock은 어떻게 형성이 될까???</strong></p>
+<p><img width="700" alt="[Gas Dynamics] Ch 8 Prandtl-Meyer Flow - Compression flow" src="./images/img-001.png" /></p>
+<p><img width="720" alt="[Gas Dynamics] Ch 8 Prandtl-Meyer Flow - Compression flow" src="./images/img-002.png" /></p>
+<p><img width="700" alt="[Gas Dynamics] Ch 8 Prandtl-Meyer Flow - Compression flow" src="./images/img-001.png" /></p>
+<p><img width="720" alt="[Gas Dynamics] Ch 8 Prandtl-Meyer Flow - Compression flow" src="./images/img-002.png" /></p>
+<p>아주 천재적인 과학자들의 접근법은 다음과 같다.</p>
+<p>deflection angle = 0 → δT 로 점점 증가하는 상황에서 둥근 벽을 밑 사진처럼 4개의 직선으로 토막내보자</p>
+<p>그렇다면 기울어진 벽면이므로 Oblique shock 이 4개 생기고 δ = δT /4</p>
+<p><img width="720" alt="[Gas Dynamics] Ch 8 Prandtl-Meyer Flow - Compression flow" src="./images/img-003.jpg" /></p>
+<p>만약 n개의 직선으로 토막내면? δ = δT /n, n개의 Oblique shock</p>
+<p>그렇다면, n = infinity인 경우, 둥근 벽면 =무한개로 쪼갠 직선 벽면</p>
+<p>In that case, δ = 0에 근접 할 것이고, Oblique shock은 무수히 많을 것이다.</p>
+<p>참 신기하게 질문의 해답은 또 다른 질문을 낳는다;;</p>
+<p><strong>Q. Deflection angle δ = 0에 근접 한 경우, Oblique shock은 원래 특징 그대로 맞을까??</strong></p>
+<p>이제 이 질문을 머리속에 품고 해결하기 위해 수학식으로 들어가보자.</p>
+<p>Oblique shock으로 인한 압력 변화, 엔트로피 변화 두가지를 한번 봐보자</p>
+<p>(주목해야 할 것) Oblique shock도 결국 Normal shock relationship에서 파생 되었으므로 Normal shock equation 먼저 살펴보자.</p>
+<h2>1. 압력 변화</h2>
+<p>Ch6에서 증명 하였던 <strong>압력비율 식</strong> in Normal shock 에서 양변을 1로 빼주면</p>
+<p><img width="430" alt="[Gas Dynamics] Ch 8 Prandtl-Meyer Flow - Compression flow" src="./images/img-004.png" /></p>
+<p>압력차이에 관한 식이 나온다.</p>
+<h2>2. 엔트로피 변화</h2>
+<p>[ch3. Entropy-Stagnation Pressure Equation-Ideal gas]</p>
+<p><img width="280" alt="[Gas Dynamics] Ch 8 Prandtl-Meyer Flow - Compression flow" src="./images/img-005.png" /></p>
+<p>+ [ch6. Stagnation pressure ratio bf and after Normal shock]</p>
+<p><img width="810" alt="[Gas Dynamics] Ch 8 Prandtl-Meyer Flow - Compression flow" src="./images/img-006.png" /></p>
+<p>위 식을 연립 해주면</p>
+<p><img width="720" alt="[Gas Dynamics] Ch 8 Prandtl-Meyer Flow - Compression flow" src="./images/img-007.png" /></p>
+<p>일단 <strong>m=M1^2-1으로 치환</strong> 하고 정리해보면</p>
+<p><img width="760" alt="[Gas Dynamics] Ch 8 Prandtl-Meyer Flow - Compression flow" src="./images/img-008.png" /></p>
+<p>ln을 분해해주고 지수를 앞으로 빼주자</p>
+<p><img width="860" alt="[Gas Dynamics] Ch 8 Prandtl-Meyer Flow - Compression flow" src="./images/img-009.png" /></p>
+<p>이 식을 다항식 형태로 정리하기 위해서 <strong>Taylor Expansion</strong> 을 사용해 ln 함수 → 다항식</p>
+<p><img width="440" alt="[Gas Dynamics] Ch 8 Prandtl-Meyer Flow - Compression flow" src="./images/img-010.png" /></p>
+<p>엔트로피식 우항을 모두 Taylor expansion 적용하면</p>
+<p><img width="860" alt="[Gas Dynamics] Ch 8 Prandtl-Meyer Flow - Compression flow" src="./images/img-011.png" /></p>
+<p>이제 이 식을 전부 더하면 third power 항 빼고 모두 소거됨을 알 수 있다. 따라서 최종적으로,</p>
+<p><img width="610" alt="[Gas Dynamics] Ch 8 Prandtl-Meyer Flow - Compression flow" src="./images/img-012.png" /></p>
 <hr />
-<p>Normal shock eq(Pressure, Entropy 차이)를 살펴보았고<br />
-이제 진짜 problem을 해결하러 가보자.<br />
-Q. Deflection angle δ = 0에 근접 한 경우,<br />
-Oblique shock의 특징???<br />
-Normal shock Eq. -&gt; Oblique shock Eq. 을 위해<br />
-<img width="180" alt="[Gas Dynamics] Ch 8 Prandtl-Meyer Flow - Compression flow" src="./images/img-013.png" /><br />
-수직성분 Only이 Normal shock을 거치므로(ch7에서 설명)<br />
-위에서 구한 Normal shock eq(Pressure, Entropy 차이)대입:<br />
-<img width="330" alt="[Gas Dynamics] Ch 8 Prandtl-Meyer Flow - Compression flow" src="./images/img-014.png" /><br />
-<img width="390" alt="[Gas Dynamics] Ch 8 Prandtl-Meyer Flow - Compression flow" src="./images/img-015.png" /><br />
-<img width="330" alt="[Gas Dynamics] Ch 8 Prandtl-Meyer Flow - Compression flow" src="./images/img-014.png" /><br />
-<img width="390" alt="[Gas Dynamics] Ch 8 Prandtl-Meyer Flow - Compression flow" src="./images/img-015.png" /><br />
-Deflection angle δ is nearly zero,<br />
-Therefore, δ = tan δ<br />
-[ch7에서 증명한 δ, θ, M1 eq]을 통해<br />
-<img width="720" alt="[Gas Dynamics] Ch 8 Prandtl-Meyer Flow - Compression flow" src="./images/img-016.png" /><br />
-θ는 Mach angle(u)에 근접 함을 알 수 있다.<br />
-Therefore,<br />
-M1를 안다면<br />
-Mach angle(u)도 알 수 있으므로,<br />
-<img width="800" alt="[Gas Dynamics] Ch 8 Prandtl-Meyer Flow - Compression flow" src="./images/img-017.png" /><br />
-δ 는 (M1sin θ )^2-1 과 비례<br />
-하다고 할 수 있다.<br />
-δ관계식을<br />
-위에서 구한 P ratio, Enropy 식에 대입해보자<br />
-<img width="530" alt="[Gas Dynamics] Ch 8 Prandtl-Meyer Flow - Compression flow" src="./images/img-018.png" /><br />
-Q. 엔트로피식에서 High order term 왜 맘대로 무시???<br />
-M1sin θ -&gt; 1 에 근접하기 때문에(Mach angle)<br />
-High order term<br />
+<p>Normal shock eq(Pressure, Entropy 차이)를 살펴보았고 이제 진짜 problem을 해결하러 가보자.</p>
+<h2>Q. Deflection angle δ = 0에 근접 한 경우, Oblique shock의 특징???</h2>
+<p>Normal shock Eq. → Oblique shock Eq. 을 위해</p>
+<p><img width="180" alt="[Gas Dynamics] Ch 8 Prandtl-Meyer Flow - Compression flow" src="./images/img-013.png" /></p>
+<p>수직성분 Only이 Normal shock을 거치므로(ch7에서 설명)<br />
+위에서 구한 Normal shock eq(Pressure, Entropy 차이)대입:</p>
+<p><img width="330" alt="[Gas Dynamics] Ch 8 Prandtl-Meyer Flow - Compression flow" src="./images/img-014.png" /></p>
+<p><img width="390" alt="[Gas Dynamics] Ch 8 Prandtl-Meyer Flow - Compression flow" src="./images/img-015.png" /></p>
+<p><img width="330" alt="[Gas Dynamics] Ch 8 Prandtl-Meyer Flow - Compression flow" src="./images/img-014.png" /></p>
+<p><img width="390" alt="[Gas Dynamics] Ch 8 Prandtl-Meyer Flow - Compression flow" src="./images/img-015.png" /></p>
+<p>Deflection angle δ is nearly zero, Therefore, δ = tan δ</p>
+<p>[ch7에서 증명한 δ, θ, M1 eq]을 통해</p>
+<p><img width="720" alt="[Gas Dynamics] Ch 8 Prandtl-Meyer Flow - Compression flow" src="./images/img-016.png" /></p>
+<p><strong>θ는 Mach angle(u)에 근접 함을 알 수 있다.</strong></p>
+<p>Therefore, M1를 안다면 Mach angle(u)도 알 수 있으므로,</p>
+<p><img width="800" alt="[Gas Dynamics] Ch 8 Prandtl-Meyer Flow - Compression flow" src="./images/img-017.png" /></p>
+<p><strong>δ 는 (M1sin θ )^2-1 과 비례</strong> 하다고 할 수 있다.</p>
+<p>δ관계식을 위에서 구한 P ratio, Entropy 식에 대입해보자</p>
+<p><img width="530" alt="[Gas Dynamics] Ch 8 Prandtl-Meyer Flow - Compression flow" src="./images/img-018.png" /></p>
+<p>Q. 엔트로피식에서 High order term 왜 맘대로 무시???</p>
+<p>M1sin θ → 1 에 근접하기 때문에(Mach angle)</p>
+<p>High order term<br />
 = [(nearly 0)^4, (nearly 0)^5, (nearly 0)^6 ...]<br />
-= almost zero<br />
-As a result, on extremely weak oblique shock:<br />
-<img alt="[Gas Dynamics] Ch 8 Prandtl-Meyer Flow - Compression flow" src="./images/img-019.png" /><br />
-조금만 더 가봅시다. 아직 조금 남았어요.</p>
+= almost zero</p>
+<p>As a result, on extremely weak oblique shock:</p>
+<p><img alt="[Gas Dynamics] Ch 8 Prandtl-Meyer Flow - Compression flow" src="./images/img-019.png" /></p>
+<p>조금만 더 가봅시다. 아직 조금 남았어요.</p>
 <hr />
-<p>자 이제 처음 접했던 Round Geometry를 해석해보자.<br />
-Round 벽면을 n개의 직선으로 토막낸 경우,<br />
-δ = δT /n, n개의 Oblique shock<br />
-<img width="720" alt="[Gas Dynamics] Ch 8 Prandtl-Meyer Flow - Compression flow" src="./images/img-002.png" /><br />
-In that case,<br />
-약한 Oblique shock 압력, 엔트로피 변화 가 n개 모여<br />
-Total p,s 변화량이 될 것이다.<br />
-한 개의 변화량<br />
-<img alt="[Gas Dynamics] Ch 8 Prandtl-Meyer Flow - Compression flow" src="./images/img-019.png" /><br />
-따라서 총 변화량은,<br />
-<img width="330" alt="[Gas Dynamics] Ch 8 Prandtl-Meyer Flow - Compression flow" src="./images/img-020.png" /><br />
-여기서 Deflection angle 은<br />
-δ = δT /n 이므로 대입해준 후<br />
-n-&gt; infinity 로 보내주면(round geometry 이므로)<br />
-<img width="470" alt="[Gas Dynamics] Ch 8 Prandtl-Meyer Flow - Compression flow" src="./images/img-021.png" /><br />
-정말 신기하게 엔트로피의 변화량 = 0, Isentropic process이다<br />
-even there are bunch of shocks<br />
-As a conclusion,<br />
-1. 벽이 smooth curve 형태 with δT deflection angle 일 경우.<br />
-2. 수많은 oblique shock이 형성되지만<br />
-3. δ = 0 , θ = Mach angle<br />
-4. 모든 Obilque shock은 Mach wave (Mach angle= shock angle 이므로)<br />
-(ch4에서 설명)<br />
-5. 연속적으로 압력은 증가하고 Ma는 감소한다.<br />
-6. 최종 압력차이는 Deflection angle과 비례한다.<br />
-7. Entropy 변화는 없다.<br />
-따라서, 최종 shock의 모습은 밑 그림과 같다.<br />
-무수히 많은 weak oblique shock들이 형성 됨을 볼 수 있다.<br />
-<img width="720" alt="[Gas Dynamics] Ch 8 Prandtl-Meyer Flow - Compression flow" src="./images/img-022.png" /><br />
-주목할 만한 3가지 특징이 있어 집고 가보자,<br />
-1. u2 &gt; u1<br />
-모든 벽면 근처 oblique shock은 Mach wave 임을 알 수 있었다.<br />
-why?<br />
-<img width="720" alt="[Gas Dynamics] Ch 8 Prandtl-Meyer Flow - Compression flow" src="./images/img-016.png" /><br />
-또한 Mach angel(u) 는 Ma와 반비례<br />
-벽면을 올라갈수록 shock을 거치기 때문에<br />
-속도 감소 -&gt; Ma 감소 -&gt; Mach angle 증가<br />
-u2&gt;u1<br />
-2. 벽에서 떨어진 Oblique shock<br />
-벽면에서 떨어진 경우 모든 Oblique shock들이 합쳐져서<br />
-한개의 Oblique shock이 이루어 진다.<br />
-Deflection angle =<br />
-δt와<br />
-M1<br />
-을 알기 때문에<br />
-우리는 Wave angle θ 을 구할 수 있다.<br />
-3. △s = 0<br />
-계속해서 빨간색으로 표시한 가장 중요한 특징은 바로<br />
-Entropy변화가 없다는 것이다.<br />
-=Isentropic process<br />
-즉, 즉, 즉<br />
-Reversible process라는 뜻<br />
-따라서 우리는 반대 방향으로 Process도 가능,<br />
-모든 Property를 모래 시계 뒤집듯이 그대로 거꾸로 할 수 있다.<br />
-<img width="720" alt="[Gas Dynamics] Ch 8 Prandtl-Meyer Flow - Compression flow" src="./images/img-023.png" /><br />
-<img width="720" alt="[Gas Dynamics] Ch 8 Prandtl-Meyer Flow - Compression flow" src="./images/img-024.png" /><br />
-<img width="720" alt="[Gas Dynamics] Ch 8 Prandtl-Meyer Flow - Compression flow" src="./images/img-023.png" /><br />
-<img width="720" alt="[Gas Dynamics] Ch 8 Prandtl-Meyer Flow - Compression flow" src="./images/img-024.png" /><br />
-Left: Smooth convew wall, Right: Sharp convex turn<br />
-따라서 우리는 이러한 Isentropic flow들을<br />
-Prandtl-Meyer Flow<br />
-라고 define.<br />
-그리고<br />
-왼쪽을<br />
-Prandtl-Meyer Compression Flow<br />
-, 오른쪽을<br />
-Prandtl-Meter Expansion Flow<br />
-라고 정의한다.<br />
-<img width="720" alt="[Gas Dynamics] Ch 8 Prandtl-Meyer Flow - Compression flow" src="./images/img-002.png" /><br />
-<img width="720" alt="[Gas Dynamics] Ch 8 Prandtl-Meyer Flow - Compression flow" src="./images/img-025.png" /><br />
-<img width="720" alt="[Gas Dynamics] Ch 8 Prandtl-Meyer Flow - Compression flow" src="./images/img-002.png" /><br />
-<img width="720" alt="[Gas Dynamics] Ch 8 Prandtl-Meyer Flow - Compression flow" src="./images/img-025.png" /></p>{% endraw %}
+<p>자 이제 처음 접했던</p>
+<h2>Round Geometry</h2>
+<p>를 해석해보자.</p>
+<p>Round 벽면을 n개의 직선으로 토막낸 경우, δ = δT /n, n개의 Oblique shock</p>
+<p><img width="720" alt="[Gas Dynamics] Ch 8 Prandtl-Meyer Flow - Compression flow" src="./images/img-002.png" /></p>
+<p>In that case, 약한 Oblique shock 압력, 엔트로피 변화 가 n개 모여 Total p,s 변화량이 될 것이다.</p>
+<p>한 개의 변화량</p>
+<p><img alt="[Gas Dynamics] Ch 8 Prandtl-Meyer Flow - Compression flow" src="./images/img-019.png" /></p>
+<p>따라서 총 변화량은,</p>
+<p><img width="330" alt="[Gas Dynamics] Ch 8 Prandtl-Meyer Flow - Compression flow" src="./images/img-020.png" /></p>
+<p>여기서 Deflection angle 은 δ = δT /n 이므로 대입해준 후 n→ infinity 로 보내주면(round geometry 이므로)</p>
+<p><img width="470" alt="[Gas Dynamics] Ch 8 Prandtl-Meyer Flow - Compression flow" src="./images/img-021.png" /></p>
+<blockquote class="callout callout-yellow" data-icon="💡"><p>정말 신기하게 엔트로피의 변화량 = 0, Isentropic process이다</p>
+<p>even there are bunch of shocks</p></blockquote>
+<h2>As a conclusion,</h2>
+<ol>
+<li>벽이 smooth curve 형태 with δT deflection angle 일 경우.</li>
+<li>수많은 oblique shock이 형성되지만</li>
+<li>δ = 0 , θ = Mach angle</li>
+<li>모든 Oblique shock은 Mach wave (Mach angle= shock angle 이므로) (ch4에서 설명)</li>
+<li>연속적으로 압력은 증가하고 Ma는 감소한다.</li>
+<li>최종 압력차이는 Deflection angle과 비례한다.</li>
+<li>Entropy 변화는 없다.</li>
+</ol>
+<p>따라서, 최종 shock의 모습은 밑 그림과 같다. 무수히 많은 weak oblique shock들이 형성 됨을 볼 수 있다.</p>
+<p><img width="720" alt="[Gas Dynamics] Ch 8 Prandtl-Meyer Flow - Compression flow" src="./images/img-022.png" /></p>
+<p>주목할 만한 3가지 특징이 있어 짚고 가보자,</p>
+<h3>1. u2 &gt; u1</h3>
+<p>모든 벽면 근처 oblique shock은 Mach wave 임을 알 수 있었다. why?</p>
+<p><img width="720" alt="[Gas Dynamics] Ch 8 Prandtl-Meyer Flow - Compression flow" src="./images/img-016.png" /></p>
+<p>또한 Mach angle(u) 는 Ma와 반비례</p>
+<p>벽면을 올라갈수록 shock을 거치기 때문에 속도 감소 → Ma 감소 → Mach angle 증가</p>
+<p>u2&gt;u1</p>
+<h3>2. 벽에서 떨어진 Oblique shock</h3>
+<p>벽면에서 떨어진 경우 모든 Oblique shock들이 합쳐져서 한개의 Oblique shock이 이루어 진다.</p>
+<p>Deflection angle =δt와 M1 을 알기 때문에 우리는 Wave angle θ 을 구할 수 있다.</p>
+<h3>3. △s = 0</h3>
+<p>계속해서 빨간색으로 표시한 가장 중요한 특징은 바로 Entropy변화가 없다는 것이다. =Isentropic process</p>
+<p>즉, 즉, 즉 <strong>Reversible process</strong>라는 뜻</p>
+<p>따라서 우리는 반대 방향으로 Process도 가능, 모든 Property를 모래 시계 뒤집듯이 그대로 거꾸로 할 수 있다.</p>
+<p><img width="720" alt="[Gas Dynamics] Ch 8 Prandtl-Meyer Flow - Compression flow" src="./images/img-023.png" /></p>
+<p><img width="720" alt="[Gas Dynamics] Ch 8 Prandtl-Meyer Flow - Compression flow" src="./images/img-024.png" /></p>
+<p><img width="720" alt="[Gas Dynamics] Ch 8 Prandtl-Meyer Flow - Compression flow" src="./images/img-023.png" /></p>
+<p><img width="720" alt="[Gas Dynamics] Ch 8 Prandtl-Meyer Flow - Compression flow" src="./images/img-024.png" /></p>
+<p>Left: Smooth convew wall, Right: Sharp convex turn</p>
+<blockquote class="callout callout-yellow" data-icon="💡"><p>따라서 우리는 이러한 Isentropic flow들을 Prandtl-Meyer Flow 라고 define.</p></blockquote>
+<p>그리고 왼쪽을 <strong>Prandtl-Meyer Compression Flow</strong> , 오른쪽을 <strong>Prandtl-Meyer Expansion Flow</strong> 라고 정의한다.</p>
+<p><img width="720" alt="[Gas Dynamics] Ch 8 Prandtl-Meyer Flow - Compression flow" src="./images/img-002.png" /></p>
+<p><img width="720" alt="[Gas Dynamics] Ch 8 Prandtl-Meyer Flow - Compression flow" src="./images/img-025.png" /></p>
+<p><img width="720" alt="[Gas Dynamics] Ch 8 Prandtl-Meyer Flow - Compression flow" src="./images/img-002.png" /></p>
+<p><img width="720" alt="[Gas Dynamics] Ch 8 Prandtl-Meyer Flow - Compression flow" src="./images/img-025.png" /></p>{% endraw %}

@@ -101,8 +101,8 @@ eigen vectors, eigen values<br />
 위 개념을 가지고<br />
 면 지금부터 벡터 x를 변환해보자.<br />
 1번과정을 보면, x를 A로 mapping하여 y로 만들어주고,<br />
-U<em>로 다시한번 벡터를 변환시켜준다.<br />
-2번 과정은 V</em>x로 벡터를 전환해주고, sigma를 곱해주면,<br />
+U*로 다시한번 벡터를 변환시켜준다.<br />
+2번 과정은 V*x로 벡터를 전환해주고, sigma를 곱해주면,<br />
 Diagonal Matrix이기 때문에 elongation을 진행해주는 것.<br />
 <img width="480" alt="5. Singular Value decomposition(SVD) - part2" src="./images/img-006.jpg" /><br />
 즉, x를 다른 방식으로 변환하였고,<br />
@@ -113,9 +113,9 @@ U는 Orthogonal Matrix이므로 넘겨주면,<br />
 <img width="160" alt="5. Singular Value decomposition(SVD) - part2" src="./images/img-008.png" /><br />
 자 다시. 1,2 과정을 살펴보자.<br />
 <img width="480" alt="5. Singular Value decomposition(SVD) - part2" src="./images/img-006.jpg" /><br />
-U<em>(Ax)가 의미하는 것은,<br />
+U*(Ax)가 의미하는 것은,<br />
 :Ax를 U의 열벡터들을 기저로 삼았을 때의 좌표<br />
-V</em>x가 의미하는 것은,<br />
+V*x가 의미하는 것은,<br />
 :x를 V 의 열벡터들을 기저로 삼았을 때의 좌표<br />
 이해하기 위해서, x' 을 V* x 벡터라고 가정하자.<br />
 이를 정리해보면 다음과 같다.<br />
@@ -163,17 +163,17 @@ A : n x n square Matrix이어야만 한다는 것.<br />
 이제 진짜 SVD를 컴퓨터로 어떻게 연산하는 지를 알아보자.<br />
 (우리의 주제는 Computational linear Algebra임을 잊지말자 ^^ (저에게 하는 말입니다.))<br />
 총 2가지 방법이 존재한다.</li>
-<li>EVD Hermitan Matrix A<em>A or AA</em><br />
+<li>EVD Hermitan Matrix A*A or AA*<br />
 바로 첫번째 방법부터 살펴보자.<br />
 원리는 간단하다<br />
-A -&gt; A<em>A (Hermitian Square Matrix)로 전환<br />
+A -&gt; A*A (Hermitian Square Matrix)로 전환<br />
 해주는 것.<br />
-H = A</em>A라고 하면, H는 Square Matrix이기 때문에 EVD가 가능해진다.<br />
+H = A*A라고 하면, H는 Square Matrix이기 때문에 EVD가 가능해진다.<br />
 <img width="860" alt="5. Singular Value decomposition(SVD) - part2" src="./images/img-013.png" /><br />
 즉 V는 H의 Eigen vector이 열벡터인 Matrix<br />
-Σ<em>Σ 는 eigenvalues가 대각성분인 행렬!!!!!<br />
+Σ*Σ 는 eigenvalues가 대각성분인 행렬!!!!!<br />
 V,<br />
-Σ 를 A</em>A로부터 구할 수 있으니, U를 구하는 것은 식은죽 먹기이다.<br />
+Σ 를 A*A로부터 구할 수 있으니, U를 구하는 것은 식은죽 먹기이다.<br />
 <img width="160" alt="5. Singular Value decomposition(SVD) - part2" src="./images/img-008.png" /><br />
 (분해성공)<br />
 자세한 과정은 다음과 같다.<br />
@@ -183,15 +183,15 @@ V,<br />
 <img width="190" alt="5. Singular Value decomposition(SVD) - part2" src="./images/img-016.png" /><br />
 <img width="580" alt="5. Singular Value decomposition(SVD) - part2" src="./images/img-017.png" /><br />
 <img width="190" alt="5. Singular Value decomposition(SVD) - part2" src="./images/img-016.png" /><br />
-A<em>A 이든 AA</em>이든 둘다 Hermitan 이므로 상관이 없다.(편한걸로)<br />
+A*A 이든 AA*이든 둘다 Hermitan 이므로 상관이 없다.(편한걸로)<br />
 <img width="580" alt="5. Singular Value decomposition(SVD) - part2" src="./images/img-017.png" /><br />
 따라서,<br />
-Σ<em>Σ 는 eigenvalues가 대각성분<br />
-(singular value of A) ^2 = (Eigen value of AA</em> or A<em>A)<br />
+Σ*Σ 는 eigenvalues가 대각성분<br />
+(singular value of A) ^2 = (Eigen value of AA* or A*A)<br />
 <img width="260" alt="5. Singular Value decomposition(SVD) - part2" src="./images/img-018.png" /><br />
-V는 AA</em>의 Eigen vector이 열벡터로 이루어진 Matrix이므로,<br />
+V는 AA*의 Eigen vector이 열벡터로 이루어진 Matrix이므로,<br />
 <img width="370" alt="5. Singular Value decomposition(SVD) - part2" src="./images/img-019.png" /><br />
-eigen vectors of AA<em> = U<br />
+eigen vectors of AA* = U<br />
 이제 마지막으로 V만 구하면 SVD성공이다.<br />
 간단하게 SVD의 정의를 활용하면<br />
 <img width="170" alt="5. Singular Value decomposition(SVD) - part2" src="./images/img-020.png" /><br />
@@ -200,7 +200,7 @@ eigen vectors of AA<em> = U<br />
 <img width="170" alt="5. Singular Value decomposition(SVD) - part2" src="./images/img-020.png" /><br />
 <img width="240" alt="5. Singular Value decomposition(SVD) - part2" src="./images/img-021.png" /><br />
 <img width="260" alt="5. Singular Value decomposition(SVD) - part2" src="./images/img-022.png" /><br />
-한편, H = A</em>A의 eigen value = singular value of A ^2이므로 다음과 같다.<br />
+한편, H = A*A의 eigen value = singular value of A ^2이므로 다음과 같다.<br />
 <img width="210" alt="5. Singular Value decomposition(SVD) - part2" src="./images/img-023.png" /><br />
 위 식의 좌항에 대입해주면, v를 sigma, A, u로 표현가능하다.<br />
 <img width="210" alt="5. Singular Value decomposition(SVD) - part2" src="./images/img-024.png" /><br />
@@ -229,7 +229,7 @@ singular Value decomposition Clear.<br />
 를 곱해준다.<br />
 QR factorization에서 Householder algorithm에서 다루었다 싶이.<br />
 우리는 특정한 column의 요소들을 0으로 만드는 방법에 대해서 다루었다.<br />
-같은 원리로, 특정한 column을 0으로 만들어 주고, 무엇보다 A의 앞뒤에 U<em>, V를 계속해서<br />
+같은 원리로, 특정한 column을 0으로 만들어 주고, 무엇보다 A의 앞뒤에 U*, V를 계속해서<br />
 쌓아서 곱해주는게 핵심이다.<br />
 그 결과 diagonal term이 아닌 A -&gt; Bidiagonal Term B로 전환된다.<br />
 <img width="860" alt="5. Singular Value decomposition(SVD) - part2" src="./images/img-031.png" /><br />
@@ -238,7 +238,7 @@ Method1<br />
 을 사용해주어,<br />
 B -&gt; Σ<br />
 로 전환해주자.<br />
-이때 Bidiagonal term은 B</em>B가 훨씬 안정적이고,<br />
+이때 Bidiagonal term은 B*B가 훨씬 안정적이고,<br />
 condition number도 굉장히 작아서, Method1에서 단점을 보완할 수 있게 된다.<br />
 ========================================================================<br />
 이번시간까지<br />

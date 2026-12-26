@@ -5,7 +5,7 @@
   "journal": true,
   "section": "Study",
   "topic": "Viscous Flow",
-  "excerpt": "Boundary layer part1,2,3 (이전 블로그) 들을 돌이켜 보면, 결국에는, Boundary layer eqution 을 시작으로, 어떠한 geometry에서, exact solution or experiment par",
+  "excerpt": "Boundary layer part1,2,3 (이전 블로그)들을 돌이켜 보면, 결국에는, Boundary layer equation을 시작으로, 어떠한 geometry에서, exact solution or experiment para",
   "permalink": "/blog/mechanical-engineering/viscous-flow/ch6-boundary-layer-theory-part4-jets/",
   "study_area": "Mechanical",
   "date": "2024-12-12",
@@ -17,7 +17,7 @@
   "tags": [
     "viscous-flow"
   ],
-  "description": "Boundary layer part1,2,3 (이전 블로그) 들을 돌이켜 보면, 결국에는, Boundary layer eqution 을 시작으로, 어떠한 geometry에서, exact solution or experiment par",
+  "description": "Boundary layer part1,2,3 (이전 블로그)들을 돌이켜 보면, 결국에는, Boundary layer equation을 시작으로, 어떠한 geometry에서, exact solution or experiment para",
   "toc": true,
   "math": true,
   "image": {
@@ -27,118 +27,67 @@
   "legacy_html": true
 }
 ---
-{% raw %}<p>Boundary layer<br />
-part1,2,3<br />
-(이전 블로그)<br />
-들을 돌이켜 보면,<br />
-결국에는,<br />
-Boundary layer eqution<br />
-을 시작으로,<br />
-어떠한 geometry에서,<br />
-exact solution<br />
-or experiment parameter를 이용한 solution<br />
-을 유도해왔다.<br />
-근본이 되었던<br />
-Boundary layer equation (by Prandtl)을<br />
-다시 한번 살펴보자.<br />
-<img width="580" alt="Ch6 Boundary layer theory part4 - Jets" src="./images/img-001.png" /><br />
-위식 성립에는 아주 중요한 가정이 있었다.<br />
-바로 thickness가 굉장히 작다는 것이다.<br />
-<img width="720" alt="Ch6 Boundary layer theory part4 - Jets" src="./images/img-002.webp" /><br />
-boundary layer on the plate(Laminar to Turbulent)<br />
-이를 다시 해석해보면,<br />
-굉장히 작은 thin layer가 존재하고,<br />
-그 안에서만 vorticity가 존재.<br />
-layer밖에서는 Free stream Velocity(Ue)<br />
-(일정하지 않아도 특정규칙을 따름)<br />
-인 경우에는 Boundary layer equation이<br />
-성립한다는 것이다.<br />
-(Naviers stokes Eq + thin thickness assumption<br />
--&gt; boundary layer equation)<br />
-이기 때문에.<br />
-위 조건을 만족하는 flow에는<br />
-지금부터 살펴볼, Jets, Far wake, Free-shear layer w/ 2 different stream.<br />
-이 있다.<br />
-각각의 경우를 살펴보고,<br />
-boundary layer equation을 이용하여<br />
-해석해보자.<br />
-1. 2D jets.<br />
-<img width="720" alt="Ch6 Boundary layer theory part4 - Jets" src="./images/img-003.png" /><br />
-위 상황에서 u방향의 속도가 dominant 하고 밑의 가정을해주면,<br />
-boundary layer equation을 적용할 수 있다.<br />
-<img width="300" alt="Ch6 Boundary layer theory part4 - Jets" src="./images/img-004.png" /><br />
-이제 다시 상황을 자세하게 이해해보면,<br />
-Boundary layer안에서 u = u(y)<br />
-즉 y방향으로 u가 달라진다.<br />
-그리고 boundary layer밖의<br />
-Free stream Velocity (Ue) = 0 인 상황이다.<br />
-<img width="560" alt="Ch6 Boundary layer theory part4 - Jets" src="./images/img-005.png" /><br />
-Boundary condition은 다음과 같다.<br />
-<img width="260" alt="Ch6 Boundary layer theory part4 - Jets" src="./images/img-006.png" /><br />
-이제, Boundary layer Equation을 적용시키면 다음과 같다.<br />
-<img width="480" alt="Ch6 Boundary layer theory part4 - Jets" src="./images/img-007.png" /><br />
-Karman Integral relation에서 했던 방식으로<br />
-무한급수 범위로 적분시켜주자.<br />
-<img width="490" alt="Ch6 Boundary layer theory part4 - Jets" src="./images/img-008.png" /><br />
-여기서, 우리는 물리적의미 - Momentum flux가<br />
-constant 하다는 것을 발견하였다(1번식)<br />
-(J: momentum flux, ρ: density)<br />
-<img width="430" alt="Ch6 Boundary layer theory part4 - Jets" src="./images/img-009.png" /><br />
-이제 Similarity solution방식으로 해를 구해보자.<br />
-(주의할점, u_0: y=0에서의 속도이다)<br />
-<img width="420" alt="Ch6 Boundary layer theory part4 - Jets" src="./images/img-010.png" /><br />
-위에서 새롭게 정의한 similairty function을<br />
-1번식 dy에 대입해준다.<br />
-<img width="330" alt="Ch6 Boundary layer theory part4 - Jets" src="./images/img-011.png" /><br />
-여기서 무차원수의 적분 = 상수이므로, 일단 C로 치환하자.<br />
-이후 정리를 하면, 최종적으로 우리는 u_0(x),<br />
-δ(x)를<br />
-J,C,x에 관한 식으로 나타낼 수 있다<br />
-(추후에 쓰임)<br />
-<img width="470" alt="Ch6 Boundary layer theory part4 - Jets" src="./images/img-012.png" /><br />
-방금 정리한<br />
-u_0(x),<br />
-δ(x)를<br />
-similairty variable, steam function에 대입해주자.<br />
-<img width="410" alt="Ch6 Boundary layer theory part4 - Jets" src="./images/img-013.png" /><br />
-이제 모두 변화를 완료하였으니,<br />
-boundary layer equation에 전부 치환한 것들을 대입해주면 3번의<br />
-ODE가 나오게된다.<br />
-<img width="280" alt="Ch6 Boundary layer theory part4 - Jets" src="./images/img-014.png" /><br />
-3번식을 풀기 전에<br />
-boundary condition을 정리하고 넘어가자.<br />
-새로운 함수로 치환을 했기 때문에.<br />
-<img width="430" alt="Ch6 Boundary layer theory part4 - Jets" src="./images/img-015.png" /><br />
-boundary conditions for f<br />
-이제 위 BC을 가지고 두번 적분을 통해<br />
-3번 ODE를 풀자.<br />
-<img width="390" alt="Ch6 Boundary layer theory part4 - Jets" src="./images/img-016.png" /><br />
-최종적으로, tanh 로 함수를 치환해주어야 한다.<br />
-<img width="300" alt="Ch6 Boundary layer theory part4 - Jets" src="./images/img-017.png" /><br />
-위의 BC 5를 적용시키면 C1 = 0. 이 도출된다.<br />
-<img width="260" alt="Ch6 Boundary layer theory part4 - Jets" src="./images/img-018.png" /><br />
-ODE를 풀어<br />
-similarity function f를<br />
-유도하였다.<br />
-이제 f를 이용하여 속도장을 계산해보자.<br />
-(지금까지 유도한 항들)<br />
-<img width="290" alt="Ch6 Boundary layer theory part4 - Jets" src="./images/img-019.png" /><br />
-f를 구한대로 대입해주자.<br />
-<img width="460" alt="Ch6 Boundary layer theory part4 - Jets" src="./images/img-020.png" /><br />
-한편 f를 구했으므로 적분항 C도 유도할 수 있다.<br />
-<img width="350" alt="Ch6 Boundary layer theory part4 - Jets" src="./images/img-021.png" /><br />
-뿐만아니라, MASS FLUX PER UNIT SPAN도 유도 가능하다.<br />
-<img width="390" alt="Ch6 Boundary layer theory part4 - Jets" src="./images/img-022.png" /><br />
-여기서 빨간생 밑줄친 부분은 다음과 같이 상수이다.<br />
-<img width="220" alt="Ch6 Boundary layer theory part4 - Jets" src="./images/img-023.png" /><br />
-다시 대입해주면,<br />
-<img width="260" alt="Ch6 Boundary layer theory part4 - Jets" src="./images/img-024.png" /><br />
-이후 u0(x)를 우리가 아는 식을 대입해주자.<br />
-<img width="160" alt="Ch6 Boundary layer theory part4 - Jets" src="./images/img-025.png" /></p>
+{% raw %}<p>Boundary layer part1,2,3 (이전 블로그)들을 돌이켜 보면, 결국에는, Boundary layer equation을 시작으로, 어떠한 geometry에서, exact solution or experiment parameter를 이용한 solution을 유도해왔다.</p>
+<p>근본이 되었던 <strong>Boundary layer equation (by Prandtl)</strong>을 다시 한번 살펴보자.</p>
+<p><img width="580" alt="Ch6 Boundary layer theory part4 - Jets" src="./images/img-001.png" /></p>
+<p>위 식 성립에는 아주 중요한 가정이 있었다. 바로 <strong>thickness가 굉장히 작다</strong>는 것이다.</p>
+<p><img width="720" alt="Ch6 Boundary layer theory part4 - Jets" src="./images/img-002.webp" /></p>
+<p>boundary layer on the plate(Laminar to Turbulent)</p>
+<p>이를 다시 해석해보면, 굉장히 작은 thin layer가 존재하고, 그 안에서만 vorticity가 존재.</p>
+<p>layer밖에서는 Free stream Velocity(Ue) (일정하지 않아도 특정규칙을 따름)인 경우에는 Boundary layer equation이 성립한다는 것이다.</p>
+<p>(Navier stokes Eq + thin thickness assumption → boundary layer equation) 이기 때문에.</p>
+<blockquote class="callout callout-yellow" data-icon="💡"><p>위 조건을 만족하는 flow에는 지금부터 살펴볼, Jets, Far wake, Free-shear layer w/ 2 different stream.이 있다.</p></blockquote>
+<p>각각의 경우를 살펴보고, boundary layer equation을 이용하여 해석해보자.</p>
+<h2>1. 2D jets.</h2>
+<p><img width="720" alt="Ch6 Boundary layer theory part4 - Jets" src="./images/img-003.png" /></p>
+<p>위 상황에서 u방향의 속도가 dominant 하고 밑의 가정을 해주면, boundary layer equation을 적용할 수 있다.</p>
+<p><img width="300" alt="Ch6 Boundary layer theory part4 - Jets" src="./images/img-004.png" /></p>
+<p>이제 다시 상황을 자세하게 이해해보면, Boundary layer안에서 u = u(y) 즉 y방향으로 u가 달라진다.</p>
+<p>그리고 boundary layer밖의 Free stream Velocity (Ue) = 0 인 상황이다.</p>
+<p><img width="560" alt="Ch6 Boundary layer theory part4 - Jets" src="./images/img-005.png" /></p>
+<p>Boundary condition은 다음과 같다.</p>
+<p><img width="260" alt="Ch6 Boundary layer theory part4 - Jets" src="./images/img-006.png" /></p>
+<p>이제, Boundary layer Equation을 적용시키면 다음과 같다.</p>
+<p><img width="480" alt="Ch6 Boundary layer theory part4 - Jets" src="./images/img-007.png" /></p>
+<p>Karman Integral relation에서 했던 방식으로 무한급수 범위로 적분시켜주자.</p>
+<p><img width="490" alt="Ch6 Boundary layer theory part4 - Jets" src="./images/img-008.png" /></p>
+<p>여기서, 우리는 물리적의미 - <strong>Momentum flux가 constant</strong> 하다는 것을 발견하였다(1번식) (J: momentum flux, ρ: density)</p>
+<p><img width="430" alt="Ch6 Boundary layer theory part4 - Jets" src="./images/img-009.png" /></p>
+<p>이제 Similarity solution방식으로 해를 구해보자. (주의할점, u_0: y=0에서의 속도이다)</p>
+<p><img width="420" alt="Ch6 Boundary layer theory part4 - Jets" src="./images/img-010.png" /></p>
+<p>위에서 새롭게 정의한 similarity function을 1번식 dy에 대입해준다.</p>
+<p><img width="330" alt="Ch6 Boundary layer theory part4 - Jets" src="./images/img-011.png" /></p>
+<p>여기서 무차원수의 적분 = 상수이므로, 일단 C로 치환하자.</p>
+<p>이후 정리를 하면, 최종적으로 우리는 u_0(x), δ(x)를 J,C,x에 관한 식으로 나타낼 수 있다 (추후에 쓰임)</p>
+<p><img width="470" alt="Ch6 Boundary layer theory part4 - Jets" src="./images/img-012.png" /></p>
+<p>방금 정리한 u_0(x), δ(x)를 similarity variable, stream function에 대입해주자.</p>
+<p><img width="410" alt="Ch6 Boundary layer theory part4 - Jets" src="./images/img-013.png" /></p>
+<p>이제 모두 변화를 완료하였으니, boundary layer equation에 전부 치환한 것들을 대입해주면 3번의 ODE가 나오게 된다.</p>
+<p><img width="280" alt="Ch6 Boundary layer theory part4 - Jets" src="./images/img-014.png" /></p>
+<p>3번식을 풀기 전에 boundary condition을 정리하고 넘어가자. 새로운 함수로 치환을 했기 때문에.</p>
+<p><img width="430" alt="Ch6 Boundary layer theory part4 - Jets" src="./images/img-015.png" /></p>
+<p>boundary conditions for f</p>
+<p>이제 위 BC을 가지고 두번 적분을 통해 3번 ODE를 풀자.</p>
+<p><img width="390" alt="Ch6 Boundary layer theory part4 - Jets" src="./images/img-016.png" /></p>
+<p>최종적으로, tanh 로 함수를 치환해주어야 한다.</p>
+<p><img width="300" alt="Ch6 Boundary layer theory part4 - Jets" src="./images/img-017.png" /></p>
+<p>위의 BC 5를 적용시키면 C1 = 0. 이 도출된다.</p>
+<p><img width="260" alt="Ch6 Boundary layer theory part4 - Jets" src="./images/img-018.png" /></p>
+<p>ODE를 풀어 <strong>similarity function f</strong>를 유도하였다.</p>
+<p>이제 f를 이용하여 속도장을 계산해보자. (지금까지 유도한 항들)</p>
+<p><img width="290" alt="Ch6 Boundary layer theory part4 - Jets" src="./images/img-019.png" /></p>
+<p>f를 구한대로 대입해주자.</p>
+<p><img width="460" alt="Ch6 Boundary layer theory part4 - Jets" src="./images/img-020.png" /></p>
+<p>한편 f를 구했으므로 적분항 C도 유도할 수 있다.</p>
+<p><img width="350" alt="Ch6 Boundary layer theory part4 - Jets" src="./images/img-021.png" /></p>
+<p>뿐만 아니라, <strong>MASS FLUX PER UNIT SPAN</strong>도 유도 가능하다.</p>
+<p><img width="390" alt="Ch6 Boundary layer theory part4 - Jets" src="./images/img-022.png" /></p>
+<p>여기서 빨간색 밑줄친 부분은 다음과 같이 상수이다.</p>
+<p><img width="220" alt="Ch6 Boundary layer theory part4 - Jets" src="./images/img-023.png" /></p>
+<p>다시 대입해주면,</p>
+<p><img width="260" alt="Ch6 Boundary layer theory part4 - Jets" src="./images/img-024.png" /></p>
+<p>이후 u0(x)를 우리가 아는 식을 대입해주자.</p>
+<p><img width="160" alt="Ch6 Boundary layer theory part4 - Jets" src="./images/img-025.png" /></p>
 <hr />
-<p>이번 포스트를 요약해보면,<br />
-Boundary layer equation을<br />
-2D Jet에도 몇가지 가정을 통해서<br />
-적용시킬 수 있음을 확인하였고<br />
-이를 통해서 analytical solution<br />
-속도장, mass flux를 유도하였다</p>{% endraw %}
+<p>이번 포스트를 요약해보면,</p>
+<blockquote class="callout callout-yellow" data-icon="💡"><p>Boundary layer equation을 2D Jet에도 몇가지 가정을 통해서 적용시킬 수 있음을 확인하였고 이를 통해서 analytical solution 속도장, mass flux를 유도하였다</p></blockquote>{% endraw %}

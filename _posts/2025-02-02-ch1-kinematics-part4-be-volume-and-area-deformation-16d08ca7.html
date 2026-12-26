@@ -5,7 +5,7 @@
   "journal": true,
   "section": "Study",
   "topic": "Continuum Mechanics",
-  "excerpt": "Ch1 Kinematics part4 - (B,e), Volume and Area deformation part2,3에서 정의한 C,E*,E에 대해서 간략하게 review해보자.",
+  "excerpt": "part2,3에서 정의한 C,E*,E에 대해서 간략하게 review해보자. Right Cauchy green deformation Tensor(C) C = F ^T F = U^2 (F = RU = dx/dX) Lagrangian St",
   "permalink": "/blog/mechanical-engineering/continuum-mechanics/ch1-kinematics-part4-be-volume-and-area-deformation/",
   "study_area": "Mechanical",
   "date": "2025-02-02",
@@ -17,7 +17,7 @@
   "tags": [
     "continuum-mechanics"
   ],
-  "description": "Ch1 Kinematics part4 - (B,e), Volume and Area deformation part2,3에서 정의한 C,E*,E에 대해서 간략하게 review해보자.",
+  "description": "part2,3에서 정의한 C,E*,E에 대해서 간략하게 review해보자. Right Cauchy green deformation Tensor(C) C = F ^T F = U^2 (F = RU = dx/dX) Lagrangian St",
   "toc": true,
   "math": true,
   "image": {
@@ -27,119 +27,75 @@
   "legacy_html": true
 }
 ---
-{% raw %}<p>Ch1 Kinematics part4 - (B,e), Volume and Area deformation<br />
-part2,3에서 정의한<br />
-C,E*,E에 대해서 간략하게 review해보자.</p>
-<h1>Right Cauchy green deformation Tensor(C)</h1>
+{% raw %}<p class="kicker">Ch1 Kinematics part4 - (B,e), Volume and Area deformation</p>
+<p>part2,3에서 정의한 C,E*,E에 대해서 간략하게 review해보자.</p>
+<h2>Right Cauchy green deformation Tensor(C)</h2>
 <p>C = F ^T F = U^2<br />
 (F = RU = dx/dX)</p>
-<h1>Lagrangain Strain tensor(E*)</h1>
-<p>E<em> = 1/2( C - I )<br />
-= 1/2 ( ∇u + ∇u^T + ∇u</em>∇u^T)</p>
-<h1>Infinitesimal Strain tensor(E)</h1>
-<p>E = 1/2 ( ∇u + ∇u^T )<br />
-위 tensor들의 핵심은,<br />
-변형전을 기준<br />
-으로 하는 tensor들이라는 것이다.<br />
-F = dx(X,t) / dX<br />
-자체가 변형전의 위치벡터를 기준으로 하는 텐서이고,<br />
-이 로부터 C, E*, E가 유도되었기 때문이다.</p>
+<h2>Lagrangian Strain tensor(E*)</h2>
+<p>E* = 1/2( C - I )<br />
+= 1/2 ( ∇u + ∇u^T + ∇u*∇u^T)</p>
+<h2>Infinitesimal Strain tensor(E)</h2>
+<p>E = 1/2 ( ∇u + ∇u^T )</p>
+<p>위 tensor들의 핵심은, <strong>변형전을 기준</strong>으로 하는 tensor들이라는 것이다.</p>
+<p>F = dx(X,t) / dX 자체가 변형전의 위치벡터를 기준으로 하는 텐서이고, 이로부터 C, E*, E가 유도되었기 때문이다.</p>
 <hr />
-<p>이번에는 변형후를 기준<br />
-으로하는<br />
-Cauchy Green deformation tensor, Strain tensor를 살펴보자.<br />
-part2에서 F = RU = VR 이렇게<br />
-두가지 방식으로 분해가능하였다.<br />
-<img width="420" alt="Ch1 Kinematics part4 - (B,e), Volume and Area deformation" src="./images/img-001.png" /><br />
-C(Right Cauchy green deformation tensor)는<br />
-F = RU로 부터 유도되었다면,<br />
-B = F F^T 는 F = VR 로 부터 유도한 tensor이다.<br />
-여기서 가장 중요한 사실은 C와 B의 eigen value,vector 관계이다.<br />
-위 BR = RC식에 n을 곱해주자.<br />
-<img width="400" alt="Ch1 Kinematics part4 - (B,e), Volume and Area deformation" src="./images/img-002.png" /><br />
-위 과정을 통해서, B와 C의 eigen value는 같고,<br />
-B의 Eigen vector는 rotation tensor연산된,<br />
-즉 회전한 벡터임을 알 수 있다.<br />
-위사실을 사용하여, 다음과 같이.<br />
-변형전 dX<br />
-변형후 dx<br />
-의 길이벡터를 가진 연속체를 생각해보자.<br />
-<img width="250" alt="Ch1 Kinematics part4 - (B,e), Volume and Area deformation" src="./images/img-003.png" /><br />
-(여기서, 변형전 단위벡터 = C의 eigen vector라고 가정하자)<br />
-이때, dx1,2를 서로 내적해주면,<br />
-dx = FdX 관계를 이용하여 다음과 같이 유도할 수 있다.<br />
-(part2에서 증명)<br />
-<img width="240" alt="Ch1 Kinematics part4 - (B,e), Volume and Area deformation" src="./images/img-004.png" /><br />
-여기서 우리는 C와 B의 eigen vector관계를 사용하여,<br />
-e1(B의 고유벡터)로 n을 바꾸어 주자.<br />
-<img width="430" alt="Ch1 Kinematics part4 - (B,e), Volume and Area deformation" src="./images/img-005.png" /><br />
-즉, B tensor의 diagonal term이 ds^2/dS^2임을 확인 할 수 있다.<br />
-(이는 C와 동일함, part2에서 확인)<br />
-<img width="700" alt="Ch1 Kinematics part4 - (B,e), Volume and Area deformation" src="./images/img-006.png" /><br />
-part2 - C diagonal term.<br />
-<img width="440" alt="Ch1 Kinematics part4 - (B,e), Volume and Area deformation" src="./images/img-007.png" /><br />
-이번에는 B의 off-diagonal term을<br />
-확인해보자.<br />
-<img width="570" alt="Ch1 Kinematics part4 - (B,e), Volume and Area deformation" src="./images/img-008.jpg" /><br />
-이것또한, C와 동일한 모습임을 알 수 있다.<br />
-비슷하지만 다른 두 텐서.<br />
-C와 B의 차이점을 확인하고 넘어가자.<br />
-<img width="510" alt="Ch1 Kinematics part4 - (B,e), Volume and Area deformation" src="./images/img-009.jpg" /><br />
-'<br />
-즉, 변형전의 벡터를 기저벡터 -&gt; 고유벡터<br />
-(positive definite symmetric tensor이므로)<br />
-로 정의된 것이 C<br />
-변형후의 벡터를 기저벡터 -&gt; 고유벡터<br />
-(positive definite symmetric tensor이므로)<br />
-로 정의된 것이 B<br />
-재밌는 것은, 변형 전후, 고유벡터의 변환은<br />
-회전(R)과 stretching(U)중에서<br />
-회전에 의해서만 이루어 짐을 확인하였다.<br />
-즉, stretching 동작에서는 고유벡터가 바뀌지 않는다는 것.<br />
-따라서, C와 B의 고유벡터가 R연산 차이인 것이다.<br />
-이번에는 Eulerian Starin tensor(e*)를 살펴보자.<br />
-(변형 후를 기준)<br />
-<img width="200" alt="Ch1 Kinematics part4 - (B,e), Volume and Area deformation" src="./images/img-010.png" /><br />
-Eulerian Strain tensor의 정의<br />
-위와같이 정의한 후,<br />
-(항상 strain을 구해기 위해서는 길이벡터를 내적해준다)<br />
-이후 길이 내적 - 이전 길이 내적 을 진행하여, 길이 차이에 대한<br />
-scale을 구해준다 -Eq2.<br />
-<img width="390" alt="Ch1 Kinematics part4 - (B,e), Volume and Area deformation" src="./images/img-011.png" /><br />
-도출된 식에서,<br />
-1,2방향이 같은경우와 다른경우로,<br />
-diagonal , off-diagonal term을 구분하여 구해준다.<br />
-<img width="300" alt="Ch1 Kinematics part4 - (B,e), Volume and Area deformation" src="./images/img-012.png" /><br />
-<img width="160" alt="Ch1 Kinematics part4 - (B,e), Volume and Area deformation" src="./images/img-013.png" /><br />
-변형전,후 벡터.<br />
-<img width="450" alt="Ch1 Kinematics part4 - (B,e), Volume and Area deformation" src="./images/img-014.png" /><br />
-<img width="410" alt="Ch1 Kinematics part4 - (B,e), Volume and Area deformation" src="./images/img-015.png" /></p>
+<p>이번에는 <strong>변형후를 기준</strong>으로하는 Cauchy Green deformation tensor, Strain tensor를 살펴보자.</p>
+<p>part2에서 F = RU = VR 이렇게 두가지 방식으로 분해가능하였다.</p>
+<p><img width="420" alt="Ch1 Kinematics part4 - (B,e), Volume and Area deformation" src="./images/img-001.png" /></p>
+<p>C(Right Cauchy green deformation tensor)는 F = RU로부터 유도되었다면, <strong>B = F F^T</strong> 는 F = VR 로부터 유도한 tensor이다.</p>
+<p>여기서 가장 중요한 사실은 C와 B의 eigen value,vector 관계이다. 위 BR = RC식에 n을 곱해주자.</p>
+<p><img width="400" alt="Ch1 Kinematics part4 - (B,e), Volume and Area deformation" src="./images/img-002.png" /></p>
+<blockquote class="callout callout-yellow" data-icon="💡"><p>위 과정을 통해서, B와 C의 eigen value는 같고, B의 Eigen vector는 rotation tensor연산된, 즉 회전한 벡터임을 알 수 있다.</p></blockquote>
+<p>위사실을 사용하여, 다음과 같이. 변형전 dX 변형후 dx 의 길이벡터를 가진 연속체를 생각해보자.</p>
+<p><img width="250" alt="Ch1 Kinematics part4 - (B,e), Volume and Area deformation" src="./images/img-003.png" /></p>
+<p>(여기서, 변형전 단위벡터 = C의 eigen vector라고 가정하자)</p>
+<p>이때, dx1,2를 서로 내적해주면, dx = FdX 관계를 이용하여 다음과 같이 유도할 수 있다. (part2에서 증명)</p>
+<p><img width="240" alt="Ch1 Kinematics part4 - (B,e), Volume and Area deformation" src="./images/img-004.png" /></p>
+<p>여기서 우리는 C와 B의 eigen vector관계를 사용하여, e1(B의 고유벡터)로 n을 바꾸어 주자.</p>
+<p><img width="430" alt="Ch1 Kinematics part4 - (B,e), Volume and Area deformation" src="./images/img-005.png" /></p>
+<p>즉, <strong>B tensor의 diagonal term이 ds^2/dS^2</strong>임을 확인 할 수 있다. (이는 C와 동일함, part2에서 확인)</p>
+<p><img width="700" alt="Ch1 Kinematics part4 - (B,e), Volume and Area deformation" src="./images/img-006.png" /></p>
+<p>part2 - C diagonal term.</p>
+<p><img width="440" alt="Ch1 Kinematics part4 - (B,e), Volume and Area deformation" src="./images/img-007.png" /></p>
+<p>이번에는 B의 off-diagonal term을 확인해보자.</p>
+<p><img width="570" alt="Ch1 Kinematics part4 - (B,e), Volume and Area deformation" src="./images/img-008.jpg" /></p>
+<p>이것또한, C와 동일한 모습임을 알 수 있다.</p>
+<p>비슷하지만 다른 두 텐서. C와 B의 차이점을 확인하고 넘어가자.</p>
+<p><img width="510" alt="Ch1 Kinematics part4 - (B,e), Volume and Area deformation" src="./images/img-009.jpg" /></p>
+<p>즉, 변형전의 벡터를 기저벡터 → 고유벡터 (positive definite symmetric tensor이므로) 로 정의된 것이 <strong>C</strong></p>
+<p>변형후의 벡터를 기저벡터 → 고유벡터 (positive definite symmetric tensor이므로) 로 정의된 것이 <strong>B</strong></p>
+<p>재밌는 것은, 변형 전후, 고유벡터의 변환은 회전(R)과 stretching(U)중에서 <strong>회전에 의해서만</strong> 이루어 짐을 확인하였다.</p>
+<p>즉, stretching 동작에서는 고유벡터가 바뀌지 않는다는 것. 따라서, C와 B의 고유벡터가 R연산 차이인 것이다.</p>
+<p>이번에는 <strong>Eulerian Strain tensor(e*)</strong>를 살펴보자. (변형 후를 기준)</p>
+<p><img width="200" alt="Ch1 Kinematics part4 - (B,e), Volume and Area deformation" src="./images/img-010.png" /></p>
+<h2>Eulerian Strain tensor의 정의</h2>
+<p>위와같이 정의한 후, (항상 strain을 구하기 위해서는 길이벡터를 내적해준다)</p>
+<p>이후 길이 내적 - 이전 길이 내적 을 진행하여, 길이 차이에 대한 scale을 구해준다 -Eq2.</p>
+<p><img width="390" alt="Ch1 Kinematics part4 - (B,e), Volume and Area deformation" src="./images/img-011.png" /></p>
+<p>도출된 식에서, 1,2방향이 같은경우와 다른경우로, diagonal , off-diagonal term을 구분하여 구해준다.</p>
+<p><img width="300" alt="Ch1 Kinematics part4 - (B,e), Volume and Area deformation" src="./images/img-012.png" /></p>
+<p><img width="160" alt="Ch1 Kinematics part4 - (B,e), Volume and Area deformation" src="./images/img-013.png" /></p>
+<p>변형전,후 벡터.</p>
+<p><img width="450" alt="Ch1 Kinematics part4 - (B,e), Volume and Area deformation" src="./images/img-014.png" /></p>
+<p><img width="410" alt="Ch1 Kinematics part4 - (B,e), Volume and Area deformation" src="./images/img-015.png" /></p>
 <hr />
-<h1>변형전, 후 부피변화</h1>
-<p>이번에는 변형 전, 후 부피변화에 대해서 살펴보자.<br />
-변형전,후 길이벡터들을 정의에 따라서 작성하면 다음과 같다.<br />
-<img width="430" alt="Ch1 Kinematics part4 - (B,e), Volume and Area deformation" src="./images/img-016.jpg" /><br />
-이후, 처음 부피 dV_0를<br />
-나중부피 dV식에 대입해주면, 다음과 같이 도출된다.<br />
-<img width="570" alt="Ch1 Kinematics part4 - (B,e), Volume and Area deformation" src="./images/img-017.jpg" /><br />
-아주 간단한 식이지만,<br />
-굉장히 추후에 많이 쓰인다.<br />
-꼭 기억해두자.</p>
-<h1>변형전, 후 면적 변화.</h1>
-<p>이번에도 변형 전후, 길이벡터들을 통해서 변형 전후,<br />
-면적변화를 살펴보자.<br />
-<img width="470" alt="Ch1 Kinematics part4 - (B,e), Volume and Area deformation" src="./images/img-018.jpg" /><br />
-여기서 n_0는 변형전의 면적의 법선벡터이고,<br />
-n은 변형후의 면적의 법선벡터이다.<br />
-중요한 것은, 변형전에 e1,e2좌표공간이므로,<br />
-법선벡터 n_0 = e3임을 알 수 있다.<br />
-여기 3번식에서, 벡터의 연산을 통해서,<br />
-다음의 관계를 도출할 수 있다.$<br />
-<img width="300" alt="Ch1 Kinematics part4 - (B,e), Volume and Area deformation" src="./images/img-019.png" /><br />
-위 관계로 4번식을 도출하고, 3번식의 n을 대입해주자.<br />
-<img width="470" alt="Ch1 Kinematics part4 - (B,e), Volume and Area deformation" src="./images/img-020.png" /><br />
-4,5번식을 종합적으로 보면<br />
-F^Tn은 e3성분만 존재함을 알 수 있다.<br />
-<img width="320" alt="Ch1 Kinematics part4 - (B,e), Volume and Area deformation" src="./images/img-021.jpg" /><br />
-따라서, 최종적으로 우리는 변형전, 후 면적벡터의 관계를 도출할 수 있다.<br />
-굉장히 중요하므로 꼭 기억해두자.</p>{% endraw %}
+<h2>변형전, 후 부피변화</h2>
+<p>이번에는 변형 전, 후 부피변화에 대해서 살펴보자. 변형전,후 길이벡터들을 정의에 따라서 작성하면 다음과 같다.</p>
+<p><img width="430" alt="Ch1 Kinematics part4 - (B,e), Volume and Area deformation" src="./images/img-016.jpg" /></p>
+<p>이후, 처음 부피 dV_0를 나중부피 dV식에 대입해주면, 다음과 같이 도출된다.</p>
+<p><img width="570" alt="Ch1 Kinematics part4 - (B,e), Volume and Area deformation" src="./images/img-017.jpg" /></p>
+<p>아주 간단한 식이지만, 굉장히 추후에 많이 쓰인다. <strong>꼭 기억해두자.</strong></p>
+<h2>변형전, 후 면적 변화.</h2>
+<p>이번에도 변형 전후, 길이벡터들을 통해서 변형 전후, 면적변화를 살펴보자.</p>
+<p><img width="470" alt="Ch1 Kinematics part4 - (B,e), Volume and Area deformation" src="./images/img-018.jpg" /></p>
+<p>여기서 n_0는 변형전의 면적의 법선벡터이고, n은 변형후의 면적의 법선벡터이다.</p>
+<p>중요한 것은, 변형전에 e1,e2좌표공간이므로, 법선벡터 n_0 = e3임을 알 수 있다.</p>
+<p>여기 3번식에서, 벡터의 연산을 통해서, 다음의 관계를 도출할 수 있다.$</p>
+<p><img width="300" alt="Ch1 Kinematics part4 - (B,e), Volume and Area deformation" src="./images/img-019.png" /></p>
+<p>위 관계로 4번식을 도출하고, 3번식의 n을 대입해주자.</p>
+<p><img width="470" alt="Ch1 Kinematics part4 - (B,e), Volume and Area deformation" src="./images/img-020.png" /></p>
+<p>4,5번식을 종합적으로 보면 F^Tn은 e3성분만 존재함을 알 수 있다.</p>
+<p><img width="320" alt="Ch1 Kinematics part4 - (B,e), Volume and Area deformation" src="./images/img-021.jpg" /></p>
+<blockquote class="callout callout-yellow" data-icon="💡"><p>따라서, 최종적으로 우리는 변형전, 후 면적벡터의 관계를 도출할 수 있다.</p></blockquote>
+<p>굉장히 중요하므로 꼭 기억해두자.</p>{% endraw %}

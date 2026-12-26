@@ -5,7 +5,7 @@
   "journal": true,
   "section": "Study",
   "topic": "Gas Dynamics",
-  "excerpt": "결국 최종목표는 유체의 1. 질량보존 2. f = ma 3. E 보존 방정식을 세우는 것이다. 이전 포스터에서 유도한 Reynolds transport theoerm을 활용하여 위 목표를 달성해보자. Reynold's transpor",
+  "excerpt": "결국 최종목표는 유체의 질량보존 f = ma E 보존 방정식을 세우는 것이다. 이전 포스트에서 유도한 Reynolds transport theorem을 활용하여 위 목표를 달성해보자. Reynold's transport theorem",
   "permalink": "/blog/mechanical-engineering/gas-dynamics/gas-dynamics-ch-2-control-volume-analysis-application-of-reynolds-transport-theorem/",
   "study_area": "Mechanical",
   "date": "2024-03-24",
@@ -17,7 +17,7 @@
   "tags": [
     "gas-dynamics"
   ],
-  "description": "결국 최종목표는 유체의 1. 질량보존 2. f = ma 3. E 보존 방정식을 세우는 것이다. 이전 포스터에서 유도한 Reynolds transport theoerm을 활용하여 위 목표를 달성해보자. Reynold's transpor",
+  "description": "결국 최종목표는 유체의 질량보존 f = ma E 보존 방정식을 세우는 것이다. 이전 포스트에서 유도한 Reynolds transport theorem을 활용하여 위 목표를 달성해보자. Reynold's transport theorem",
   "toc": true,
   "math": true,
   "image": {
@@ -27,86 +27,85 @@
   "legacy_html": true
 }
 ---
-{% raw %}<p>결국 최종목표는 유체의<br />
-1. 질량보존<br />
-2. f = ma<br />
-3. E 보존<br />
-방정식을 세우는 것이다.<br />
-이전 포스터에서 유도한 Reynolds transport theoerm을 활용하여 위 목표를 달성해보자.<br />
-Reynold's transport theorem 을 이용하여 B가 mass, linear momentum, Energy 인 경우로 나누어 해석해보자<br />
-<img width="380" alt="[Gas dynamics] Ch 2 - Control volume analysis - Application of Reynolds Transport Theorem" src="./images/img-001.png" /><br />
-1. B = m(mass), β=dB/dm = 1<br />
-System의 mass는 시간이 흘러도 일정하므로 (dm/dt) system = 0 이다.<br />
-따라서,<br />
-<img width="470" alt="[Gas dynamics] Ch 2 - Control volume analysis - Application of Reynolds Transport Theorem" src="./images/img-002.png" /><br />
-여기서부터는 이제 Assumption 들에 따라서 식이 변형 된다.<br />
-1. steady state 인 경우,<br />
-2. 1-Dimensional Anaylsis경우<br />
-(V가 면적과 perpendicular 인경우 Vn = V)<br />
-<img width="230" alt="[Gas dynamics] Ch 2 - Control volume analysis - Application of Reynolds Transport Theorem" src="./images/img-003.png" /><br />
-2. B = L(Linear momentum), β=dL/dm = v<br />
-Reynolds transport theorem 에 대입해주면 다음과 같은 식이 도출된다.<br />
-<img width="530" alt="[Gas dynamics] Ch 2 - Control volume analysis - Application of Reynolds Transport Theorem" src="./images/img-004.png" /><br />
-결국 system에 작용하는 힘(알짜힘) 과 integral form 의 관계식이 나오게 된다.<br />
-<img width="350" alt="[Gas dynamics] Ch 2 - Control volume analysis - Application of Reynolds Transport Theorem" src="./images/img-005.png" /><br />
-마찬가지로 Assumption 들에 따라서 식이 변형되는데 제일 자주 등장하는 Assumption:<br />
-1. Steady state process<br />
-2. 1-Dimensional analysis<br />
-인경우<br />
-<img width="450" alt="[Gas dynamics] Ch 2 - Control volume analysis - Application of Reynolds Transport Theorem" src="./images/img-006.png" /><br />
-<img width="470" alt="[Gas dynamics] Ch 2 - Control volume analysis - Application of Reynolds Transport Theorem" src="./images/img-007.png" /><br />
-최종식이 도출된다.<br />
-3. B = E(Energy), β=dE/dm = e(energy per unit mass)<br />
-System의 에너지 변화량은 열역학 제 1법칙을 통해서 열과 일의 변화량으로 표현 할 수 있다<br />
-<img width="490" alt="[Gas dynamics] Ch 2 - Control volume analysis - Application of Reynolds Transport Theorem" src="./images/img-008.png" /><br />
-핵심은 일의 종류를 두가지로 나눌 수 있다는 것이다.<br />
-1. Shaft work<br />
-외부 machine에 일을 한경우,<br />
-ex) system 내부에 들어있는 터빈을 돌리는 경우), Ws<br />
-2. Flow work<br />
-부피변화에 따른 외부로 가한 일(유동일), Wf<br />
-여기서,<br />
-유동일은 다음과 같이 면적분의 형태로 나타낼 수 있다.<br />
-<img width="220" alt="[Gas dynamics] Ch 2 - Control volume analysis - Application of Reynolds Transport Theorem" src="./images/img-009.png" /><br />
-위식을 기존 식에 대입해주고 flow work term 을 우항으로 옮겨주면<br />
-<img width="470" alt="[Gas dynamics] Ch 2 - Control volume analysis - Application of Reynolds Transport Theorem" src="./images/img-010.png" /><br />
-다음과 같은 식이 정리된다.<br />
-여기서 e term을 변형시켜보자<br />
-다시 e의 정의를 보면 System total energy per unit mass이다.<br />
-e는 Internal energy , Kinetic energy, potential energy term으로 다음과 같이 분해할 수 있고 각 항에 Pv 를 더해주자<br />
-<img width="380" alt="[Gas dynamics] Ch 2 - Control volume analysis - Application of Reynolds Transport Theorem" src="./images/img-011.png" /><br />
-여기서 우리는 익숙한 식을 알 수 있다.<br />
-익숙하지 않더라도 앞으로 너무 많이 보이는 식이기때문에 강제로 익숙해 진다.<br />
-<img alt="[Gas dynamics] Ch 2 - Control volume analysis - Application of Reynolds Transport Theorem" src="./images/img-012.png" /><br />
-바로 Enthalpy이다.<br />
-<img width="540" alt="[Gas dynamics] Ch 2 - Control volume analysis - Application of Reynolds Transport Theorem" src="./images/img-013.png" /><br />
-이제 위식을 Reynolds Transport Theorem 식에 대입해주면<br />
-<img width="570" alt="[Gas dynamics] Ch 2 - Control volume analysis - Application of Reynolds Transport Theorem" src="./images/img-014.png" /><br />
-최종 Reynolds transport theorem 에너지 Equation이 도출 되게 된다.<br />
-이제 여기서부터 다시 Assumption 들에 따라서 식이 변형된다.<br />
-똑같은 assumption<br />
-1. Steady state<br />
-2. 1-Dimensional process<br />
-를 적용해주면<br />
-<img width="500" alt="[Gas dynamics] Ch 2 - Control volume analysis - Application of Reynolds Transport Theorem" src="./images/img-015.png" /><br />
-여기서 heat and work change per unit mass 를 q, ws로 다음과 같이 정의해주면<br />
-<img width="200" alt="[Gas dynamics] Ch 2 - Control volume analysis - Application of Reynolds Transport Theorem" src="./images/img-016.png" /><br />
-다음과 같은 최종 Reynolds transport Theorem Energy equation 이 도출 된다.<br />
-(정말정말정말 중요한 Equation)<br />
-<img width="600" alt="[Gas dynamics] Ch 2 - Control volume analysis - Application of Reynolds Transport Theorem" src="./images/img-017.png" /><br />
-위에서 구한 식은, Control volume에<br />
-들어오고 나가는 열,일과 엔탈피 운동에너지 위치에너지의 관계식이다.<br />
-이제,<br />
-밑 그림과 같이<br />
-아주아주 작은 Control volume<br />
-인 경우를 생각해보면<br />
-<img width="700" alt="[Gas dynamics] Ch 2 - Control volume analysis - Application of Reynolds Transport Theorem" src="./images/img-018.jpg" /><br />
-Steady state, 1-D Assumption을 적용한 Reynolds transport Theorem Energy equation을 적용해보면<br />
-<img alt="[Gas dynamics] Ch 2 - Control volume analysis - Application of Reynolds Transport Theorem" src="./images/img-019.png" /><br />
-이제 좌항들을 소거해보자 + High order differential term 도 소거하자<br />
-<img width="780" alt="[Gas dynamics] Ch 2 - Control volume analysis - Application of Reynolds Transport Theorem" src="./images/img-020.png" /><br />
-이제 다시 Enthalpy (dh = du +d(pv) = du + pdv+vdp) 를 대입해주면<br />
-<img width="430" alt="[Gas dynamics] Ch 2 - Control volume analysis - Application of Reynolds Transport Theorem" src="./images/img-021.png" /><br />
-최종 Equation이 의미하는 것은<br />
-Steady state, 1-D, Differential form of Energy equation 이다.<br />
-앞으로 계속해서 나오는 식!</p>{% endraw %}
+{% raw %}<p>결국 최종목표는 유체의</p>
+<ol>
+<li>질량보존</li>
+<li>f = ma</li>
+<li>E 보존</li>
+</ol>
+<p>방정식을 세우는 것이다.</p>
+<p>이전 포스트에서 유도한 Reynolds transport theorem을 활용하여 위 목표를 달성해보자.</p>
+<p>Reynold's transport theorem 을 이용하여 B가 mass, linear momentum, Energy 인 경우로 나누어 해석해보자</p>
+<p><img width="380" alt="[Gas dynamics] Ch 2 - Control volume analysis - Application of Reynolds Transport Theorem" src="./images/img-001.png" /></p>
+<h2>1. B = m(mass), β=dB/dm = 1</h2>
+<p>System의 mass는 시간이 흘러도 일정하므로 (dm/dt) system = 0 이다. 따라서,</p>
+<p><img width="470" alt="[Gas dynamics] Ch 2 - Control volume analysis - Application of Reynolds Transport Theorem" src="./images/img-002.png" /></p>
+<p>여기서부터는 이제 Assumption 들에 따라서 식이 변형 된다.</p>
+<ol>
+<li>steady state 인 경우,</li>
+<li>1-Dimensional Analysis경우 (V가 면적과 perpendicular 인경우 Vn = V)</li>
+</ol>
+<p><img width="230" alt="[Gas dynamics] Ch 2 - Control volume analysis - Application of Reynolds Transport Theorem" src="./images/img-003.png" /></p>
+<h2>2. B = L(Linear momentum), β=dL/dm = v</h2>
+<p>Reynolds transport theorem 에 대입해주면 다음과 같은 식이 도출된다.</p>
+<p><img width="530" alt="[Gas dynamics] Ch 2 - Control volume analysis - Application of Reynolds Transport Theorem" src="./images/img-004.png" /></p>
+<p>결국 <strong>system에 작용하는 힘(알짜힘) 과 integral form 의 관계식</strong>이 나오게 된다.</p>
+<p><img width="350" alt="[Gas dynamics] Ch 2 - Control volume analysis - Application of Reynolds Transport Theorem" src="./images/img-005.png" /></p>
+<p>마찬가지로 Assumption 들에 따라서 식이 변형되는데 제일 자주 등장하는 Assumption:</p>
+<ol>
+<li>Steady state process</li>
+<li>1-Dimensional analysis</li>
+</ol>
+<p>인경우</p>
+<p><img width="450" alt="[Gas dynamics] Ch 2 - Control volume analysis - Application of Reynolds Transport Theorem" src="./images/img-006.png" /></p>
+<p><img width="470" alt="[Gas dynamics] Ch 2 - Control volume analysis - Application of Reynolds Transport Theorem" src="./images/img-007.png" /></p>
+<p>최종식이 도출된다.</p>
+<h2>3. B = E(Energy), β=dE/dm = e(energy per unit mass)</h2>
+<p>System의 에너지 변화량은 열역학 제 1법칙을 통해서 열과 일의 변화량으로 표현 할 수 있다</p>
+<p><img width="490" alt="[Gas dynamics] Ch 2 - Control volume analysis - Application of Reynolds Transport Theorem" src="./images/img-008.png" /></p>
+<p>핵심은 일의 종류를 두가지로 나눌 수 있다는 것이다.</p>
+<ol>
+<li><strong>Shaft work</strong>
+<br />외부 machine에 일을 한경우, ex) system 내부에 들어있는 터빈을 돌리는 경우), Ws</li>
+<li><strong>Flow work</strong>
+<br />부피변화에 따른 외부로 가한 일(유동일), Wf</li>
+</ol>
+<p>여기서, 유동일은 다음과 같이 면적분의 형태로 나타낼 수 있다.</p>
+<p><img width="220" alt="[Gas dynamics] Ch 2 - Control volume analysis - Application of Reynolds Transport Theorem" src="./images/img-009.png" /></p>
+<p>위식을 기존 식에 대입해주고 flow work term 을 우항으로 옮겨주면</p>
+<p><img width="470" alt="[Gas dynamics] Ch 2 - Control volume analysis - Application of Reynolds Transport Theorem" src="./images/img-010.png" /></p>
+<p>다음과 같은 식이 정리된다.</p>
+<p>여기서 e term을 변형시켜보자</p>
+<p>다시 e의 정의를 보면 System total energy per unit mass이다.</p>
+<p>e는 Internal energy , Kinetic energy, potential energy term으로 다음과 같이 분해할 수 있고 각 항에 Pv 를 더해주자</p>
+<p><img width="380" alt="[Gas dynamics] Ch 2 - Control volume analysis - Application of Reynolds Transport Theorem" src="./images/img-011.png" /></p>
+<p>여기서 우리는 익숙한 식을 알 수 있다. 익숙하지 않더라도 앞으로 너무 많이 보이는 식이기때문에 강제로 익숙해 진다.</p>
+<p><img alt="[Gas dynamics] Ch 2 - Control volume analysis - Application of Reynolds Transport Theorem" src="./images/img-012.png" /></p>
+<p>바로 <strong>Enthalpy</strong>이다.</p>
+<p><img width="540" alt="[Gas dynamics] Ch 2 - Control volume analysis - Application of Reynolds Transport Theorem" src="./images/img-013.png" /></p>
+<p>이제 위식을 Reynolds Transport Theorem 식에 대입해주면</p>
+<p><img width="570" alt="[Gas dynamics] Ch 2 - Control volume analysis - Application of Reynolds Transport Theorem" src="./images/img-014.png" /></p>
+<p>최종 Reynolds transport theorem 에너지 Equation이 도출 되게 된다.</p>
+<p>이제 여기서부터 다시 Assumption 들에 따라서 식이 변형된다. 똑같은 assumption</p>
+<ol>
+<li>Steady state</li>
+<li>1-Dimensional process</li>
+</ol>
+<p>를 적용해주면</p>
+<p><img width="500" alt="[Gas dynamics] Ch 2 - Control volume analysis - Application of Reynolds Transport Theorem" src="./images/img-015.png" /></p>
+<p>여기서 heat and work change per unit mass 를 q, ws로 다음과 같이 정의해주면</p>
+<p><img width="200" alt="[Gas dynamics] Ch 2 - Control volume analysis - Application of Reynolds Transport Theorem" src="./images/img-016.png" /></p>
+<blockquote class="callout callout-yellow" data-icon="💡"><p>다음과 같은 최종 Reynolds transport Theorem Energy equation 이 도출 된다.</p>
+<p>(정말정말정말 중요한 Equation)</p></blockquote>
+<p><img width="600" alt="[Gas dynamics] Ch 2 - Control volume analysis - Application of Reynolds Transport Theorem" src="./images/img-017.png" /></p>
+<p>위에서 구한 식은, Control volume에 들어오고 나가는 열,일과 엔탈피 운동에너지 위치에너지의 관계식이다.</p>
+<p>이제, 밑 그림과 같이 <strong>아주아주 작은 Control volume</strong> 인 경우를 생각해보면</p>
+<p><img width="700" alt="[Gas dynamics] Ch 2 - Control volume analysis - Application of Reynolds Transport Theorem" src="./images/img-018.jpg" /></p>
+<p>Steady state, 1-D Assumption을 적용한 Reynolds transport Theorem Energy equation을 적용해보면</p>
+<p><img alt="[Gas dynamics] Ch 2 - Control volume analysis - Application of Reynolds Transport Theorem" src="./images/img-019.png" /></p>
+<p>이제 좌항들을 소거해보자 + High order differential term 도 소거하자</p>
+<p><img width="780" alt="[Gas dynamics] Ch 2 - Control volume analysis - Application of Reynolds Transport Theorem" src="./images/img-020.png" /></p>
+<p>이제 다시 Enthalpy (dh = du +d(pv) = du + pdv+vdp) 를 대입해주면</p>
+<p><img width="430" alt="[Gas dynamics] Ch 2 - Control volume analysis - Application of Reynolds Transport Theorem" src="./images/img-021.png" /></p>
+<blockquote class="callout callout-yellow" data-icon="💡"><p>최종 Equation이 의미하는 것은 Steady state, 1-D, Differential form of Energy equation 이다.</p></blockquote>
+<p>앞으로 계속해서 나오는 식!</p>{% endraw %}

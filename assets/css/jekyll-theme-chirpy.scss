@@ -232,3 +232,10 @@ mark { background: color-mix(in srgb, var(--accent) 25%, transparent); color: in
 .prose .rouge-table pre { margin: 0; padding: .8rem 0; border: 0; background: none; overflow: visible; }
 .prose .rouge-table .rouge-gutter { width: 1%; padding-right: 1rem; }
 .prose .rouge-table .lineno { min-width: 0; text-align: right; }
+
+/* An old post that opens by repeating its own title. */
+.prose .kicker { display: none; }
+.prose .kicker + * { margin-top: 0; }
+
+/* Long formulas scroll sideways on a phone instead of widening the page. */
+.prose mjx-container[display="true"] { min-width: 0 !important; max-width: 100%; overflow-x: auto; overflow-y: hidden; }

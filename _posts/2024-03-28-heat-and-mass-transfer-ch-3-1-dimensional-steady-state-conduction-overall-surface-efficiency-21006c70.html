@@ -5,7 +5,7 @@
   "journal": true,
   "section": "Study",
   "topic": "Heat transfer",
-  "excerpt": "지난시간에 Fin을 넣을까 말까??? 엔지니어들이 만든 Fin 효율의 기준점. Fin effectiviness Fin efficiency 두가지를 살펴보았습니다. 이번에 마지막으로 1.Overall Surface Efficiency ",
+  "excerpt": "지난시간에 Fin을 넣을까 말까??? 엔지니어들이 만든 Fin 효율의 기준점. Fin effectiveness Fin efficiency 두가지를 살펴보았습니다. 이번에 마지막으로 Overall Surface Efficiency 예제",
   "permalink": "/blog/mechanical-engineering/heat-transfer/heat-and-mass-transfer-ch-3-1-dimensional-steady-state-conduction-overall-surface-efficiency/",
   "study_area": "Mechanical",
   "date": "2024-03-28",
@@ -17,7 +17,7 @@
   "tags": [
     "heat-transfer"
   ],
-  "description": "지난시간에 Fin을 넣을까 말까??? 엔지니어들이 만든 Fin 효율의 기준점. Fin effectiviness Fin efficiency 두가지를 살펴보았습니다. 이번에 마지막으로 1.Overall Surface Efficiency ",
+  "description": "지난시간에 Fin을 넣을까 말까??? 엔지니어들이 만든 Fin 효율의 기준점. Fin effectiveness Fin efficiency 두가지를 살펴보았습니다. 이번에 마지막으로 Overall Surface Efficiency 예제",
   "toc": true,
   "math": true,
   "image": {
@@ -27,53 +27,47 @@
   "legacy_html": true
 }
 ---
-{% raw %}<p>지난시간에 Fin을 넣을까 말까???<br />
-엔지니어들이 만든 Fin 효율의 기준점.<br />
-Fin effectiviness<br />
-Fin efficiency<br />
-두가지를 살펴보았습니다.<br />
-이번에 마지막으로<br />
-1.Overall Surface Efficiency<br />
-2. 예제문제<br />
-짧고 굵게 하고 끝내겠습니다^^<br />
-Overall Surface Efficiency<br />
-이전까지는 fin한개를 기준을 살펴보았습니다.<br />
-하지만 실제로 heat exchanger, air conditioner 살펴보면<br />
-Fin이 한개가 아니겠죠?<br />
-따라서,<br />
-Overall surface efficiency는 array of fins and the base surface 효율을 나타냅니다.<br />
-Fin Efficiency의 정의 지난시간에 언급했었죠?<br />
-효율 = fin 설치했을때 전체 열전달/ fin 설치했을때 최대 열전달.<br />
-Q.최대 열전달이란?<br />
-실제로는 불가능하지만,<br />
-Conduction이 거의 일어나지 않았다고 보아(k =∞)<br />
-fin표면의 온도 = Base 온도(시작온도)<br />
-라고 생각하고 fin에서 convection열전달량<br />
-<img width="230" alt="[Heat and Mass transfer] Ch 3 ,1-Dimensional, Steady-State Conduction - Overall surface efficiency" src="./images/img-001.png" /><br />
-여기서 면적을 햇갈리시면 안됩니다.<br />
-fin이 여러개 있고 전체면적이기 때문에,<br />
-Total Area = fin겉면적 <em>fin 갯수 + fin없는 base면적<br />
-<img width="400" alt="[Heat and Mass transfer] Ch 3 ,1-Dimensional, Steady-State Conduction - Overall surface efficiency" src="./images/img-002.png" /><br />
-이제 qf를 표현 해보면<br />
-qf = N * (1개 fin 열전달량) + (unfinned base 열전달량)<br />
-1개 fin 열전달량 = (fin efficiency)</em>(1개 fin q max)<br />
-이전 포스터에서 1개 fin q max도 역시<br />
-Conduction이 거의 일어나지 않았다고 가정하고<br />
-Tb(Base T) = Ts(fin surface T)<br />
-따라서,<br />
-<img width="380" alt="[Heat and Mass transfer] Ch 3 ,1-Dimensional, Steady-State Conduction - Overall surface efficiency" src="./images/img-003.png" /><br />
-이제 overall heat efficiency 식에 대입해주면,<br />
-<img width="720" alt="[Heat and Mass transfer] Ch 3 ,1-Dimensional, Steady-State Conduction - Overall surface efficiency" src="./images/img-004.png" /><br />
-최종적으로, 잊지 말아햐 하는 Efficiency 식<br />
-<img width="300" alt="[Heat and Mass transfer] Ch 3 ,1-Dimensional, Steady-State Conduction - Overall surface efficiency" src="./images/img-005.png" /><br />
-문제로 완벽 이해 ㄱㄱㄱ<br />
-<img width="860" alt="[Heat and Mass transfer] Ch 3 ,1-Dimensional, Steady-State Conduction - Overall surface efficiency" src="./images/img-006.png" /><br />
-<img width="610" alt="[Heat and Mass transfer] Ch 3 ,1-Dimensional, Steady-State Conduction - Overall surface efficiency" src="./images/img-007.png" /><br />
-<img width="860" alt="[Heat and Mass transfer] Ch 3 ,1-Dimensional, Steady-State Conduction - Overall surface efficiency" src="./images/img-006.png" /><br />
-<img width="610" alt="[Heat and Mass transfer] Ch 3 ,1-Dimensional, Steady-State Conduction - Overall surface efficiency" src="./images/img-007.png" /><br />
-<img width="720" alt="[Heat and Mass transfer] Ch 3 ,1-Dimensional, Steady-State Conduction - Overall surface efficiency" src="./images/img-008.png" /><br />
-<img width="600" alt="[Heat and Mass transfer] Ch 3 ,1-Dimensional, Steady-State Conduction - Overall surface efficiency" src="./images/img-009.jpg" /><br />
-<img width="410" alt="[Heat and Mass transfer] Ch 3 ,1-Dimensional, Steady-State Conduction - Overall surface efficiency" src="./images/img-010.jpg" /><br />
-<img width="720" alt="[Heat and Mass transfer] Ch 3 ,1-Dimensional, Steady-State Conduction - Overall surface efficiency" src="./images/img-008.png" /><br />
-<img width="600" alt="[Heat and Mass transfer] Ch 3 ,1-Dimensional, Steady-State Conduction - Overall surface efficiency" src="./images/img-009.jpg" /><br />
-<img width="410" alt="[Heat and Mass transfer] Ch 3 ,1-Dimensional, Steady-State Conduction - Overall surface efficiency" src="./images/img-010.jpg" /></p>{% endraw %}
+{% raw %}<p>지난시간에 Fin을 넣을까 말까??? 엔지니어들이 만든 Fin 효율의 기준점.</p>
+<ul>
+<li>Fin effectiveness</li>
+<li>Fin efficiency</li>
+</ul>
+<p>두가지를 살펴보았습니다.</p>
+<p>이번에 마지막으로</p>
+<ol>
+<li>Overall Surface Efficiency</li>
+<li>예제문제</li>
+</ol>
+<p>짧고 굵게 하고 끝내겠습니다^^</p>
+<h2>Overall Surface Efficiency</h2>
+<p>이전까지는 fin한개를 기준을 살펴보았습니다. 하지만 실제로 heat exchanger, air conditioner 살펴보면 Fin이 한개가 아니겠죠?</p>
+<blockquote class="callout callout-yellow" data-icon="💡"><p>따라서, Overall surface efficiency는 array of fins and the base surface 효율을 나타냅니다.</p></blockquote>
+<p>Fin Efficiency의 정의 지난시간에 언급했었죠?</p>
+<p><strong>효율 = fin 설치했을때 전체 열전달/ fin 설치했을때 최대 열전달.</strong></p>
+<h3>Q.최대 열전달이란?</h3>
+<p>실제로는 불가능하지만, Conduction이 거의 일어나지 않았다고 보아(k =∞) <strong>fin표면의 온도 = Base 온도(시작온도)</strong>라고 생각하고 fin에서 convection열전달량</p>
+<p><img width="230" alt="[Heat and Mass transfer] Ch 3 ,1-Dimensional, Steady-State Conduction - Overall surface efficiency" src="./images/img-001.png" /></p>
+<p>여기서 면적을 헷갈리시면 안됩니다. fin이 여러개 있고 전체면적이기 때문에,</p>
+<p>Total Area = fin겉면적 *fin 갯수 + fin없는 base면적</p>
+<p><img width="400" alt="[Heat and Mass transfer] Ch 3 ,1-Dimensional, Steady-State Conduction - Overall surface efficiency" src="./images/img-002.png" /></p>
+<p>이제 qf를 표현 해보면</p>
+<p>qf = N * (1개 fin 열전달량) + (unfinned base 열전달량)</p>
+<p>1개 fin 열전달량 = (fin efficiency)*(1개 fin q max)</p>
+<p>이전 포스트에서 1개 fin q max도 역시 Conduction이 거의 일어나지 않았다고 가정하고 Tb(Base T) = Ts(fin surface T)</p>
+<p>따라서,</p>
+<p><img width="380" alt="[Heat and Mass transfer] Ch 3 ,1-Dimensional, Steady-State Conduction - Overall surface efficiency" src="./images/img-003.png" /></p>
+<p>이제 overall heat efficiency 식에 대입해주면,</p>
+<p><img width="720" alt="[Heat and Mass transfer] Ch 3 ,1-Dimensional, Steady-State Conduction - Overall surface efficiency" src="./images/img-004.png" /></p>
+<p>최종적으로, 잊지 말아야 하는 <strong>Efficiency 식</strong></p>
+<p><img width="300" alt="[Heat and Mass transfer] Ch 3 ,1-Dimensional, Steady-State Conduction - Overall surface efficiency" src="./images/img-005.png" /></p>
+<h2>문제로 완벽 이해 ㄱㄱㄱ</h2>
+<p><img width="860" alt="[Heat and Mass transfer] Ch 3 ,1-Dimensional, Steady-State Conduction - Overall surface efficiency" src="./images/img-006.png" /></p>
+<p><img width="610" alt="[Heat and Mass transfer] Ch 3 ,1-Dimensional, Steady-State Conduction - Overall surface efficiency" src="./images/img-007.png" /></p>
+<p><img width="860" alt="[Heat and Mass transfer] Ch 3 ,1-Dimensional, Steady-State Conduction - Overall surface efficiency" src="./images/img-006.png" /></p>
+<p><img width="610" alt="[Heat and Mass transfer] Ch 3 ,1-Dimensional, Steady-State Conduction - Overall surface efficiency" src="./images/img-007.png" /></p>
+<p><img width="720" alt="[Heat and Mass transfer] Ch 3 ,1-Dimensional, Steady-State Conduction - Overall surface efficiency" src="./images/img-008.png" /></p>
+<p><img width="600" alt="[Heat and Mass transfer] Ch 3 ,1-Dimensional, Steady-State Conduction - Overall surface efficiency" src="./images/img-009.jpg" /></p>
+<p><img width="410" alt="[Heat and Mass transfer] Ch 3 ,1-Dimensional, Steady-State Conduction - Overall surface efficiency" src="./images/img-010.jpg" /></p>
+<p><img width="720" alt="[Heat and Mass transfer] Ch 3 ,1-Dimensional, Steady-State Conduction - Overall surface efficiency" src="./images/img-008.png" /></p>
+<p><img width="600" alt="[Heat and Mass transfer] Ch 3 ,1-Dimensional, Steady-State Conduction - Overall surface efficiency" src="./images/img-009.jpg" /></p>
+<p><img width="410" alt="[Heat and Mass transfer] Ch 3 ,1-Dimensional, Steady-State Conduction - Overall surface efficiency" src="./images/img-010.jpg" /></p>{% endraw %}

@@ -6,9 +6,10 @@ Source bodies must remain byte-identical, except for a display width added to an
 image as `<img width="N" ...>` (2026-12-26): that exact attribute is removed
 before hashing, so the hashes still prove the original text.
 A post may get a more readable layout (headings, paragraphs, lists) if its original body is
-kept in `_originals/` under the same file name: the hash is checked on that copy, and the
-post must have the same characters and images in the same order, apart from spaces,
-invisible control characters, and the dashes and arrows used as bullets. Theme-generated markup may change, so
+kept in `_originals/` under the same file name. The hash is checked on that copy, and the post
+must have the same characters and images in the same order (see scripts/post_text.py). Every
+spelling correction must be listed in `_originals/corrections.json`; any other change fails.
+Theme-generated markup may change, so
 built pages are checked for ordered source text and original image references.
 """
 from pathlib import Path
@@ -19,9 +20,15 @@ import json
 import re
 import sys
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+sys.dont_write_bytecode = True
+from post_text import corrected, flat, repaired
+
 ROOT = Path(__file__).resolve().parents[1]
 manifest = json.loads((ROOT / '_data/migration.json').read_text(encoding='utf-8'))
 output = Path(sys.argv[1]).resolve() if len(sys.argv) > 1 else None
+fixes_file = ROOT / '_originals/corrections.json'
+corrections = json.loads(fixes_file.read_text(encoding='utf-8')) if fixes_file.is_file() else {}
 DISPLAY_WIDTH = re.compile(rb'<img width="\d+" ')
 errors = []
 routes = {}
@@ -50,14 +57,6 @@ def ordered_in(expected, actual):
     actual = iter(actual)
     return all(any(word == value for value in actual) for word in expected)
 
-def characters(content):
-    return re.sub(r'[-\u2192>\x00-\x1f]', '', ''.join(content.words))
-
-def parse(markup):
-    content = Content()
-    content.feed(markup.decode('utf-8'))
-    return content
-
 def image_key(src, page_url):
     url = urlsplit(urljoin('https://sehyeogkim.github.io' + page_url, src))
     return (url.netloc.lower(), unquote(url.path), url.query)
@@ -75,8 +74,13 @@ for post in manifest['posts']:
     if not body or hashlib.sha256(original).hexdigest() != post['body_sha256']:
         errors.append(f"Archived body changed: {post['path']}")
     if kept.is_file() and body:
-        before, after = parse(unedited), parse(body.group(1))
-        if characters(before) != characters(after) or before.images != after.images:
+        fixes = corrections.get(path.name, {})
+        try:
+            before, images = flat(repaired(unedited.decode('utf-8'), fixes.get('markup', [])))
+            same = (corrected(before, fixes.get('spelling', [])), images) == flat(body.group(1).decode('utf-8'))
+        except ValueError:
+            same = False
+        if not same:
             errors.append(f"New layout changed the text or images: {post['path']}")
     try:
         # Migrated front matter is JSON, which is also valid YAML.

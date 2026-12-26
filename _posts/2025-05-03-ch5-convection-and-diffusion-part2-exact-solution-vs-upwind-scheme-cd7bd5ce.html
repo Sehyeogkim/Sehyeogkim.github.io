@@ -5,7 +5,7 @@
   "journal": true,
   "section": "Study",
   "topic": "Computational Fluid Dynamics",
-  "excerpt": "Ch5 Convection and Diffusion - part2 (exact solution vs upwind scheme) 우리가 part1에서 convection term을 새로운 stepwise funciton. upwind ",
+  "excerpt": "우리가 part1에서 convection term을 새로운 stepwise function. upwind scheme 을 토대로, algebraic eq을 도출하였다. 어디까지나 우리가 궁극적으로 하고 있는 differential e",
   "permalink": "/blog/mechanical-engineering/computational-fluid-dynamics/ch5-convection-and-diffusion-part2-exact-solution-vs-upwind-scheme/",
   "study_area": "Mechanical",
   "date": "2025-05-03",
@@ -17,7 +17,7 @@
   "tags": [
     "computational-fluid-dynamics"
   ],
-  "description": "Ch5 Convection and Diffusion - part2 (exact solution vs upwind scheme) 우리가 part1에서 convection term을 새로운 stepwise funciton. upwind ",
+  "description": "우리가 part1에서 convection term을 새로운 stepwise function. upwind scheme 을 토대로, algebraic eq을 도출하였다. 어디까지나 우리가 궁극적으로 하고 있는 differential e",
   "toc": true,
   "math": true,
   "image": {
@@ -27,72 +27,46 @@
   "legacy_html": true
 }
 ---
-{% raw %}<p>Ch5 Convection and Diffusion - part2 (exact solution vs upwind scheme)<br />
-우리가 part1에서 convection term을 새로운 stepwise funciton.<br />
-upwind scheme<br />
-을 토대로, algebriac eq을 도출하였다.<br />
-어디까지나 우리가 궁극적으로 하고 있는<br />
-differential eq -&gt; Algebriac eq은<br />
-approximated Solution이다.<br />
-upwind shceme이 4basic rule은 잘 만족하지만,<br />
-exact solution과 비슷한지도 체크 해보기 위해서,<br />
-우리가 지난시간에 discretize -&gt; integral로 진해하였던<br />
-<img width="380" alt="Ch5 Convection and Diffusion - part2 (exact solution vs upwind scheme)" src="./images/img-001.png" /><br />
-1D Steady convection diffusion Eq.<br />
-의 exact solution을 analytically 구해보자.<br />
-간단하게 적분을 먼저 두번 진행해주자.<br />
-<img width="410" alt="Ch5 Convection and Diffusion - part2 (exact solution vs upwind scheme)" src="./images/img-002.png" /><br />
-여기서, boundary condition을 통해서 계수들을 구해주자.<br />
-<img width="500" alt="Ch5 Convection and Diffusion - part2 (exact solution vs upwind scheme)" src="./images/img-003.png" /><br />
-간단한 Form으로 변환하기 위해서, 다음과 같이 연립해주면<br />
-<img width="290" alt="Ch5 Convection and Diffusion - part2 (exact solution vs upwind scheme)" src="./images/img-004.png" /><br />
-<img width="240" alt="Ch5 Convection and Diffusion - part2 (exact solution vs upwind scheme)" src="./images/img-005.png" /><br />
-Definition of Pecelt number.<br />
-4번 식을 잘 살펴보면 Pecelt number에 따라서 Function profile이 다르게 나타난다.<br />
-<img width="630" alt="Ch5 Convection and Diffusion - part2 (exact solution vs upwind scheme)" src="./images/img-006.png" /><br />
-Pecelt numer -&gt; zero<br />
-<img width="630" alt="Ch5 Convection and Diffusion - part2 (exact solution vs upwind scheme)" src="./images/img-007.png" /><br />
-Peclet number -&gt; + inf.<br />
-<img width="600" alt="Ch5 Convection and Diffusion - part2 (exact solution vs upwind scheme)" src="./images/img-008.png" /><br />
-Peclet number -&gt; - inf<br />
-여기서 Pecelet number 에 따라 4번식을 그래프로 표현하면 다음과 같다<br />
-<img width="470" alt="Ch5 Convection and Diffusion - part2 (exact solution vs upwind scheme)" src="./images/img-009.png" /><br />
-자세히 살펴보면,<br />
-p = 0 -&gt; central difference shceme<br />
-p = -inf, inf 에서가 upwind scheme.<br />
-위 그래프의 Exact solution의 물리적 의미를 이해하기 위해<br />
-Pecelt number를 살펴보면, 아주신기하게도 F,D의 비율이다.<br />
-<img width="200" alt="Ch5 Convection and Diffusion - part2 (exact solution vs upwind scheme)" src="./images/img-010.png" /><br />
-Pe = Convection Strength / Diffusion conductance = F / D<br />
-즉 Pe 가 크다면 -&gt; 대류가 지배적이고,<br />
-작다면 -&gt; diffusion 이 지배적이다.<br />
-물리적의미를 정확하게 상상하면서 이해해보자.<br />
-A -&gt; B로 유체가 흐른다고 가정하자.<br />
-우리는 A,B사이에서 유체의 scalar 값이 A,B각각의 값과의 관계식을 알고 싶다.<br />
-1. 대류가 굉장히 강하다면,<br />
-A-&gt;B로 강한 유체의 흐름이 존재하므로,<br />
-(A,B) interval은 A의 성질을 대부분 띌 것이다.<br />
-즉 대류의 strength 가 강하다 -&gt;<br />
-F&gt;&gt;D<br />
--&gt; large Pe<br />
-따라서, Pe가 굉장히 큰 경우 그래프를 살펴보면<br />
-step wise profile(전부 A의 값을 띔) 이다.<br />
-2. 분산이 굉장히 강하다면,<br />
-이때, 유체가 A에서 B로 흐른다 하더라도, 대류가 약하므로 유체는 방향성을 거의 갖지 않고,<br />
-오히려 분자운동에 의한<br />
-확산<br />
-이 지배적인 메커니즘이 된다.<br />
-따라서<br />
-어느 한쪽 (예: A) 의 특성이 일방적으로 전달되기 어렵고<br />
-,<br />
-A와 B의 상태는<br />
-서로를 향해 섞이면서<br />
-중간값으로 점진적으로 수렴하게 된다.<br />
-이런 물리적 상황에서, A에서 B로의 스칼라 양(예: 온도, 농도 등)은<br />
-거리의 함수로 선형적으로 변화<br />
-하게 되며,<br />
-A와 B를 선형으로 잇는 직선 (linear profile)<br />
-형태를 보인다.<br />
-즉 결론적으로, Upwind scheme(step wise profile)은 대류가 지배적인 상황에서는 잘 맞지만,<br />
-diffusion 이 큰 경우는 central difference scheme(linear profile)에 더 맞다는 것이다.<br />
-그러기에, exact solution을 이용한 새로운 scheme이 존재하며, 다음 Part 에서 이를 바로 살펴보자.</p>{% endraw %}
+{% raw %}<p class="kicker">Ch5 Convection and Diffusion - part2 (exact solution vs upwind scheme)</p>
+<p>우리가 part1에서 convection term을 새로운 stepwise function. <strong>upwind scheme</strong>을 토대로, algebraic eq을 도출하였다.</p>
+<p>어디까지나 우리가 궁극적으로 하고 있는 differential eq → Algebraic eq은 <strong>approximated Solution</strong>이다.</p>
+<p>upwind scheme이 4basic rule은 잘 만족하지만, exact solution과 비슷한지도 체크 해보기 위해서, 우리가 지난시간에 discretize → integral로 진행하였던</p>
+<p><img width="380" alt="Ch5 Convection and Diffusion - part2 (exact solution vs upwind scheme)" src="./images/img-001.png" /></p>
+<p>1D Steady convection diffusion Eq.</p>
+<p>의 <strong>exact solution</strong>을 analytically 구해보자. 간단하게 적분을 먼저 두번 진행해주자.</p>
+<p><img width="410" alt="Ch5 Convection and Diffusion - part2 (exact solution vs upwind scheme)" src="./images/img-002.png" /></p>
+<p>여기서, boundary condition을 통해서 계수들을 구해주자.</p>
+<p><img width="500" alt="Ch5 Convection and Diffusion - part2 (exact solution vs upwind scheme)" src="./images/img-003.png" /></p>
+<p>간단한 Form으로 변환하기 위해서, 다음과 같이 연립해주면</p>
+<p><img width="290" alt="Ch5 Convection and Diffusion - part2 (exact solution vs upwind scheme)" src="./images/img-004.png" /></p>
+<p><img width="240" alt="Ch5 Convection and Diffusion - part2 (exact solution vs upwind scheme)" src="./images/img-005.png" /></p>
+<p>Definition of <strong>Peclet number</strong>.</p>
+<p>4번 식을 잘 살펴보면 Peclet number에 따라서 Function profile이 다르게 나타난다.</p>
+<p><img width="630" alt="Ch5 Convection and Diffusion - part2 (exact solution vs upwind scheme)" src="./images/img-006.png" /></p>
+<p>Peclet number → zero</p>
+<p><img width="630" alt="Ch5 Convection and Diffusion - part2 (exact solution vs upwind scheme)" src="./images/img-007.png" /></p>
+<p>Peclet number → + inf.</p>
+<p><img width="600" alt="Ch5 Convection and Diffusion - part2 (exact solution vs upwind scheme)" src="./images/img-008.png" /></p>
+<p>Peclet number → - inf</p>
+<p>여기서 Peclet number 에 따라 4번식을 그래프로 표현하면 다음과 같다</p>
+<p><img width="470" alt="Ch5 Convection and Diffusion - part2 (exact solution vs upwind scheme)" src="./images/img-009.png" /></p>
+<p>자세히 살펴보면,</p>
+<ul>
+<li>p = 0 → central difference scheme</li>
+<li>p = -inf, inf 에서가 upwind scheme.</li>
+</ul>
+<p>위 그래프의 Exact solution의 물리적 의미를 이해하기 위해 Peclet number를 살펴보면, 아주신기하게도 F,D의 비율이다.</p>
+<p><img width="200" alt="Ch5 Convection and Diffusion - part2 (exact solution vs upwind scheme)" src="./images/img-010.png" /></p>
+<blockquote class="callout callout-yellow" data-icon="💡"><p><strong>Pe = Convection Strength / Diffusion conductance = F / D</strong></p></blockquote>
+<p>즉 Pe 가 크다면 → 대류가 지배적이고, 작다면 → diffusion 이 지배적이다.</p>
+<p>물리적의미를 정확하게 상상하면서 이해해보자. A → B로 유체가 흐른다고 가정하자. 우리는 A,B사이에서 유체의 scalar 값이 A,B각각의 값과의 관계식을 알고 싶다.</p>
+<h2>1. 대류가 굉장히 강하다면,</h2>
+<p>A→B로 강한 유체의 흐름이 존재하므로, (A,B) interval은 A의 성질을 대부분 띌 것이다.</p>
+<p>즉 대류의 strength 가 강하다 → <strong>F&gt;&gt;D</strong> → large Pe</p>
+<p>따라서, Pe가 굉장히 큰 경우 그래프를 살펴보면 <strong>step wise profile</strong>(전부 A의 값을 띔) 이다.</p>
+<h2>2. 분산이 굉장히 강하다면,</h2>
+<p>이때, 유체가 A에서 B로 흐른다 하더라도, 대류가 약하므로 유체는 방향성을 거의 갖지 않고, 오히려 분자운동에 의한 <strong>확산</strong>이 지배적인 메커니즘이 된다.</p>
+<p>따라서 어느 한쪽 (예: A) 의 특성이 일방적으로 전달되기 어렵고, A와 B의 상태는 서로를 향해 섞이면서 중간값으로 점진적으로 수렴하게 된다.</p>
+<p>이런 물리적 상황에서, A에서 B로의 스칼라 양(예: 온도, 농도 등)은 거리의 함수로 선형적으로 변화하게 되며, <strong>A와 B를 선형으로 잇는 직선 (linear profile)</strong> 형태를 보인다.</p>
+<blockquote class="callout callout-yellow" data-icon="💡"><p>즉 결론적으로, Upwind scheme(step wise profile)은 대류가 지배적인 상황에서는 잘 맞지만, diffusion 이 큰 경우는 central difference scheme(linear profile)에 더 맞다는 것이다.</p></blockquote>
+<p>그러기에, exact solution을 이용한 새로운 scheme이 존재하며, 다음 Part 에서 이를 바로 살펴보자.</p>{% endraw %}
