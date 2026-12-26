@@ -67,7 +67,7 @@
 <h2>House holder Algorithm</h2>
 <p>과정은 다음과 같다. 먼저 Householder reflector를 정의한다.</p>
 <p><img width="230" alt="2. QR factorization - part2 (Householder)" src="./images/img-010.png" /></p>
-<p>(방금전에 다루었던, reflector에서 qq* = vv* / ||v|| 으로 바꿔서 표현만 한것)</p>
+<p>(방금전에 다루었던, reflector에서 qq* = vv* / ||v||^2 으로 바꿔서 표현만 한것)</p>
 <p><img width="860" alt="2. QR factorization - part2 (Householder)" src="./images/img-011.png" /></p>
 <p>여기서 reflector에서 v를 우리는 적절히 설정하여, 여기서 A에다가 곱해주면, 첫번째 column vector가 r11 e1. 즉 e2,e3.... en 은 전부 존재하지 않도록 만들어준다.</p>
 <p><img width="340" alt="2. QR factorization - part2 (Householder)" src="./images/img-012.png" /></p>
@@ -125,11 +125,11 @@
 <p><img width="550" alt="2. QR factorization - part2 (Householder)" src="./images/img-033.png" /></p>
 <p>Pseudo code로 작성한 Householder 알고리즘은 다음과 같고,</p>
 <p><img width="740" alt="2. QR factorization - part2 (Householder)" src="./images/img-034.png" /></p>
-<p>전체 연산 count는</p>
+<p>loop당 연산 count는</p>
 <p><img width="240" alt="2. QR factorization - part2 (Householder)" src="./images/img-035.png" /></p>
 <p>loop를 n번 반복하므로, 전체 연산은 m,n에 대한 함수로 다음과 같이 나타낼 수 있다.</p>
 <p><img width="690" alt="2. QR factorization - part2 (Householder)" src="./images/img-036.png" /></p>
-<p>여기서 생각을 해보면, Householder Algorithm으로 우리는 A → H1... HnA → R 최종적으로 R을 도출하였다. 따라서, Q는 R을 통해서 계산을 해주어야함. (두가지 알고리즘이 존재)</p>
+<p>여기서 생각을 해보면, Householder Algorithm으로 우리는 A → Hn... H1A → R 최종적으로 R을 도출하였다. 따라서, Q는 v를 통해서 계산을 해주어야함. (두가지 알고리즘이 존재)</p>
 <p><img width="650" alt="2. QR factorization - part2 (Householder)" src="./images/img-037.png" /></p>
 <blockquote class="callout callout-yellow" data-icon="💡"><p>여기서 Householder Algorithm의 핵심은 <strong>오차 증폭이 일어나지 않는다</strong>는 점이다.</p></blockquote>
 <p>지난시간에 Gram - Schmidt Algorithm에서 floating 수치적 오차로 인해서, 정확히 Q가 완벽한 Orthogonal vector로 구성되지는 않는다는 점을 확인했다.</p>

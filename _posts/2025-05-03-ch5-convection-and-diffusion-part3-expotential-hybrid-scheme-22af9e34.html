@@ -62,7 +62,7 @@
 <p>Exponential scheme에서 마지막에 구한 계수 a_E를 살펴보자.</p>
 <p><img width="210" alt="Ch5 Convection and Diffusion - part3 (Exponential, hybrid scheme)" src="./images/img-011.png" /></p>
 <p>exact solution based coefficient a_E</p>
-<p>ae/De를 Peclet number에 다른 함수로 그려보면 아래와 같다.</p>
+<p>ae/De를 Peclet number에 따른 함수로 그려보면 아래와 같다.</p>
 <p><img width="440" alt="Ch5 Convection and Diffusion - part3 (Exponential, hybrid scheme)" src="./images/img-012.png" /></p>
 <p>즉 위의 그래프가 바로 exact solution이지만, 계산연산이 많으므로 <strong>3구간으로 나눈후 linear function을 각 구간에 대해 정의</strong>한 것이 바로. hybrid scheme.</p>
 <p><img width="580" alt="Ch5 Convection and Diffusion - part3 (Exponential, hybrid scheme)" src="./images/img-013.png" /></p>
@@ -72,8 +72,8 @@
 <p><img width="350" alt="Ch5 Convection and Diffusion - part3 (Exponential, hybrid scheme)" src="./images/img-015.png" /></p>
 <p>같은 방식을 a_W로 똑같이 진행해보면, 우리가 최종적으로 유도하는 algebraic eq은 다음과 같다.</p>
 <p><img width="270" alt="Ch5 Convection and Diffusion - part3 (Exponential, hybrid scheme)" src="./images/img-016.png" /></p>
-<p>당연히 exponential scheme보다 부정확하지만, 연산속도는 훨씬 절감된 방식이다.</p>
-<p>여기서 hybrid 보다는 exponential scheme과 잘 맞음과 동시에, 연산속도는 exponential 보다 작은 hybrid and exponential 사이에있는 scheme을 마지막으로 살펴보자.</p>
+<p>당연히 exponential scheme보다 부정확하지만, 연산량은 훨씬 절감된 방식이다.</p>
+<p>여기서 hybrid 보다는 exponential scheme과 잘 맞음과 동시에, 연산량은 exponential 보다 작은 hybrid and exponential 사이에있는 scheme을 마지막으로 살펴보자.</p>
 <h2>PowerLaw Scheme</h2>
 <p>간단하다, 우리가 exact solution 으로 제작한 exponential form과 최대한 비슷한 함수를 만들면 된다.</p>
 <p>연산을 절약하기 위해서 hybrid scheme에서는 constant, linear function을 사용하였다면, powerlaw scheme에서는 <strong>거듭제곱함수(power law function)</strong>을 사용하는 것이다.</p>
@@ -84,7 +84,7 @@
 <p>수학의 마술로, 한줄로 위. 4 구간함수를 표현가능하다.</p>
 <p><img width="340" alt="Ch5 Convection and Diffusion - part3 (Exponential, hybrid scheme)" src="./images/img-019.png" /></p>
 <p>지금까지 살펴본 내용을 정리해보면,</p>
-<blockquote class="callout callout-yellow" data-icon="💡"><p><strong>Central difference scheme</strong>은 발산 &gt;&gt; 대류일때만 알맞고, <strong>Upwind scheme</strong>은 대류 &gt;&gt; 발산일때만 맞았다.</p></blockquote>
+<blockquote class="callout callout-yellow" data-icon="💡"><p><strong>Central difference scheme</strong>은 확산 &gt;&gt; 대류일때만 알맞고, <strong>Upwind scheme</strong>은 대류 &gt;&gt; 확산일때만 맞았다.</p></blockquote>
 <p>이에 exact solution으로 유도한 (즉, 모든 상황에서 알맞은) <strong>Exponential scheme</strong>을 살펴보았다.</p>
 <p>하지만, 연산이 굉장히 오래걸리기 때문에 exponential scheme과 비슷하지만 이를 구간으로 나누어 단순화한</p>
 <ul>

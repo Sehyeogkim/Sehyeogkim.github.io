@@ -50,7 +50,7 @@
 <p>이제, index notation를 이용하여 아주 자주 쓰이는 기호들을 정의해보자</p>
 <p><img width="280" alt="Ch1 Introduction to Vectors and Tensors - part1" src="./images/img-003.png" /></p>
 <h3>Kronecker Delta, e1,e2,e3 are basis vectors.</h3>
-<p>너무 많이 쓰이는 기호이다. i = j이면 같은 벡터끼리 내적이므로 |e1|이 나오는데, e1은 단위벡터이므로 크기가 1임을 알수 있다. i와 j가 다르면 수직이므로 0인것은 자명하다</p>
+<p>너무 많이 쓰이는 기호이다. i = j이면 같은 벡터끼리 내적이므로 |e1|^2이 나오는데, e1은 단위벡터이므로 크기가 1임을 알수 있다. i와 j가 다르면 수직이므로 0인것은 자명하다</p>
 <p>이 기호가 굉장히 많이 쓰이는 이유는 바로 <strong>Replacement operator</strong>로 작용하기 때문이다.</p>
 <p><img width="720" alt="Ch1 Introduction to Vectors and Tensors - part1" src="./images/img-004.png" /></p>
 <p>즉 i =.j가 아니면 전부 0 이기때문에, 강제로 i = j인 항들만 살아남게 된다. 예를들어 두번째 예시에서, δij ui = uj 즉 i → j로 교체되었다.</p>
@@ -69,7 +69,7 @@
 <p>permutation symbol을 이용해서는 괴상하게 생긴 식들이 굉장히 많다. 침착하게 한개씩 살펴보자.</p>
 <p><img width="510" alt="Ch1 Introduction to Vectors and Tensors - part1" src="./images/img-010.png" /></p>
 <p>일단 우항을 잘 보면, ijk가 중복된다면 무조건 0 임을 알수 있다.</p>
-<p>예를들어 112라고 하면 δ11만 살아남으니까 우항 첫번째만 살아남는다. 거기 안에서 δ12 δ13 - δ13 δ22 = 0 즉 j,k중 1이 들어가기만 하면 무조건 0 임을 알수 있다.</p>
+<p>예를들어 112라고 하면 δ11만 살아남으니까 우항 첫번째만 살아남는다. 거기 안에서 δ12 δ23 - δ13 δ22 = 0 즉 j,k중 1이 들어가기만 하면 무조건 0 임을 알수 있다.</p>
 <p>다시말해 i = 1일때 j,k는 1이 없어야 한다는 것, i = 2일때 jk는 그렇다면? 2가 없어야 할것이다. 그렇다면 i = 1일때, j=k=2라면? j=k가 되는 순간에도 괄호안이 0이라는 사실은 자명하다.</p>
 <p>외울필요는 없고, 저렇게 permutation이 Kronecker Delta와 determinant식으로 표현이 되구나만 인지하면 된다.</p>
 <h3>permutation 2번째 식.</h3>
@@ -82,13 +82,13 @@
 <p>이번에는 ijk, pjk, i p만 다른 경우랑 ijk ijk아예동일한 경우로 계산해보면 다음과 같다.</p>
 <p><img width="310" alt="Ch1 Introduction to Vectors and Tensors - part1" src="./images/img-014.png" /></p>
 <p>이렇게 permutation symbol과 Kronecker Delta와의 다양한 관계식들을 살펴보았다. 외울 필요가 없고 아 그냥 저렇게 관계식으로 쓸수 있구나 정도만 이해하면 될것같다.</p>
-<p>가장 중요한 부분은 바로 <strong>volume을 벡터연산으로 나타내는 것</strong>이다. 밑 사진처럼 기울어진 사면체가 있을때, 각 변을 벡터로 표기하자, u,v,w</p>
+<p>가장 중요한 부분은 바로 <strong>volume을 벡터연산으로 나타내는 것</strong>이다. 밑 사진처럼 기울어진 육면체가 있을때, 각 변을 벡터로 표기하자, u,v,w</p>
 <p><img width="440" alt="Ch1 Introduction to Vectors and Tensors - part1" src="./images/img-015.png" /></p>
 <p>부피는 심플하게 두개의 변을 이루는 벡터를 먼저 외적하여 면적을 만들고, 높이는 만들어진 벡터와 남은 벡터를 내적하면 된다.</p>
 <p><img width="270" alt="Ch1 Introduction to Vectors and Tensors - part1" src="./images/img-016.png" /></p>
 <p>위 벡터식을 우리가 배운 index notation을 활용하면, determinant를 이용하여 나타낼수 있다.</p>
 <p><img width="600" alt="Ch1 Introduction to Vectors and Tensors - part1" src="./images/img-017.png" /></p>
-<p>증명된 이 식은 너무너무 중요하다. <strong>Triple scalar product</strong> of three vector은 해당 벡터들로 이루어진 사면체의 부피를 의미한다.</p>
+<p>증명된 이 식은 너무너무 중요하다. <strong>Triple scalar product</strong> of three vector은 해당 벡터들로 이루어진 육면체의 부피를 의미한다.</p>
 <p><img width="410" alt="Ch1 Introduction to Vectors and Tensors - part1" src="./images/img-018.png" /></p>
 <p>위식은 트리플 스칼라로 불리는 이유는? 결과값이 스칼라니까</p>
 <p>이번에는 결과값이 벡터인 <strong>triple vector product</strong>를 진행해보자. index notation을 이용하면 아주 쉽게 inner product로 찢을수 있다.</p>

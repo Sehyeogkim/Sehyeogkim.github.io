@@ -36,13 +36,13 @@
 </ol>
 <p>(fenics 내부에 parallel computing이 존재)</p>
 <p><img width="620" alt="ch (?) Fenicsx and Parallel Computing" src="./images/img-001.png" /></p>
-<p>영국에서 만든 opensource FEM 연산 library</p>
+<p>미국, 스웨덴에서 만든 opensource FEM 연산 library</p>
 <p>https://fenicsproject.org/</p>
 <p>FEniCS<br />
 Open-source finite element library<br />
 fenicsproject.org</p>
 <p>우리가 지금 풀고 있는 FEM문제를 open source code 로 공개한 꽤 각광받고 있는 library이다.</p>
-<p>2003년부터 University of Cambridge LAB에서부터 개발되어 왔고, 주로 Solid mechanics structure problem을 풀다가, 지금은 Heat, Navier Stokes, ElectroMagnetic equation까지 확장하여, <strong>PDE를 FEM으로 푸는 library</strong>로 확장되었다.</p>
+<p>2003년부터 University of Chicago, Chalmers LAB에서부터 개발되어 왔고, 주로 Solid mechanics structure problem을 풀다가, 지금은 Heat, Navier Stokes, ElectroMagnetic equation까지 확장하여, <strong>PDE를 FEM으로 푸는 library</strong>로 확장되었다.</p>
 <p>전체 workflow는 다음과 같다.</p>
 <p><img alt="ch (?) Fenicsx and Parallel Computing" src="./images/img-002.png" /></p>
 <ol>
@@ -101,9 +101,9 @@ docs.fenicsproject.org</p>
 <p>Ch8. Krylov subspace<br />
 Ax = b풀고있다 우리는. #푸는방식direct method → classical iterative method → 를 지나서, Krylov subspace iterative method에 도착하였다. Motivation:우리가 기존에 풀던 classical iterative method는 sparse large matrix를 풀기<br />
 jeffdissel.tistory.com</p>
-<p>가장 대표적인 Krylov subspace method → Preconditioner Conjugate gradient or GMRES 이 두가지를 가장 많이 사용</p>
+<p>가장 대표적인 Krylov subspace method → Preconditioned Conjugate gradient or GMRES 이 두가지를 가장 많이 사용</p>
 <p><img width="860" alt="ch (?) Fenicsx and Parallel Computing" src="./images/img-016.png" /></p>
-<p>이미 굉장한 수학적? 개발자들이 연산하는 C++ package를 개발해 왔고, 그중에 <strong>PETSc</strong>를 피닉스는 사용한다.</p>
+<p>이미 굉장한 수학적? 개발자들이 연산하는 C package를 개발해 왔고, 그중에 <strong>PETSc</strong>를 피닉스는 사용한다.</p>
 <p><img width="860" alt="ch (?) Fenicsx and Parallel Computing" src="./images/img-017.png" /></p>
 <p>이 라이브러리의 핵심은 단순히 GMRES, PCG를 쓰는게 아니라, <strong>병렬연산에 최적화</strong>되어 있다는 점이다. 사실 병렬연산 진행은 OPEN MPI package를 통해 실행을 한다.</p>
 <p><img alt="ch (?) Fenicsx and Parallel Computing" src="./images/img-018.png" /></p>

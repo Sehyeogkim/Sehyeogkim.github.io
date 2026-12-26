@@ -38,9 +38,9 @@
 <li>part1 - Gram Schmidt</li>
 <li>part2 - HouseHolder</li>
 </ul>
-<p>지난 시간에 2가지 방법들을 so far 다루었고. 이번에는 마지막 방법 <strong>Given QR method</strong>를 활용하여 QR분해를 실행해보자. (비교적 간단하다)</p>
+<p>지난 시간에 2가지 방법들을 so far 다루었고. 이번에는 마지막 방법 <strong>Givens QR method</strong>를 활용하여 QR분해를 실행해보자. (비교적 간단하다)</p>
 <p>큰틀은, HouseHolder와 동일하다. A(m x n) 에서 시작하여 Reflector를 이용하여 순차적으로 e1성분만 남겨서 최종적인 R matrix를 만드는 것이 Householder 의 메인 idea였다.</p>
-<blockquote class="callout callout-yellow" data-icon="💡"><p>Given QR method의 아이디어는 <strong>Reflector → Rotator로 전환</strong>하는것.</p></blockquote>
+<blockquote class="callout callout-yellow" data-icon="💡"><p>Givens QR method의 아이디어는 <strong>Reflector → Rotator로 전환</strong>하는것.</p></blockquote>
 <p>단순하다 e1성분만 남기는게 목표인데 그 목표를 회전으로 달성하는것.</p>
 <p>아주 간단한 예시로 실현가능성을 살펴보자.</p>
 <p><img alt="2. QR Factorization - part3 (Givens QR method)" src="./images/img-003.png" /></p>
@@ -52,7 +52,7 @@
 <p><img width="440" alt="2. QR Factorization - part3 (Givens QR method)" src="./images/img-006.png" /></p>
 <p>자 이제 우리는 Rotator를 다음과 같이 제작하면, 특정 부분만 회전 시킬 수 있게 된다.</p>
 <p><img width="860" alt="2. QR Factorization - part3 (Givens QR method)" src="./images/img-007.png" /></p>
-<p>위 원리를 가지고 Given QR Factorization Algorithm을 Pseudo code로 작성하면 다음과 같다.</p>
+<p>위 원리를 가지고 Givens QR Factorization Algorithm을 Pseudo code로 작성하면 다음과 같다.</p>
 <p><img width="670" alt="2. QR Factorization - part3 (Givens QR method)" src="./images/img-008.png" /></p>
 <p>쉽게 말해서, A (m x n ) 행렬에서 첫번째 column은 row m부터 2번째 까지 전부 rotator를 활용하여 0 로 만들어준다.</p>
 <p><img width="590" alt="2. QR Factorization - part3 (Givens QR method)" src="./images/img-009.png" /></p>

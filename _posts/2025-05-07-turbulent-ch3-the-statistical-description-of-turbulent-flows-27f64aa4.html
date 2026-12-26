@@ -47,7 +47,7 @@
 <p>먼저, <strong>평균</strong>의 정의는 직관적으로 아래와 같이 정의할 수 있다.</p>
 <p><img width="220" alt="[Turbulent] ch3 - The statistical description of turbulent flows" src="./images/img-006.png" /></p>
 <p>Definition of Mean by using PDF</p>
-<p>Random variable U로 이루어진 함수의 평균도 아래와 같이 정의되고, key point in here is that U의 PDF F(v)를 그대로 사용한다는점.</p>
+<p>Random variable U로 이루어진 함수의 평균도 아래와 같이 정의되고, key point in here is that U의 PDF f(v)를 그대로 사용한다는점.</p>
 <p><img width="270" alt="[Turbulent] ch3 - The statistical description of turbulent flows" src="./images/img-007.png" /></p>
 <p>Mean of Function of 'U'</p>
 <p>어떠한 random variable이 평균으로부터 얼마나 떨어졌는가를 나타내는 <strong>fluctuation</strong></p>
@@ -87,8 +87,8 @@
 <p><img width="640" alt="[Turbulent] ch3 - The statistical description of turbulent flows" src="./images/img-020.png" /></p>
 <p>각 확률변수에 대해 Fluctuation u1,u2의 물리적 의미는</p>
 <ul>
-<li>u1 - 확률변수 V1이 평균으로부터 얼마나 떨어졌는가를 나타내고,</li>
-<li>u2 - 확률변수 V2가 평균으로부터 얼마나 떨어졌는지를 나타낸다.</li>
+<li>u1 - 확률변수 U1이 평균으로부터 얼마나 떨어졌는가를 나타내고,</li>
+<li>u2 - 확률변수 U2가 평균으로부터 얼마나 떨어졌는지를 나타낸다.</li>
 </ul>
 <p>따라서, 그 두개의 곱을 전체 영역에 대해서 u1*u2의 평균을 적분한 값, cov(U1,U2)가 크다면 두 (U1,U2)는 전체적으로 평균으로부터 멀리 떨어져 있는 분포라는 것을 의미한다.</p>
 <p>뿐만 아니라, <strong>cov(U1,U2) &lt; 0 이라면</strong>, 평균으로부터 떨어진 방향이 보통 두 변수가 다르다는 점을 의미한다.</p>
@@ -96,7 +96,7 @@
 <p>이제 위 cov(U1,U2)값을 표준화하여 -1,1사이의 값을 가지게 하는 <strong>correlation coefficient</strong>는 다음과 같이 정의된다.</p>
 <p><img width="230" alt="[Turbulent] ch3 - The statistical description of turbulent flows" src="./images/img-021.png" /></p>
 <h2>Conditional PDF</h2>
-<p>고등학교때 배웠던 개념이다, 즉, U1 = V1인 상황에서 V2의 확률분포 PDF를 구하는 것이다.</p>
+<p>고등학교때 배웠던 개념이다, 즉, U1 = V1인 상황에서 U2의 확률분포 PDF를 구하는 것이다.</p>
 <p><img width="280" alt="[Turbulent] ch3 - The statistical description of turbulent flows" src="./images/img-022.png" /></p>
 <h2>Normal and Joint normal distribution</h2>
 <p>Random Variable U(velocity)가 있다고 하자. 여기서, 우리는 U를 여러번 측정 하고자 한다.</p>
@@ -126,7 +126,7 @@
 <p>여기서 만약에, U벡터의 모든 성분 random variable들이 normally distributed 하다면, 우리는 U벡터는 joint normal distributed하다고 정의하고, Joint PDF는 다음의 형태로 정의할 수 있다.</p>
 <p><img width="470" alt="[Turbulent] ch3 - The statistical description of turbulent flows" src="./images/img-031.png" /></p>
 <p>여기서 Covariance Matrix를 조금더 분석해보고 이번 글을 마무리하자.</p>
-<p>C는 symmetric tensor임은 자명하다 &lt;uiuj&gt;같은 벡터끼리의 tensor product이므로, 따라서, 우리는 <strong>diagonal decomposition</strong>을 아래와 같이 진행할 수 있다. (A는 eigen vector 로 이루어진 orthonormal vector, 우항은 eigen values로 이루어진 대각행렬)</p>
+<p>C는 symmetric tensor임은 자명하다 &lt;uiuj&gt;같은 벡터끼리의 tensor product이므로, 따라서, 우리는 <strong>diagonal decomposition</strong>을 아래와 같이 진행할 수 있다. (A는 eigen vector 로 이루어진 orthonormal matrix, 우항은 eigen values로 이루어진 대각행렬)</p>
 <p><img width="170" alt="[Turbulent] ch3 - The statistical description of turbulent flows" src="./images/img-032.png" /></p>
 <p><img width="290" alt="[Turbulent] ch3 - The statistical description of turbulent flows" src="./images/img-033.png" /></p>
 <p>Diagonal Matrix composed w/ the eigen values of C</p>

@@ -41,7 +41,7 @@
 <p>가지고 있는 데이터의 <strong>boundary 밖의 정보</strong>에 대해서 불확실성이 크다.</p>
 <p><img width="720" alt="Physics Informed Neural Network (PINN) &amp; Operator Learning" src="./images/img-003.png" /></p>
 <p>위 그림을 보면, interpolation부분을 데이터를 가지고 학습했다고 가정하자. 이외의 실제 데이터가 빨간색과 같을지라도, Neural network는 regression을 통해 가지고 있는 데이터를 통한 최적의 파란색 답을 도출할 것이다.</p>
-<blockquote class="callout callout-yellow" data-icon="💡"><p>이에, 가지고 있는 데이터와 더해서, 만족해야하는 physical equation이 존재한다면, 그것도 만족하도록 구성한 모델이 바로, Physical Informed Neural Network(PINN)이다.</p></blockquote>
+<blockquote class="callout callout-yellow" data-icon="💡"><p>이에, 가지고 있는 데이터와 더해서, 만족해야하는 physical equation이 존재한다면, 그것도 만족하도록 구성한 모델이 바로, Physics Informed Neural Network(PINN)이다.</p></blockquote>
 <p><img width="580" alt="Physics Informed Neural Network (PINN) &amp; Operator Learning" src="./images/img-004.png" /></p>
 <p>위에서 보이는 것처럼, x,t로 부터 <strong>u를 먼저 도출</strong>하고, u에 differential operation을 진행 해준후, PDE, BC, IC 을 만족하는지 Loss값을 계산하여 손실함수가 적어지도록 가중치들을 수정하는 작업을 진행한다.</p>
 <p>여기서 크게 손실함수는 가지고 있는 정보에 따라서, DATA, Governing Equations, Boundary condition, Initial condition 이렇게 구분지을 수 있다.</p>
@@ -75,7 +75,7 @@
 u: 각 위치에 initial or boundary condition<br />
 t = t(y), y에관한 함수.</p>
 <p><img width="860" alt="Physics Informed Neural Network (PINN) &amp; Operator Learning" src="./images/img-010.png" /></p>
-<p>즉, y,u를 쪼갠후, 각자의 network에 집어 넣는다. Branch network, Trunk network 결국 둘다 p개의 어떠한 계수를 Output한다. 이후에, 합성곱을 통해서 G라는 최종함수가 도출된다.</p>
+<p>즉, y,u를 쪼갠후, 각자의 network에 집어 넣는다. Branch network, Trunk network 결국 둘다 p개의 어떠한 계수를 Output한다. 이후에, 내적을 통해서 G라는 최종함수가 도출된다.</p>
 <p>여기서 핵심은 t = t(y), G = G(y)라는 점이다 즉, 최종 Output한 함수는 위 그림처럼 각 위치에 따른, 사용자가 원하는 정보를 output해준다.</p>
 <p>정리해보면,</p>
 <blockquote class="callout callout-yellow" data-icon="💡"><p>어떠한 boundary condition(특정 한정된 위치에서의 함수값, u(x)) → 전체 domain에서의 함수값(G(y))를 예측하는 게 바로 DEEP ONET 이었다.</p></blockquote>

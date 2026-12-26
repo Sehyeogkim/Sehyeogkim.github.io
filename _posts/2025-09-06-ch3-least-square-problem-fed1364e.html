@@ -49,7 +49,7 @@
 <p><img width="860" alt="3. Least Square Problem" src="./images/img-007.png" /></p>
 <p>즉, b를 range(A)위의 벡터와 그렇지 않은(orthogonal한) 벡터로 쪼개주고,</p>
 <p><img width="250" alt="3. Least Square Problem" src="./images/img-008.png" /></p>
-<p>null(A) 에 존재하는 = range(A)에 Orthogonal 한 벡터를 <strong>Residual vector: r</strong>로 정의한다.</p>
+<p>null(A*) 에 존재하는 = range(A)에 Orthogonal 한 벡터를 <strong>Residual vector: r</strong>로 정의한다.</p>
 <p><img width="420" alt="3. Least Square Problem" src="./images/img-009.png" /></p>
 <p>결국, Least Square Problem을 재해석하면,</p>
 <blockquote class="callout callout-yellow" data-icon="💡"><p>"we wanna find the x that minimizes the <strong>Residual vector(r)</strong>, which is orthogonal to the range(A)"</p></blockquote>
@@ -85,7 +85,7 @@
 <p>또 다른 방법으로는,</p>
 <p><img alt="3. Least Square Problem" src="./images/img-020.png" /></p>
 <h2>(normal Equation)</h2>
-<p>A*A는 Positive Definite Matrix이므로 역행렬이 무조건 존재한다. 따라서, 우리가 다음과 같이 <strong>A+: Pseudoinverse of A</strong> 를 만들어 줄 수 있다</p>
+<p>A가 full rank면 A*A는 Positive Definite Matrix이므로 역행렬이 무조건 존재한다. 따라서, 우리가 다음과 같이 <strong>A+: Pseudoinverse of A</strong> 를 만들어 줄 수 있다</p>
 <p><img width="330" alt="3. Least Square Problem" src="./images/img-022.png" /></p>
 <p>결국 우리가 풀고자 하는 문제를, 다음과 같이 재 표현 할수 있고 비교적 쉽게 x를 구할 수가 있다는 것.</p>
 <p><img width="860" alt="3. Least Square Problem" src="./images/img-023.png" /></p>

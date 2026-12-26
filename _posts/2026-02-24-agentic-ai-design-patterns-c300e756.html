@@ -90,7 +90,7 @@
 <li>표현 다듬기</li>
 </ul>
 <p>이 과정을 반복하면서 점점 완성도를 높인다.</p>
-<h2>Coordinate pattern</h2>
+<h2>Coordinator pattern</h2>
 <p><img width="580" alt="🎐 Agentic AI - design patterns" src="./images/img-008.png" /></p>
 <p>이번에도 parallel pattern과 굉장히 비슷하게 생겼지만, dynamically routes request라는 차이점이 존재한다.</p>
 <p>즉, Coordinator 패턴은 <strong>AI 모델이 오케스트레이션을 한다. 라는 점이 강력한 차이점이다.</strong></p>
@@ -105,7 +105,7 @@
 <blockquote class="callout callout-yellow" data-icon="💡"><p>Coordinator = “지휘관이 상황 보고 적절한 부대만 투입”</p></blockquote>
 <h2>Hierarchical task decomposition pattern</h2>
 <p><img width="760" alt="🎐 Agentic AI - design patterns" src="./images/img-009.png" /></p>
-<p>Coordinate pattern에서 한단계 더 나아가서, 계층구조인 <code>subsubagent</code> 까지 제작을 할 수가 있다. 위의 coordinator와 비교해보자.</p>
+<p>Coordinator pattern에서 한단계 더 나아가서, 계층구조인 <code>subsubagent</code> 까지 제작을 할 수가 있다. 위의 coordinator와 비교해보자.</p>
 <table header-row="true">
 <tr>
 <td>구분</td>
@@ -235,7 +235,7 @@
 <li>사용자가 고객 환불 에이전트에게 요청을 보낸다. (고객이 지금 환불 대상인지 판별)</li>
 <li>코디네이터의 커스텀 로직은 먼저 병렬 검증 에이전트(parallel verifier agent)를 호출한다. (subagent 동시 실행)
 <ul>
-<li>구매자 검증 에이전트 (purchaser verifier agent)</li>
+<li>구매 검증 에이전트 (purchase verifier agent)</li>
 <li>환불 자격 검증 에이전트 (refund eligibility agent)</li>
 </ul></li>
 <li>두 에이전트의 결과가 수집되면, 코디네이터 에이전트는 도구(tool)를 실행하여 해당 요청이 환불 대상에 해당하는지 최종적으로 확인한다.</li>

@@ -42,7 +42,7 @@
 <p>만약에 v와 Pv가 다르다면?? Pv - v = 벡터 b라고 정의하면, 그렇다면, P b = 0 이 나오게 된다</p>
 <p><img width="860" alt="2. QR Factorization - part1 (Gram Schmidt)" src="./images/img-004.png" /></p>
 <p>즉 null의 정의에 따라서 null(P) = b = Pv - v</p>
-<p>자 위 2,3 성질을 자세히 살펴보면, v = Pv 이거나 v != Pv이렇게 두가지 경우로 v는 분리가 되고, 각각의 경우 range(P), null(P)임을 증명하였다.</p>
+<p>자 위 2,3 성질을 자세히 살펴보면, v = Pv 이거나 v != Pv이렇게 두가지 경우로 v는 분리가 되고, 각각의 경우 v는 range(P), Pv - v는 null(P)임을 증명하였다.</p>
 <p>따라서, 우리는 <strong>P가 벡터들을 두 공간으로 나눈다</strong>는 사실을 알 수 있다. 왜냐하면 null(P)이면서 range(P)는 정의상 불가능하므로,</p>
 <p><img width="860" alt="2. QR Factorization - part1 (Gram Schmidt)" src="./images/img-005.png" /></p>
 <p>즉 P는 range(P) 공간으로 벡터를 mapping하는 matrix라는 것.</p>
@@ -71,10 +71,10 @@
 <p><img width="220" alt="2. QR Factorization - part1 (Gram Schmidt)" src="./images/img-014.png" /></p>
 <p><img width="860" alt="2. QR Factorization - part1 (Gram Schmidt)" src="./images/img-015.png" /></p>
 <p><img width="220" alt="2. QR Factorization - part1 (Gram Schmidt)" src="./images/img-014.png" /></p>
-<p>projector and its conjugate</p>
+<p>projector and its complement</p>
 <p><img width="860" alt="2. QR Factorization - part1 (Gram Schmidt)" src="./images/img-015.png" /></p>
 <p>위 두 matrix를 이용해서 우리는 x를 분해할 수 있다.</p>
-<p>여기서 null(P) 우리가 orthogonal to P space (null(P)) 를 기준으로 P를 반사하여, <strong>Reflection</strong>이라는 과정으로 새로운 벡터를 정의할 수 있다. (추후에 쓰임, 그냥 정의만 알아두자)</p>
+<p>여기서 null(P) 우리가 orthogonal to P space (null(P)) 를 기준으로 x를 반사하여, <strong>Reflection</strong>이라는 과정으로 새로운 벡터를 정의할 수 있다. (추후에 쓰임, 그냥 정의만 알아두자)</p>
 <p><img width="860" alt="2. QR Factorization - part1 (Gram Schmidt)" src="./images/img-016.png" /></p>
 <p>Now we reach to the QR Factorization the main topic....</p>
 <p>QRfactorization의 핵심은 A를 우리가 Q,R두개의 matrix로 분해하는 작업이다. 단순히 분해가 아니라 안에 핵심적인 의미는</p>
@@ -92,7 +92,7 @@
 <p><img width="590" alt="2. QR Factorization - part1 (Gram Schmidt)" src="./images/img-021.png" /></p>
 <p>먼저 우리는 첫번째 직교벡터 q1을 구할수 있고, 그 계수 r11도 도출가능하다.</p>
 <p><img width="460" alt="2. QR Factorization - part1 (Gram Schmidt)" src="./images/img-022.png" /></p>
-<p>두번째 과정은 a2에서 v1성분을 제거하고 normalize하여 새로운 v2를 정의하는 것.</p>
+<p>두번째 과정은 a2에서 v1성분을 제거하고 normalize하여 새로운 q2를 정의하는 것.</p>
 <p><img width="860" alt="2. QR Factorization - part1 (Gram Schmidt)" src="./images/img-023.png" /></p>
 <p>j = 2</p>
 <p>And normalize this.</p>

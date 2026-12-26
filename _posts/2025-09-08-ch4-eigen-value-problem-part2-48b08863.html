@@ -47,10 +47,10 @@ jeffdissel.tistory.com</p>
 <p><img width="700" alt="4. Eigen Value Problem - part2" src="./images/img-003.png" /></p>
 <p>지난시간에 다루었던, similarity transformation에서 파생된 분해들은...</p>
 <p><img width="380" alt="4. Eigen Value Problem - part2" src="./images/img-004.png" /></p>
-<p>(diagonal Matrix: Sigma)</p>
-<p>조건: A는 non singular Matrix</p>
+<p>(diagonal Matrix: Lambda)</p>
+<p>조건: A는 diagonalizable Matrix</p>
 <p><img width="460" alt="4. Eigen Value Problem - part2" src="./images/img-005.png" /></p>
-<p>(diagonal Matrix: Sigma)</p>
+<p>(diagonal Matrix: Lambda)</p>
 <p>조건: A is normal (Hermitian, skew-Hermitian, or unitary)</p>
 <p>전부 A가 특정 Matrix이어야 위 분해들이 가능했지만, <strong>Schur Factorization은 모든 Square Matrix에 대해 가능</strong>하다는 점이 핵심이다.</p>
 <p>따라서, "Most of the general purpose eigenvalue algorithms in use today proceed by computing the Schur factorization"</p>
@@ -96,16 +96,16 @@ jeffdissel.tistory.com</p>
 <p><img width="160" alt="4. Eigen Value Problem - part2" src="./images/img-014.png" /></p>
 <p><img width="180" alt="4. Eigen Value Problem - part2" src="./images/img-013.png" /></p>
 <p><img width="160" alt="4. Eigen Value Problem - part2" src="./images/img-014.png" /></p>
-<p>아주 특이하게도 위의 성질을 띈다. 이제 이를 A1과 곱한 행렬을 A(1/2)라고 편의상 정의하자.</p>
+<p>아주 특이하게도 위의 성질을 띈다. 이제 이를 A와 곱한 행렬을 A(1/2)라고 편의상 정의하자.</p>
 <p><img width="320" alt="4. Eigen Value Problem - part2" src="./images/img-015.png" /></p>
-<p>(1,1) (2,1)를 제외하고 1 행의 원소는 0.</p>
+<p>(1,1) (2,1)를 제외하고 1 열의 원소는 0.</p>
 <p>이제 우리는 Similarity Transformation을 해주기 위해서. Q1* = Q1을 뒤에 추가로 곱해준다.</p>
 <p><img width="170" alt="4. Eigen Value Problem - part2" src="./images/img-016.png" /></p>
 <p><img width="570" alt="4. Eigen Value Problem - part2" src="./images/img-017.png" /></p>
 <p><img width="170" alt="4. Eigen Value Problem - part2" src="./images/img-016.png" /></p>
 <p><img width="570" alt="4. Eigen Value Problem - part2" src="./images/img-017.png" /></p>
-<p>자 앞뒤로 Q1(1st reflector)를 곱해준 결과, <strong>1행의 1열, 2열을 제외하고 모두 0으로 전환</strong>되었다. (여기까지가 1st iteration)</p>
-<p>HouseHolder Algorithm과 동일하다. 이제, 2행의 1,2,3열 제외 전부 0을 만들어 주기 위해, 2nd reflector를 다음과 같이 정의한다.</p>
+<p>자 앞뒤로 Q1(1st reflector)를 곱해준 결과, <strong>1열의 1행, 2행을 제외하고 모두 0으로 전환</strong>되었다. (여기까지가 1st iteration)</p>
+<p>HouseHolder Algorithm과 동일하다. 이제, 2열의 1,2,3행 제외 전부 0을 만들어 주기 위해, 2nd reflector를 다음과 같이 정의한다.</p>
 <p><img width="290" alt="4. Eigen Value Problem - part2" src="./images/img-018.png" /></p>
 <p>이후 A1(1st iteration result)의 앞에 먼저곱해주면. (Q hat 2 b2는 사실상 e1방향만 살아남고 나머지는 0으로 회전된 벡터이다)</p>
 <p><img width="430" alt="4. Eigen Value Problem - part2" src="./images/img-019.png" /></p>
@@ -122,7 +122,7 @@ jeffdissel.tistory.com</p>
 <p>그리고 총 연산수는 다음과 같다.</p>
 <p><img width="620" alt="4. Eigen Value Problem - part2" src="./images/img-025.png" /></p>
 <hr />
-<p>여기서 만약에 A = A* (Conjugate of A)인 <strong>Hermitian Matrix</strong>라면?</p>
+<p>여기서 만약에 A = A* (Conjugate transpose of A)인 <strong>Hermitian Matrix</strong>라면?</p>
 <p>연산수는 당연히 절반으로 줄어들고, 대칭으로 0 이 계속해서 되는 것을 알 수 있다.</p>
 <p><img width="860" alt="4. Eigen Value Problem - part2" src="./images/img-026.png" /></p>
 <hr />
@@ -145,10 +145,10 @@ jeffdissel.tistory.com</p>
 <p><img width="140" alt="4. Eigen Value Problem - part2" src="./images/img-030.png" /></p>
 <p>그리고 eigenvalue보존을 위한 similarity Transformation을 위해서, 뒤에 Q0를 다시 곱해주어야한다.</p>
 <p><img width="570" alt="4. Eigen Value Problem - part2" src="./images/img-031.png" /></p>
-<p>여기서 재밌는 사실은, 원래계획과 다르게 Q0를 뒤에 곱해주면, 이렇게 0으로 1행의 off diagonal term이 전부 바뀌는게 아니라 새로운 <strong>non zero term (Bulge)</strong>가 생성이 된다.</p>
+<p>여기서 재밌는 사실은, 원래계획과 다르게 Q0를 뒤에 곱해주면, 이렇게 0으로 1열의 off diagonal term이 전부 바뀌는게 아니라 새로운 <strong>non zero term (Bulge)</strong>가 생성이 된다.</p>
 <p><img width="290" alt="4. Eigen Value Problem - part2" src="./images/img-032.png" /></p>
 <p>+: Bulge</p>
-<p>bulge를 일단 무시하고, 그다음 2행의 off diagonal term을 0로 만들어 주는 Reflector Q23를 제작한 후에, 위 Matrix에 곱해주면,</p>
+<p>bulge를 일단 없애려고, 그다음 1열의 bulge term을 0로 만들어 주는 Reflector Q23를 제작한 후에, 위 Matrix에 곱해주면,</p>
 <p><img width="140" alt="4. Eigen Value Problem - part2" src="./images/img-033.png" /></p>
 <p>신기하게도, <strong>Bulge가 이동한다.</strong></p>
 <p><img width="240" alt="4. Eigen Value Problem - part2" src="./images/img-034.png" /></p>
@@ -163,11 +163,11 @@ jeffdissel.tistory.com</p>
 <p><img width="310" alt="4. Eigen Value Problem - part2" src="./images/img-038.png" /></p>
 <p>Q0를 이용하여 H를 변형시키면 다음과 같이 bulge가 생성된다.</p>
 <p><img width="610" alt="4. Eigen Value Problem - part2" src="./images/img-039.png" /></p>
-<p>이제 기존에서와 같이 2행의 offdiagonal term을 0으로 만들 reflector를 다음과 같이 설정하고, 똑같이 곱해주자.</p>
+<p>이제 기존에서와 같이 1열의 bulge term을 0으로 만들 reflector를 다음과 같이 설정하고, 똑같이 곱해주자.</p>
 <p><img width="210" alt="4. Eigen Value Problem - part2" src="./images/img-040.png" /></p>
-<p>Q1 = G1으로 양옆에 곱해주면, 다음과같이 1행은 다시 bulge가 사라졌고, 오히려 2행에 bulge가 새롭게 생긴 것을 알 수 있다.</p>
+<p>Q1 = G1으로 양옆에 곱해주면, 다음과같이 1열은 다시 bulge가 사라졌고, 오히려 2열에 bulge가 새롭게 생긴 것을 알 수 있다.</p>
 <p><img width="750" alt="4. Eigen Value Problem - part2" src="./images/img-041.png" /></p>
-<p>여기서 중요한점은 기존의 H와 방금 H2의 1행 off diagonal term을 잘 살펴보자.</p>
+<p>여기서 중요한점은 기존의 H와 방금 H2의 1열 off diagonal term을 잘 살펴보자.</p>
 <p><img width="300" alt="4. Eigen Value Problem - part2" src="./images/img-035.png" /></p>
 <p>기존 <strong>3 → 2.485461로 감소</strong> 한 것을 알 수 있다.</p>
 <p>즉, bulge라는 숫자는 계속해서 오른쪽 밑으로 밑으로 iteration이 진행하면서 이동하다가, 결국 마지막에는 마지막행 diagonal term으로 흡수되지만, (사라지지만) 그 bulge값의 출처는 사실상 offdiagonal term들에서 나왔음을 알 수 있다.</p>

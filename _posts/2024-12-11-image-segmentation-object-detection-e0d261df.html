@@ -46,7 +46,7 @@
 <p>위 모델 구조를 살펴보면, 전부 동일하지만 FCN의 경우 <strong>skip connection</strong>즉 이전 block에서의 정보가 추후 block에 input으로 들어간다. 이는 우리가 Residual Network 에서 배운 것과 동일하다.</p>
 <p><img width="620" alt="Image Segmentation, Object detection." src="./images/img-005.png" /></p>
 <p>a residual network block</p>
-<p>이전 정보를 가져와서 output과 연결시키는 작업이다. FCN에서는 이렇게 함으로써 feature의 갯수가 줄어들면 spatial 정보도 줄어드는데 이를 이전 x를 가지고 옴으로써 해결한다.</p>
+<p>이전 정보를 가져와서 output과 연결시키는 작업이다. FCN에서는 이렇게 함으로써 feature map의 크기가 줄어들면 spatial 정보도 줄어드는데 이를 이전 x를 가지고 옴으로써 해결한다.</p>
 <p><img width="860" alt="Image Segmentation, Object detection." src="./images/img-006.png" /></p>
 <h2>[Object Detection]</h2>
 <p>이번에는 같은 목적이지만, 더 간단하게 모든 픽셀을 다 계산하지 않고, bounding box를 활용하여, <strong>물체의 위치 + 분류</strong> 2가지 작업을 진행하는 Object detection에 대해서 알아보자.</p>

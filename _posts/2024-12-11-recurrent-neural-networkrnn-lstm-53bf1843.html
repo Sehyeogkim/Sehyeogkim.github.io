@@ -58,7 +58,7 @@
 <p>구체적으로, LSTM이 정확히 어떤 구조의 flow로 선택적으로 정보를 저장하는지 살펴보자.</p>
 <p>기본적인 RNN time: t일때, 연산과정에서부터 시작해보자. 밑의 사진처럼, 2개의 정보 이전시간의 latent 정보[ h_(t-1) ] , 현재 input data [x_t] 를 가지고, 현재 시간의 output [h_t]를 predict하는 구조이다.</p>
 <p><img width="700" alt="Recurrent Neural Network(RNN) &amp; LSTM" src="./images/img-008.png" /></p>
-<p>여기서 <strong>Forgetting gate</strong>를 추가해보자. 바로, x_t, h_t-1중에서 선택적으로 어느 정보를 지울지를 학습한다.</p>
+<p>여기서 <strong>Forgetting gate</strong>를 추가해보자. 바로, x_t, h_t-1을 가지고 선택적으로 어느 정보를 지울지를 학습한다.</p>
 <p><img width="720" alt="Recurrent Neural Network(RNN) &amp; LSTM" src="./images/img-009.png" /></p>
 <p>여기에 더하여, 최종적으로 prediction으로 선택적으로 보내기 위한 <strong>selection gate</strong>도 설치한다.</p>
 <p><img width="700" alt="Recurrent Neural Network(RNN) &amp; LSTM" src="./images/img-010.png" /></p>

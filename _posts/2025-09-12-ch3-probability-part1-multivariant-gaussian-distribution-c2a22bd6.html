@@ -39,12 +39,12 @@
 <p>여기서 위 그래프의 퍼짐 정도를 우리는 cov(i,j) covariance of i, j 라고 부른다는 것.</p>
 <p>한편, covariance의 정의를 그대로 이용하면, 다음 식이 나온다. (추후에 쓰임)</p>
 <p><img width="280" alt="ch3 Probability - part1 - Multivariate Gaussian Distribution" src="./images/img-004.png" /></p>
-<p>여기서, 이제 우리는 normalize 작업으로 X,Y의 원래의 공분산으로 나누어 주면, 우리는 <strong>correlation Matrix</strong>를 얻을 수 있다.</p>
+<p>여기서, 이제 우리는 normalize 작업으로 X,Y의 원래의 표준편차로 나누어 주면, 우리는 <strong>correlation Matrix</strong>를 얻을 수 있다.</p>
 <p><img width="440" alt="ch3 Probability - part1 - Multivariate Gaussian Distribution" src="./images/img-005.png" /></p>
 <p>즉, 원래 X,Y의 분포를 기준으로 공통분포는 얼마나 퍼졌는지를 나타내는 것이다. (standard normal distribution과 동일하다, 비교하기쉬워짐)</p>
 <p>Correlation을 직관적으로 이해하기 위해서, 아래그림을 살펴보자. Corr(x,y) 어떤 두 변수의 값을 plot하고, 상관관계를 구한 그림.</p>
 <p><img width="860" alt="ch3 Probability - part1 - Multivariate Gaussian Distribution" src="./images/img-006.png" /></p>
-<p>딱봐도 직선이면 1, 직선이 아니면 0. 그 사이는 0 ~ 1 로 표현된다. 다르게 말하면,</p>
+<p>딱봐도 직선이면 1 or -1, 직선이 아니면 0. 그 사이는 -1 ~ 1 로 표현된다. 다르게 말하면,</p>
 <p><img width="480" alt="ch3 Probability - part1 - Multivariate Gaussian Distribution" src="./images/img-007.png" /></p>
 <blockquote class="callout callout-yellow" data-icon="💡"><p>X,Y가 직선관계인지 아닌지를 나타내는 도구라는 것.</p></blockquote>
 <p>이제 똑같이 corr( vector x)를 살펴보자. 위에서 우리가 정의한대로 행렬을 구성하면 다음과 같다.</p>
@@ -77,7 +77,7 @@
 <blockquote class="callout callout-yellow" data-icon="💡"><p>즉 하고싶은 말은 조사하는 Pool이 어디이냐에 따라서 공분산이 아예 달라진다는 것이다.</p></blockquote>
 <p>공분산을 경제학과 pool안에서 측정하냐, 기계공학에서 측정하냐, 의학과에서 측정하냐 에따라서 여자와 남자의 합격률 분포는 아예 다를 것이다.</p>
 <p><img width="170" alt="ch3 Probability - part1 - Multivariate Gaussian Distribution" src="./images/img-016.png" /></p>
-<p>Pool z 를 기준으로 측정한 X,Y의 공분산.</p>
+<p>Pool z 를 기준으로 측정한 X,Y의 상관계수.</p>
 <hr />
 <p>지금까지 다변수의 분포를 정의하기 위한 도구들을 배웠고, 이제 실제로 어떤 분포를 띄는지 함수로 표현해보자.</p>
 <p>가장 기본적인 분포가 <strong>Gaussian Distribution (normal distribution)</strong>이다</p>
@@ -103,9 +103,9 @@
 <p><img width="590" alt="ch3 Probability - part1 - Multivariate Gaussian Distribution" src="./images/img-025.jpg" /></p>
 <p>U =. u^T이 row vector인</p>
 <p>즉 y → z 벡터로 전환하게 되면, zd^2 <strong>Euclidean Distance</strong>를 의미하게 된다.</p>
-<p>z = U^T (y - u)</p>
+<p>z = U (y - u)</p>
 <p>y → z is mapping</p>
-<p>도대체 어떻게 변환이 되었는지를 보면, 평균만큼 평행이동하고, U를 앞에다 곱한 것은, 벡터를 회전시킨 것이다. (정확히 표현하면, U의 열벡터를 표준기저로 하는 좌표공간으로 mapping한 것)</p>
+<p>도대체 어떻게 변환이 되었는지를 보면, 평균만큼 평행이동하고, U를 앞에다 곱한 것은, 벡터를 회전시킨 것이다. (정확히 표현하면, U의 행벡터를 표준기저로 하는 좌표공간으로 mapping한 것)</p>
 <p>(mapping의 자세한 의미는 아래 블로그 글에 담겨 있습니다. tensor의 mapping)</p>
 <p>https://jeffdissel.tistory.com/230</p>
 <ol start="5">
@@ -128,7 +128,7 @@ jeffdissel.tistory.com</p>
 <p>그리고 <strong>Marginals of x</strong>는 다음과 같이 정의된다.</p>
 <p><img width="180" alt="ch3 Probability - part1 - Multivariate Gaussian Distribution" src="./images/img-028.png" /></p>
 <p>쉽게 말해서, y 변수를 고려하지 않고, 순수한 x의 분포를 보는것.</p>
-<p>재미있는 사실은, MVN(Multivariance Normal distribution)의 핵심은 <strong>변수 각각 개별도 normal distribution을 따른다</strong>는 점이었다.</p>
+<p>재미있는 사실은, MVN(Multivariate Normal distribution)의 핵심은 <strong>변수 각각 개별도 normal distribution을 따른다</strong>는 점이었다.</p>
 <p><img width="230" alt="ch3 Probability - part1 - Multivariate Gaussian Distribution" src="./images/img-029.png" /></p>
 <p>Σ11 : variance of y1</p>
 <h2>Conditionals of MVN</h2>

@@ -32,7 +32,7 @@
 <p>Normal shock은 쉽게 생각하면 <strong>" 유체의 급격한 Pressure 증가"</strong> 입니다.<br />
 [책에서는 "Finite pressure disturbance" 라고 언급]</p>
 <p>변화가 일어나는 Control volume의 dx가 너무 작아(10^-6m)<br />
-사실 연속적이지만 Microscope 에서는 Discontinuous 라고 해석합니다.</p>
+사실 연속적이지만 Macroscopic 에서는 Discontinuous 라고 해석합니다.</p>
 <p>저는 이렇게 해석하고 부터 좀 이해가 가기 시작했습니다ㅎ</p>
 <p>1→2 과정에서 pressure이 급격하게 증가하지 않으면</p>
 <blockquote class="callout callout-yellow" data-icon="💡"><p>"Inlet, outlet boundary condition, Continuity equation, Energy equation 을 모두 만족시키지 못한다"</p></blockquote>
@@ -78,8 +78,8 @@
 <p><img width="460" alt="[Gas Dynamics] Ch 6 Varying - Standing Normal shock - part 1" src="./images/img-009.png" /></p>
 <p>따라서 M1 에 따른 모든 값들은 <strong>Normal Shock Table</strong> 에 표시되어 있다. 즉 위 식들을 암기할 필요 없다는 뜻</p>
 <p>Table을 유심히 봐보면 M1 이 커질수록, Shock 직전 supersonic flow 가 강할 수록,<br />
-Temperature, pressure, Stagnation pressure ratio 가 증가함을 알 수 있다.</p>
-<p>Stagnation pressure-Entropy Equation 에서 Stagnation pressure ratio 는 자연로그의 엔트로피 변화량 과 비례하였다.</p>
+Temperature, pressure ratio 는 증가, Stagnation pressure ratio 는 감소함을 알 수 있다.</p>
+<p>Stagnation pressure-Entropy Equation 에서 Stagnation pressure ratio 의 자연로그는 -엔트로피 변화량 과 비례하였다.</p>
 <p>결론적으로 Energy dissipation, loss가 더 심하단 말이다.<br />
 우리는 이렇게 shock의 변화가 클수록 <strong>Strong shock</strong> 이라고 한다.</p>
 <hr />
@@ -124,7 +124,7 @@ Boundary condition( P exit = P receiver)을 만족 시키지 못한다.</p>
 <br />No normal shock
 <br />Isentropic process</li>
 </ol>
-<ol start="5">
+<ol start="7">
 <li><strong>3rd Critical &gt; P rec &gt; 0</strong>
 <br />Under expansion?
 <br />ch7,8에서 등장</li>

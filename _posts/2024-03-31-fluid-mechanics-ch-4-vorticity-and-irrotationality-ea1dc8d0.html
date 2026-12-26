@@ -30,7 +30,7 @@
 {% raw %}<p class="kicker">[Fluid mechanics] Ch 4. Vorticity and Irrotationality</p>
 <p>보통 회전이 없다고 많이 가정을 하고, 유체 문제에 접근한다. 하지만, 정확히 회전력, 회전에 관련된 유체의 움직임을 알 필요는 있다.</p>
 <p>시작은 당연히, 회전 → <strong>Angular velocity</strong> 부터 시작한다.</p>
-<p>밑 그림과 같이 xy평면에서, t초후에 A → A', C→ C'으로 유체의 element가 움직였다고 가정하자.</p>
+<p>밑 그림과 같이 xy평면에서, dt초후에 A → A', C→ C'으로 유체의 element가 움직였다고 가정하자.</p>
 <p><img width="570" alt="[Fluid mechanics] Ch 4. Vorticity and Irrotationality" src="./images/img-001.png" /></p>
 <p><img width="210" alt="[Fluid mechanics] Ch 4. Vorticity and Irrotationality" src="./images/img-002.png" /></p>
 <p>그랬을때, 각속도는 z방향이고 시계반대방향을 양수라고 했을때, 각도 변화량의 평균값으로 나타낼 수 있다.</p>
@@ -62,7 +62,7 @@
 <p>다시 정리하면</p>
 <blockquote class="callout callout-yellow" data-icon="💡"><p>If ∇ × V = 0 then, V=∇ϕ</p>
 <p>여기서 ϕ= ϕ(x,y,z,t) is called the 'Velocity potential function'</p></blockquote>
-<p>V=∇ϕ 이므로, u = ∂ x/ ∂ ϕ, v = ∂ y/ ∂ ϕ, w = ∂ z/ ∂ ϕ</p>
+<p>V=∇ϕ 이므로, u = ∂ ϕ/ ∂ x, v = ∂ ϕ/ ∂ y, w = ∂ ϕ/ ∂ z</p>
 <p>그리고 Incompressible continuity eq에서는</p>
 <p><img width="210" alt="[Fluid mechanics] Ch 4. Vorticity and Irrotationality" src="./images/img-012.png" /></p>
 <p>위와 같이 <strong>Laplace eq.</strong>이 derive된다.</p>{% endraw %}

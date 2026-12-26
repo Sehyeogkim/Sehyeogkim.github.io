@@ -8,7 +8,7 @@ before hashing, so the hashes still prove the original text.
 A post may get a more readable layout (headings, paragraphs, lists) if its original body is
 kept in `_originals/` under the same file name. The hash is checked on that copy, and the post
 must have the same characters and images in the same order (see scripts/post_text.py). Every
-spelling correction must be listed in `_originals/corrections.json`; any other change fails.
+spelling or content correction must be listed in `_originals/corrections.json`; any other change fails.
 Theme-generated markup may change, so
 built pages are checked for ordered source text and original image references.
 """
@@ -77,7 +77,8 @@ for post in manifest['posts']:
         fixes = corrections.get(path.name, {})
         try:
             before, images = flat(repaired(unedited.decode('utf-8'), fixes.get('markup', [])))
-            same = (corrected(before, fixes.get('spelling', [])), images) == flat(body.group(1).decode('utf-8'))
+            wanted = corrected(corrected(before, fixes.get('spelling', [])), fixes.get('content', []))
+            same = (wanted, images) == flat(body.group(1).decode('utf-8'))
         except ValueError:
             same = False
         if not same:

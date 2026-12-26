@@ -47,8 +47,8 @@
 <hr />
 <p>지금까지 유체의 회전을 나타내는 2가지 정의에 대해 알아보았고</p>
 <p>이제, 유체의 흐름을 나타내는 streamline과 이와 유사한 개념 <strong>Vortex line</strong> : a curve in the fluid that is everywhere tangent to the local vorticity vector. 에 대해서 알아보자.</p>
-<p>Stream line: Velocity vector 와 접하는 직선.<br />
-Vortex line: Vorticity vector 와 접하는 직선.<br />
+<p>Stream line: Velocity vector 와 접하는 곡선.<br />
+Vortex line: Vorticity vector 와 접하는 곡선.<br />
 (irrotational flow에서는 vortexline 자체가 존재x)</p>
 <p>[stream line]<br />
 u/dx = v/dy = w/dz</p>
@@ -91,7 +91,7 @@ w_x/dx = w_y/dy = w_z/dz</p>
 <p>먼저, circulation을 다음과 같이 나타낼 수 있고,</p>
 <p><img width="800" alt="ch3 Vorticity dynamics_part1_circulation &amp; vorticity" src="./images/img-017.png" /></p>
 <p>Strain rate tensor를 통해서 shear stress term들을 계산 할 수 있다. (위 shear stress로 deform)</p>
-<p>아주 신기한 것은, r&gt;0일때 a fluid element <strong>net shear stress = 0</strong></p>
+<p>아주 신기한 것은, r&gt;0일때 a fluid element <strong>net viscous force = 0</strong></p>
 <p>이유는, 유체입자가 회전하지 않기 때문에, shear stress의 방향이 서로 반대방향으로 계속해서 작용한다. 따라서, 비점성 유동해석이 가능하다.</p>
 <p><img width="620" alt="ch3 Vorticity dynamics_part1_circulation &amp; vorticity" src="./images/img-018.png" /></p>
 <p>비점성유동이라는 것을 확인하였고, 여기에 Incompressible, steady-state assumption만 추가해주면 아까 위에서 증명한 solid rotation flow와 동일하게 오일러 방정식이 적용가능하다.</p>

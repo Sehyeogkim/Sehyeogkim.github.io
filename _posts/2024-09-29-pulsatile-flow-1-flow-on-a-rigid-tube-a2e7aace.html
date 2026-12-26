@@ -5,7 +5,7 @@
   "journal": true,
   "section": "Study",
   "topic": "Blood Flow and Metabolism",
-  "excerpt": "[Prerequisite] Fluid dynamics (continuity and momentum eq on a rigid tube) Bessel Function (First, and Second order Bessel functio",
+  "excerpt": "[Prerequisite] Fluid dynamics (continuity and momentum eq on a rigid tube) Bessel Function (First, and Second kind Bessel function",
   "permalink": "/blog/biomechanics/blood-flow-and-metabolism/pulsatile-flow-1-flow-on-a-rigid-tube/",
   "study_area": "Mechanical",
   "date": "2024-09-29",
@@ -17,7 +17,7 @@
   "tags": [
     "blood-flow-and-metabolism"
   ],
-  "description": "[Prerequisite] Fluid dynamics (continuity and momentum eq on a rigid tube) Bessel Function (First, and Second order Bessel functio",
+  "description": "[Prerequisite] Fluid dynamics (continuity and momentum eq on a rigid tube) Bessel Function (First, and Second kind Bessel function",
   "toc": true,
   "math": true,
   "image": {
@@ -32,7 +32,7 @@
 <li>Fluid dynamics
 <br />(continuity and momentum eq on a rigid tube)</li>
 <li>Bessel Function
-<br />(First, and Second order Bessel function)</li>
+<br />(First, and Second kind Bessel function)</li>
 </ol>
 <p>Blood 를 Fluid 관점에서 해석할 때, 크게 2가지 특징이 존재한다.</p>
 <ol>
@@ -54,7 +54,7 @@ jeffdissel.tistory.com</p>
 <p><img width="320" alt="[Pulsatile flow] on a rigid tube _ 1. Velocity" src="./images/img-002.png" /></p>
 <p>그중에 ch3,4,5를 다룰 것이고</p>
 <ul>
-<li>Ch5 Steady Flow in a tube</li>
+<li>Ch3 Steady Flow in a tube</li>
 <li>Ch4 Pulsatile Flow in a Rigid Tube</li>
 <li>Ch5 Pulsatile Flow in an Elastic Tube</li>
 </ul>
@@ -104,7 +104,7 @@ jeffdissel.tistory.com</p>
 <p>이후에, Pressure Gradient 값을 다음과 같이 k를 통해 정의해주고, 똑같이 Steady, Oscillatory term을 나누어 주자.</p>
 <p><img width="480" alt="[Pulsatile flow] on a rigid tube _ 1. Velocity" src="./images/img-015.png" /></p>
 <p><img width="270" alt="[Pulsatile flow] on a rigid tube _ 1. Velocity" src="./images/img-016.jpg" /></p>
-<p>새로운 정의 kpi 를 6에 대입하면,</p>
+<p>새로운 정의 kphi 를 6에 대입하면,</p>
 <p><img width="560" alt="[Pulsatile flow] on a rigid tube _ 1. Velocity" src="./images/img-017.jpg" /></p>
 <p>자 이제, 압력 gradient 부분을 살펴보자. 압력은 위 밑의 형태가 주기적으로 반복된다.</p>
 <p><img width="580" alt="[Pulsatile flow] on a rigid tube _ 1. Velocity" src="./images/img-018.png" /></p>
@@ -127,7 +127,7 @@ jeffdissel.tistory.com</p>
 <li>a : 특성 길이 (보통 관의 반지름)</li>
 <li>ω : 각진동수 (주기적인 흐름에서의 각속도)</li>
 <li>ρ : 유체의 밀도</li>
-<li>μ : 유체의 동점성 계수 (dynamic viscosity)</li>
+<li>μ : 유체의 점성 계수 (dynamic viscosity)</li>
 </ul>
 <p>를 이용해주자.</p>
 <blockquote class="callout callout-yellow" data-icon="💡"><p>Womersley number는 유체가 얼마나 진동하여 움직이는 지를 나타내 준다.</p></blockquote>
@@ -140,7 +140,7 @@ jeffdissel.tistory.com</p>
 <p>(12번의 해) homogeneous ODE의 해를 먼저 구한 후, 추후에 특수해를 더해준다.(여기서는 추가 상수, C3)</p>
 <p>자 homogeneous ODE 해를 구하기 위해서, 추가로 치환을 진행해주자. (사실 치환해주는 이유는 우리가 이미 해를 아는 방정식인 Bessel function으로 나타내기 위함이다.)</p>
 <p><img width="690" alt="[Pulsatile flow] on a rigid tube _ 1. Velocity" src="./images/img-025.jpg" /></p>
-<p>치환한 요소들을 전부 더해주면, 밑의 식처럼 m = 0 인 베셀함수가 나오게 된다.</p>
+<p>치환한 요소들을 전부 대입해주면, 밑의 식처럼 m = 0 인 베셀함수가 나오게 된다.</p>
 <p><img width="490" alt="[Pulsatile flow] on a rigid tube _ 1. Velocity" src="./images/img-026.jpg" /></p>
 <p>[블로그 베셀함수]</p>
 <p>https://jeffdissel.tistory.com/101<br />
@@ -154,7 +154,7 @@ jeffdissel.tistory.com</p>
 <p>따라서, 최종적으로 진동속도장 해는 위와 같다.</p>
 <p>이제 ODE해 구하면, 다음으로 <strong>Boundary condition</strong>을 활용하여 계수들을 구해보자.</p>
 <ol>
-<li>r=0 중심에서 베셀 2차 함수는 - 무한으로 발산한다</li>
+<li>r=0 중심에서 베셀 2종 함수는 - 무한으로 발산한다</li>
 <li>r=a 에서 속도 = 0 - no slip B.C</li>
 </ol>
 <p><img alt="[Pulsatile flow] on a rigid tube _ 1. Velocity" src="./images/img-029.png" /></p>

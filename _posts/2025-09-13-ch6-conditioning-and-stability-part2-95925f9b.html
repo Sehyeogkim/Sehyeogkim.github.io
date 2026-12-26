@@ -38,7 +38,7 @@
 <p><img width="540" alt="Ch6. Conditioning and Stability - part2" src="./images/img-003.png" /></p>
 <p>Definition of p_norm</p>
 <p>(Euclidean norm 은 p = 2인 경우)</p>
-<p>p norm을 활용하여, 우리가 column vectors들의 p norm의 차이로 condition Number를 다음과 같이 정의할 수 있다.</p>
+<p>p norm을 활용하여, 우리가 column vectors들의 p norm의 비율로 condition Number의 하한을 다음과 같이 정의할 수 있다.</p>
 <p><img width="860" alt="Ch6. Conditioning and Stability - part2" src="./images/img-004.png" /></p>
 <p>즉, 쉽게 생각해서</p>
 <blockquote class="callout callout-yellow" data-icon="💡"><p>column vector들의 norm의 차이가 크다면 → k(A) 증가 → <strong>ill conditioned</strong></p></blockquote>
@@ -97,8 +97,8 @@
 <p>위 표현을 가지고 우리는 <strong>machine의 error</strong>를 다음과 같이 정의하자.</p>
 <blockquote class="callout callout-yellow" data-icon="💡"><p>error = (1과 바로 다음으로 큰 숫자사이의 거리)/2</p></blockquote>
 <p><img width="280" alt="Ch6. Conditioning and Stability - part2" src="./images/img-022.png" /></p>
-<p>ε machine = 2 − 24 ≈ 5 . 96 × 10 − 8 for IEEE single precision</p>
-<p>ε machine = 2 − 53 ≈ 1 . 11 × 10 − 16 for IEEE double precision.</p>
+<p>ε machine = 2^−24 ≈ 5 . 96 × 10^−8 for IEEE single precision</p>
+<p>ε machine = 2^−53 ≈ 1 . 11 × 10^−16 for IEEE double precision.</p>
 <p>2진법을 사용하기 때문에, 1다음으로 큰 숫자는 1+2ε_machine 임을 알 수 있다.</p>
 <p><img width="860" alt="Ch6. Conditioning and Stability - part2" src="./images/img-023.png" /></p>
 <p>다시말해, 컴퓨터의 저장공간상 , x = 1 다음 저장가능 숫자는 x = 1+2ε_machine</p>

@@ -73,7 +73,7 @@
 <p>λ: Regularization Parameter</p>
 <p>C(θ) : Complexity Penalty.</p>
 <p>(페널티라는 단어를 꼭 기억하자)</p>
-<p>예를들어서, C(θ) = log [ p( θ) ] 라고 가정하자.</p>
+<p>예를들어서, C(θ) = -log [ p( θ) ] 라고 가정하자.</p>
 <p><img width="540" alt="Ch4 Statistics - Other Estimation Methods - MAP, Regularization" src="./images/img-013.png" /></p>
 <p>λ = 1/N으로 설정하면 log likelihood를 다음과 같이 바꾸어 표현가능하다.</p>
 <p><img width="590" alt="Ch4 Statistics - Other Estimation Methods - MAP, Regularization" src="./images/img-014.png" /></p>
@@ -98,9 +98,9 @@
 <p><strong>[Block]</strong></p>
 <p>D_train → Dataset으로 계산하자: Regularized Empirical Risk (MAP at given D_train)</p>
 <p><img width="390" alt="Ch4 Statistics - Other Estimation Methods - MAP, Regularization" src="./images/img-018.png" /></p>
-<p>그리고 미분을 통해서 stagnation point를 theta를 찾자. (위 R을 가장 작게하는 theta 찾기)</p>
+<p>그리고 미분을 통해서 stationary point를 theta를 찾자. (위 R을 가장 작게하는 theta 찾기)</p>
 <p><img width="420" alt="Ch4 Statistics - Other Estimation Methods - MAP, Regularization" src="./images/img-019.png" /></p>
-<p>이제, 방금 구한 theta를 사용하고, D_valid 를 가지고 Regularized Empirical Risk (MAP at given D_valid) 를 구하자.</p>
+<p>이제, 방금 구한 theta를 사용하고, D_valid 를 가지고 Empirical Risk (at given D_valid) 를 구하자.</p>
 <p><img width="370" alt="Ch4 Statistics - Other Estimation Methods - MAP, Regularization" src="./images/img-020.png" /></p>
 <hr />
 <p>우리가 해야할 것은, 위 Block을 계속해서 반복하면서, 최적의 lambda를 찾는 것</p>
@@ -113,8 +113,8 @@
 <p>먼저 Dataset을 K개의 fold로 분할한다. 예를들어서, K = 5로 데이터를 분할하고, 분할한 집합에 1,2,3,4,5 라벨을 붙여줬다고 해보자.</p>
 <p>여기서 80%를 Train에 사용한다고 했을때, 나올 수 있는 train|valid set집합은 5가지이다.</p>
 <p><img width="130" alt="Ch4 Statistics - Other Estimation Methods - MAP, Regularization" src="./images/img-023.png" /></p>
-<p>즉 우리는 위 5개에 대해서, (방금 전에 배운 Validation Set) 과정을 진행해 주어서, 총 5개의 Regularized Empirical Risk을 구한다.</p>
+<p>즉 우리는 위 5개에 대해서, (방금 전에 배운 Validation Set) 과정을 진행해 주어서, 총 5개의 Empirical Risk을 구한다.</p>
 <p><img width="370" alt="Ch4 Statistics - Other Estimation Methods - MAP, Regularization" src="./images/img-024.png" /></p>
-<p>Definition of Regularized Empirical Risk, D-k: (total dataset - Dk)</p>
-<p>만약에 이렇게 구한 R = {0.1, 0.01, 0.5, 0.001, 0.3} 이라면, 4번째 집합의 lambda를 최적의 lambda로 선택하는 것.</p>
+<p>Definition of Cross-validated Risk, D-k: (total dataset - Dk)</p>
+<p>만약에 lambda 5개에 대해 이렇게 구한 R = {0.1, 0.01, 0.5, 0.001, 0.3} 이라면, 4번째 lambda를 최적의 lambda로 선택하는 것.</p>
 <p><img width="270" alt="Ch4 Statistics - Other Estimation Methods - MAP, Regularization" src="./images/img-025.png" /></p>{% endraw %}

@@ -49,7 +49,7 @@
 <p>위 pdf의 특징을 살펴보면서, 왜 저렇게 정의했는지를 살펴보자.</p>
 <p>먼저 N개의 데이터 관측을 했다고 했을때, 우리는 N개 전체에 대한 pdf는 sum of T(yn)으로 나타낼 수 있다(exp의 성질 이용)</p>
 <p><img width="370" alt="Ch3 probability - part3, the exponential Family, multi model" src="./images/img-007.png" /></p>
-<p>우리는 A(η)의 gradient Laplacian으로 <strong>T(y)의 평균과 분산</strong>을 구할 수 있다.</p>
+<p>우리는 A(η)의 gradient Hessian으로 <strong>T(y)의 평균과 분산</strong>을 구할 수 있다.</p>
 <p><img width="800" alt="Ch3 probability - part3, the exponential Family, multi model" src="./images/img-008.png" /></p>
 <p><img width="190" alt="Ch3 probability - part3, the exponential Family, multi model" src="./images/img-009.png" /></p>
 <p><img width="800" alt="Ch3 probability - part3, the exponential Family, multi model" src="./images/img-008.png" /></p>
@@ -59,7 +59,7 @@
 <p>어떤 데이터를 설명하는 확률분포 p(x)를 우리는 구하고싶은 상황에서,</p>
 <p><img width="190" alt="Ch3 probability - part3, the exponential Family, multi model" src="./images/img-010.png" /></p>
 <p>우리는 위의 기댓값 Fk만 알고 있다고 가정하자. 제한된 정보를 가지고 최대한 맞는 p(x)를 찾기 위해서는 <strong>Lagrangian Multiplier</strong>를 사용한다.</p>
-<p>제약조건은 총 3가지.</p>
+<p>항은 총 3가지.</p>
 <p><img width="670" alt="Ch3 probability - part3, the exponential Family, multi model" src="./images/img-011.png" /></p>
 <p>첫번째 항부터 살펴보면, KL Divergence</p>
 <p><img width="250" alt="Ch3 probability - part3, the exponential Family, multi model" src="./images/img-012.png" /></p>
@@ -69,7 +69,7 @@
 <p>this must be 1.</p>
 <p>마지막 항은 우리가 가지고있었던 유일한 정보인, 기댓값 정보의 적분을 Trapezoidal rule을 활용하여 sigma로 표현한 것.</p>
 <p><img width="190" alt="Ch3 probability - part3, the exponential Family, multi model" src="./images/img-010.png" /></p>
-<p>자 이제 위 entropy J를 최소화하는 P를 찾기 위해 미분해주자 그때 x = c라하자.</p>
+<p>자 이제 위 entropy J를 최대화하는 P를 찾기 위해 미분해주자 그때 x = c라하자.</p>
 <p><img width="490" alt="Ch3 probability - part3, the exponential Family, multi model" src="./images/img-014.png" /></p>
 <p><img width="460" alt="Ch3 probability - part3, the exponential Family, multi model" src="./images/img-015.png" /></p>
 <p><img width="490" alt="Ch3 probability - part3, the exponential Family, multi model" src="./images/img-014.png" /></p>

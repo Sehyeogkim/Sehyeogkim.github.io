@@ -65,9 +65,9 @@
 <p>전체 Surface force는 surface force per unit area 를 면적분 한것으로 구할 수 있다.</p>
 <p>우리는 Ch2에서 <strong>surface force가 법선벡터와 stress tensor의 내적</strong>인 것을 확인하였다.</p>
 <p><img width="490" alt="Ch5 Low Reynolds number flow -Stokes flow part3" src="./images/img-011.png" /></p>
-<p>여기서 조심해야할 것은, 법선벡터의 방향이 r방향만 존재한다는 것이다 따라서, j = r으로 고정하고 남은 2항만 구하면 된다. (아래 그림 참고)</p>
+<p>여기서 조심해야할 것은, 법선벡터의 방향이 r방향만 존재한다는 것이다 따라서, i = r으로 고정하고 남은 2항만 구하면 된다. (아래 그림 참고)</p>
 <p><img width="670" alt="Ch5 Low Reynolds number flow -Stokes flow part3" src="./images/img-012.png" /></p>
-<p>위 surface force식에서 우리는 x방향만 구할 것이다. 그 이유는 우리가 관심 있는 것은 <strong>Drag force</strong>(유체의 흐름과 반대방향, -x) 이기 때문</p>
+<p>위 surface force식에서 우리는 x방향만 구할 것이다. 그 이유는 우리가 관심 있는 것은 <strong>Drag force</strong>(유체의 흐름과 같은방향, +x) 이기 때문</p>
 <p>따라서, +x방향을 양수 기준으로 구한 두 텐서는 다음과 같다.</p>
 <p><img width="200" alt="Ch5 Low Reynolds number flow -Stokes flow part3" src="./images/img-013.png" /></p>
 <p>stress tensor를 압력과 shear stress tensor로 쪼개주자.</p>
@@ -103,7 +103,7 @@
 <p>r → infinity일때 Stokes flow 속도장.</p>
 <p>여기서 gradient, laplacian의 크기는 다음과 같이 표현된다.</p>
 <p><img width="560" alt="Ch5 Low Reynolds number flow -Stokes flow part3" src="./images/img-026.png" /></p>
-<p>여기서 중요한것은, 위 gradient, laplacian은 각각 viscous force per unit volume, Inertia force per unit volume 을 의미한다.</p>
+<p>여기서 중요한것은, 위 gradient, laplacian은 각각 Inertia force per unit volume, viscous force per unit volume 을 의미한다.</p>
 <p><img width="500" alt="Ch5 Low Reynolds number flow -Stokes flow part3" src="./images/img-027.png" /></p>
 <p>Incompressible navier Stokes Equation.</p>
 <p>따라서, 굉장히 구에서 먼 유체의 점성, 관성 항은 다음과 같다.</p>

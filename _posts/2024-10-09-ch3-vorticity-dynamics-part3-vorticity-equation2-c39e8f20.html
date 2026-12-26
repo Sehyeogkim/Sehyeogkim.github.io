@@ -68,7 +68,7 @@ V - 유체 입자의 속도 벡터</p>
 <p><img width="440" alt="Ch3 Vorticity dynamics_part3_Vorticity Equation(2)" src="./images/img-005.png" /></p>
 <p>여기서, x 방향으로 들어오고 나가는 총량을 먼저 구하고 이제, 모든 방향에서 들어오고 나가는 총량을 구해보면,</p>
 <p><img width="560" alt="Ch3 Vorticity dynamics_part3_Vorticity Equation(2)" src="./images/img-006.png" /></p>
-<p>divergence of J *(dxdydz) 이 단위시간당 아주 작은 공간의 물질의 변화량 을 나타낸다.</p>
+<p>-divergence of J *(dxdydz) 이 단위시간당 아주 작은 공간의 물질의 변화량 을 나타낸다.</p>
 <p>이 단위시간당 아주 작은 공간의 물질의 변화량 = dc/dt *dV (dV =dxdydz) 로 그저 명시된 정의에 따라서 자명하게 표현할 수 있다.</p>
 <p><img width="470" alt="Ch3 Vorticity dynamics_part3_Vorticity Equation(2)" src="./images/img-007.png" /></p>
 <p>이를 정리하면, <strong>확산방정식 (Diffusion Equation)</strong>이 도출된다.</p>
@@ -78,7 +78,7 @@ V - 유체 입자의 속도 벡터</p>
 <li>각 공간(좌표)마다 C(농도)가 다르기 때문에, (Gradient of C 존재, 궁극적인 확산의 시발점)</li>
 <li>Flux(J)가 생기고 (입자의 흐름이 생긴다고 이해하면 편하다)</li>
 <li>공간을 입출입하는 총 물질의 양 존재. as ∇.J</li>
-<li>위 계산한 발산량 = 단위시간당 공간의 농도 변화량.</li>
+<li>-(위 계산한 발산량) = 단위시간당 공간의 농도 변화량.</li>
 </ol>
 <p>4번 방정식이 바로 우리가 증명한 확산방정식인 것이다.</p>
 <hr />

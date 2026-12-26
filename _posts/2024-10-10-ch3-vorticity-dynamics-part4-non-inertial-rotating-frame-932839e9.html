@@ -52,13 +52,13 @@ x': 물체의 위치벡터 (비관성좌표계에서 관찰한)</p>
 <p><img width="650" alt="Ch3 Vorticity dynamics_part4_Non inertial rotating frame" src="./images/img-005.png" /></p>
 <p>여기서, 각항들을 새로운 Levi-Civita Tensor index (nqi) 이후 d/dx_q를 취해주면, 좌변 두번째 항 = 0 이된다.</p>
 <p><img width="510" alt="Ch3 Vorticity dynamics_part4_Non inertial rotating frame" src="./images/img-006.png" /></p>
-<p>두번째항은 Scalar의 Divergence이었고, A로 표현하면 다음과 같다.</p>
+<p>두번째항은 Scalar의 Gradient이었고, A로 표현하면 다음과 같다.</p>
 <p><img width="230" alt="Ch3 Vorticity dynamics_part4_Non inertial rotating frame" src="./images/img-007.png" /></p>
 <p>0인지 확인을 위해 직접 전개를 해보니, Levi-Civita Tensor의 특징으로 0이 도출된다.</p>
 <p><img width="290" alt="Ch3 Vorticity dynamics_part4_Non inertial rotating frame" src="./images/img-008.png" /></p>
-<p>가만히 보니까 어디서 많이 본 듯한 비주얼이다. 우리가 계산한 것이 바로 curl(divergence of A) 였던 것이다.</p>
+<p>가만히 보니까 어디서 많이 본 듯한 비주얼이다. 우리가 계산한 것이 바로 curl(gradient of A) 였던 것이다.</p>
 <p><img width="280" alt="Ch3 Vorticity dynamics_part4_Non inertial rotating frame" src="./images/img-009.png" /></p>
-<p>발산항의 curl은 항상 0 인 것은 자명하기 때문에 0이었던 것이다.</p>
+<p>gradient항의 curl은 항상 0 인 것은 자명하기 때문에 0이었던 것이다.</p>
 <p>다시 본론으로 돌아와서, 2nd 항이 0 이었던 것을 확인했고 나머지 항들을 다시 써보자</p>
 <p><img width="570" alt="Ch3 Vorticity dynamics_part4_Non inertial rotating frame" src="./images/img-010.png" /></p>
 <p>먼저 1번 항을 전개해보자.</p>
@@ -70,7 +70,7 @@ x': 물체의 위치벡터 (비관성좌표계에서 관찰한)</p>
 <p><img width="590" alt="Ch3 Vorticity dynamics_part4_Non inertial rotating frame" src="./images/img-014.png" /></p>
 <p><img width="250" alt="Ch3 Vorticity dynamics_part4_Non inertial rotating frame" src="./images/img-013.png" /></p>
 <p><img width="590" alt="Ch3 Vorticity dynamics_part4_Non inertial rotating frame" src="./images/img-014.png" /></p>
-<p>두번째항은 전개하면 똑같이, Curl(divergence of scalar P) = 0이므로 다음과 같이 정리가 된다.</p>
+<p>두번째항은 전개하면 똑같이, Curl(gradient of scalar P) = 0이므로 다음과 같이 정리가 된다.</p>
 <p><img width="460" alt="Ch3 Vorticity dynamics_part4_Non inertial rotating frame" src="./images/img-015.png" /></p>
 <p>3번째 항도 1번째 항에서 사용한 규칙으로 Kronecker Delta를 활용하여 전개하면</p>
 <p><img width="570" alt="Ch3 Vorticity dynamics_part4_Non inertial rotating frame" src="./images/img-016.png" /></p>

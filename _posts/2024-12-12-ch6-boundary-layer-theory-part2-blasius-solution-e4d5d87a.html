@@ -48,7 +48,7 @@
 <p>결국, u는 u = g(U, y, x)에 관한 함수인데, 여기서 우리가 관심있는, x → δ(x)로 바꿔준 후, dimensionless 작업을 해주어, <strong>η(에타, 새롭게 정의한 무차원수)</strong>에 관한 함수로 나타내자.</p>
 <p><img width="220" alt="Ch6 Boundary layer theory part2 - Blasius solution" src="./images/img-006.png" /></p>
 <p>ξ(x) = δ(x) , boundary layer thickness.</p>
-<p>이후, u를 y로 적분 해주어, ( u = dψ/dy , ψ(x=0) = 0 ) stream function (ψ)을 나타내면,</p>
+<p>이후, u를 y로 적분 해주어, ( u = dψ/dy , ψ(y=0) = 0 ) stream function (ψ)을 나타내면,</p>
 <p><img width="280" alt="Ch6 Boundary layer theory part2 - Blasius solution" src="./images/img-007.png" /></p>
 <p>ξ(x) = δ(x) , boundary layer thickness.</p>
 <p>이후는, 사실상 저 similarity solution을 아까 정리한, flat plate boundary layer Eq에 대입하는 '수식파티' 이다.</p>
@@ -94,7 +94,7 @@
 <p>이제 3차 non linear ODE를 computational method로 풀게 되면, 최종적으로, 밑의 η와 u/U의 그래프가 도출된다.</p>
 <p><img width="690" alt="Ch6 Boundary layer theory part2 - Blasius solution" src="./images/img-018.png" /></p>
 <p>여기서 우리가 알고 싶은 것은, boundary layer thickness(delta)이다.</p>
-<p>boundary layer thickness의 정의에 따라, u = U 가 되는 순간에서의 높이 y값이 바로 boundary layer thickness이지만, 위 그래프 solution을 보면 y 가 무한일 때 성립하므로, <strong>u = 0.99U일 때 y = 4.92(from graph)를 boundary layer thickness라고 정의하자.</strong></p>
+<p>boundary layer thickness의 정의에 따라, u = U 가 되는 순간에서의 높이 y값이 바로 boundary layer thickness이지만, 위 그래프 solution을 보면 y 가 무한일 때 성립하므로, <strong>u = 0.99U일 때 η = 4.92(from graph)를 boundary layer thickness라고 정의하자.</strong></p>
 <p><img width="420" alt="Ch6 Boundary layer theory part2 - Blasius solution" src="./images/img-019.png" /></p>
 <p>드디어, boundary layer thickness - x와의 관계식을 구했고, 이를 <strong>Blasius solution</strong>이라고 한다.</p>
 <p><img width="380" alt="Ch6 Boundary layer theory part2 - Blasius solution" src="./images/img-020.png" /></p>

@@ -56,7 +56,7 @@
 <li>Friction Exists</li>
 </ol>
 <p>이제 뭘 해야할지 느낌이 오실 것이다.</p>
-<ol start="7">
+<ol start="1">
 <li>Continuity Eq, 2.Momentum Eq, 3. Energy Eq.</li>
 </ol>
 <p>연속방정식, 에너지 보존식을 먼저 살펴보면</p>
@@ -93,13 +93,13 @@
 <br />Supersonic → low supersonic → sonic</li>
 </ul>
 <p>아주 신기하게 마찰이 있는데 subsonic은 속도가 증가하여 Ma =1, sonic flow가 된다는것;;;</p>
-<p>조금 더 식을 통해서 정확히 Property들을 표현해보자. 이제 1→2 과정에서 온도, 압력, 정적압력 변화를 살펴보자.</p>
+<p>조금 더 식을 통해서 정확히 Property들을 표현해보자. 이제 1→2 과정에서 온도, 압력, 정체압력 변화를 살펴보자.</p>
 <p><img width="700" alt="[Gas Dynamics] Ch 9 Fanno Flow - part 1" src="./images/img-003.png" /></p>
 <p>먼저 온도 비율은 Stagnation enthalpy를 통해</p>
 <p><img width="530" alt="[Gas Dynamics] Ch 9 Fanno Flow - part 1" src="./images/img-013.png" /></p>
 <p>다음 압력비율은 연속방정식으로</p>
 <p><img width="440" alt="[Gas Dynamics] Ch 9 Fanno Flow - part 1" src="./images/img-014.png" /></p>
-<p>마지막으로 Stagnation Enthalpy는 Tds = dh - vdp, p=ρRT 식 적분을 통해</p>
+<p>마지막으로 Entropy는 Tds = dh - vdp, p=ρRT 식 적분을 통해</p>
 <p><img width="510" alt="[Gas Dynamics] Ch 9 Fanno Flow - part 1" src="./images/img-015.png" /></p>
 <p>따라서 Stagnation pressure- entropy equation에 대입해주면</p>
 <p><img width="540" alt="[Gas Dynamics] Ch 9 Fanno Flow - part 1" src="./images/img-016.png" /></p>
@@ -146,7 +146,7 @@ f(Lmax1)/D = 0.2419<br />
 = [State 1 → * (reference point) 까지 거리]<br />
 p1/p* = 0.4741,</p>
 <p>M2 = 1.20 일때,<br />
-f(Lmax2)/D = 0.2419<br />
+f(Lmax2)/D = 0.0336<br />
 = [State 2 → * (reference point) 까지 거리]<br />
 p2/p* = 0.8044.</p>
 <p>따라서 State 1 → 2거리 = [State 1 → * 거리] - [State 2 → * 거리]<br />
@@ -159,4 +159,4 @@ f△x/D = 0.2419-0.0336 = 0.208</p>
 <p>따라서 두 State 모두 최종적으로 바라보는 지점(*)이 동일하다.</p>
 <p>결국 P1* = P2* = P*</p>
 <p>따라서,<br />
-p2 = p2/p* x p*/p1 *p1= 0.8044 / 0.471 *40 = 67.9psia</p>{% endraw %}
+p2 = p2/p* x p*/p1 *p1= 0.8044 / 0.4741 *40 = 67.9psia</p>{% endraw %}

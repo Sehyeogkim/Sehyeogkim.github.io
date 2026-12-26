@@ -87,7 +87,7 @@
 <p><img width="480" alt="Ch4 Statistics - Maximum Likelihood Estimation(MLE)" src="./images/img-020.png" /></p>
 <p>이제 미분을 해주면,</p>
 <p><img width="430" alt="Ch4 Statistics - Maximum Likelihood Estimation(MLE)" src="./images/img-021.png" /></p>
-<p>여기서 lambda는 Boundary Condition으로 쉽게 구할 수 있다. (전체 던진 횟수 = 각 주사위 인덱스가 나온 횟수의 합)</p>
+<p>여기서 lambda는 제약조건으로 쉽게 구할 수 있다. (전체 던진 횟수 = 각 주사위 인덱스가 나온 횟수의 합)</p>
 <p><img width="320" alt="Ch4 Statistics - Maximum Likelihood Estimation(MLE)" src="./images/img-022.png" /></p>
 <p>따라서, MLE 는 다음과 같다.</p>
 <p><img width="190" alt="Ch4 Statistics - Maximum Likelihood Estimation(MLE)" src="./images/img-023.png" /></p>
@@ -123,7 +123,7 @@
 <p><img width="550" alt="Ch4 Statistics - Maximum Likelihood Estimation(MLE)" src="./images/img-036.png" /></p>
 <p>따라서, Log likelihood는 다음과 같이 trace로 표현가능하다.</p>
 <p><img width="460" alt="Ch4 Statistics - Maximum Likelihood Estimation(MLE)" src="./images/img-037.png" /></p>
-<p>Tr(ABC) = Tr(ACB) 안에서 자유롭게 순서 바꾸기 가능.</p>
+<p>Tr(ABC) = Tr(CAB) 안에서 순환으로 순서 바꾸기 가능.</p>
 <p>따라서, Precision = inverse of Covariance Matrix임을 자유롭게 이용하면, MLE에서의 Covariance를 다음과 같이 유도가능하다.</p>
 <p><img width="390" alt="Ch4 Statistics - Maximum Likelihood Estimation(MLE)" src="./images/img-038.png" /></p>
 <h2>Example5: MLE of Linear Regression.</h2>
@@ -139,7 +139,7 @@
 <p><img width="530" alt="Ch4 Statistics - Maximum Likelihood Estimation(MLE)" src="./images/img-043.png" /></p>
 <p>이제 MLE parameter w를 구하기 위해서, RSS를 Matrix form으로 전환해주자.</p>
 <p><img width="660" alt="Ch4 Statistics - Maximum Likelihood Estimation(MLE)" src="./images/img-044.png" /></p>
-<p>즉, 우리가 찾고 싶은 것은 stagnation point가 되는 w를 찾고 싶고, 그때의 w가 Most likelihood estimation of w.</p>
+<p>즉, 우리가 찾고 싶은 것은 stationary point가 되는 w를 찾고 싶고, 그때의 w가 Maximum likelihood estimation of w.</p>
 <p><img width="180" alt="Ch4 Statistics - Maximum Likelihood Estimation(MLE)" src="./images/img-045.png" /></p>
 <p>Linear Algebra의 Matrix derivative를 사용하면 다음과 같이 구할 수 있게 된다.</p>
 <p><img width="410" alt="Ch4 Statistics - Maximum Likelihood Estimation(MLE)" src="./images/img-046.png" /></p>{% endraw %}

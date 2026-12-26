@@ -88,7 +88,7 @@ n → An</p>
 </ul>
 <p>라고 부른다. '불변량'</p>
 <p>그렇다면 바뀌지 않는 A를 볼려면 어떻게 해야하나?</p>
-<p>가장 흔히 보는 방식이 eigen vector들이 대각성분에 위치한 tensor와 eigen vector들로 이루어진 P, tensor로 구성시킨다.</p>
+<p>가장 흔히 보는 방식이 eigen value들이 대각성분에 위치한 tensor와 eigen vector들로 이루어진 P, tensor로 구성시킨다.</p>
 <p><img width="200" alt="Ch1 Introduction to Vectors and Tensors - part2" src="./images/img-013.png" /></p>
 <p>(Linear algebra 내용.)</p>
 <h2>1.5 Transformation Laws.</h2>
@@ -121,12 +121,12 @@ n → An</p>
 다른 인덱스끼리의 내적 = 0 이어야 한다.</p>
 <p><img width="590" alt="Ch1 Introduction to Vectors and Tensors - part2" src="./images/img-018.png" /></p>
 <p>이러한 제약조건을 부여하면, 이제 우리가 어떠한 벡터 , 텐서를 방금 정의한 covariant, contravariant vector로 나타낼 수가 있다.</p>
-<p>여기서 covariant끼리의 내적을 g^(ij)이렇게 합쳐서 쓰고 subscript도 같은 규칙으로 정의하자.</p>
+<p>여기서 contravariant끼리의 내적을 g^(ij)이렇게 합쳐서 쓰고 subscript도 같은 규칙으로 정의하자.</p>
 <p><img width="210" alt="Ch1 Introduction to Vectors and Tensors - part2" src="./images/img-019.png" /></p>
 <p>이렇게 정의하면, 정의한 내적곱을 가지고 우리는 각 <strong>기저의 scale과 기저끼리의 각도</strong>를 나타낼 수 가 있다!</p>
 <p>이렇게 정의하면, 우리는 기존의 기저벡터 처럼 하나의 벡터를 general bases g로 나타낼수가 있는 것.</p>
 <p><img width="560" alt="Ch1 Introduction to Vectors and Tensors - part2" src="./images/img-020.png" /></p>
-<p>여기서 개념이 한개 나온다. u = (u_i ) ( g^ i ) 이렇게 gi가 superscript contravariant일때, 그때의 u component를 <strong>contravariant components of u</strong>. vice versa.</p>
+<p>여기서 개념이 한개 나온다. u = (u_i ) ( g^ i ) 이렇게 gi가 superscript contravariant일때, 그때의 u component를 <strong>covariant components of u</strong>. vice versa.</p>
 <p><img width="440" alt="Ch1 Introduction to Vectors and Tensors - part2" src="./images/img-021.png" /></p>
 <p>그리고, 어떠한 벡터 u와 gj를 내적해주면, <strong>covariant component of u toward j</strong> 를 바로 도출 할수 있다. 마치, u . ei = ui</p>
 <p>당연히 tensor도 기저 벡터의 tensor product로 구성이 되기 때문에, 다음과 같이 general bases로 나타낼 수가 있다.</p>

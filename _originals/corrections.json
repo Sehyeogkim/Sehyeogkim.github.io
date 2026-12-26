@@ -1,5 +1,32 @@
 {
 "2024-03-24-gas-dynamics-ch-1-basic-properties-da495992.html": {
+"content": [
+[
+667,
+"㎥",
+"㎡"
+],
+[
+2718,
+"n",
+""
+],
+[
+2935,
+"pdv",
+"vdp"
+],
+[
+3183,
+"시간",
+"온도"
+],
+[
+3335,
+"volum",
+"pressur"
+]
+],
 "markup": [
 [
 "<em>",
@@ -235,6 +262,28 @@
 ]
 },
 "2024-03-24-gas-dynamics-ch-3-internal-flow-friction-factor-36955969.html": {
+"content": [
+[
+305,
+"중력),5번힘(",
+""
+],
+[
+327,
+"",
+"력),5번힘(중"
+],
+[
+804,
+"반",
+""
+],
+[
+1547,
+"1",
+"3"
+]
+],
 "spelling": [
 [
 1085,
@@ -254,6 +303,13 @@
 ]
 },
 "2024-03-24-gas-dynamics-ch-4-introduction-to-compressible-flow-part1-5ad9a0d7.html": {
+"content": [
+[
+1079,
+"를넘을",
+"가될"
+]
+],
 "spelling": [
 [
 1103,
@@ -372,6 +428,13 @@
 ]
 },
 "2024-03-25-gas-dynamics-ch-5-varying-area-adiabatic-flow-part2-603f40ee.html": {
+"content": [
+[
+1616,
+"3",
+"4"
+]
+],
 "markup": [
 [
 "<em>",
@@ -406,6 +469,13 @@
 ]
 },
 "2024-03-25-gas-dynamics-ch-5-varying-area-adiabatic-flow-part3-converging-only-nozzle-702b4531.html": {
+"content": [
+[
+1256,
+"",
+"p"
+]
+],
 "markup": [
 [
 "<em>",
@@ -504,6 +574,43 @@
 ]
 },
 "2024-03-25-gas-dynamics-ch-6-varying-standing-normal-shock-part-1-46d87254.html": {
+"content": [
+[
+196,
+"i",
+"a"
+],
+[
+204,
+"e",
+"ic"
+],
+[
+1321,
+"",
+"ratio는증가"
+],
+[
+1345,
+"가증가",
+"는감소"
+],
+[
+1414,
+"는",
+"의"
+],
+[
+1419,
+"의",
+"는-"
+],
+[
+2619,
+"5",
+"7"
+]
+],
 "spelling": [
 [
 9,
@@ -548,6 +655,13 @@
 ]
 },
 "2024-03-25-gas-dynamics-ch-6-varying-standing-normal-shock-part-2-문제풀이-28cc8ee1.html": {
+"content": [
+[
+798,
+"3",
+"5"
+]
+],
 "markup": [
 [
 "<em>",
@@ -597,6 +711,13 @@
 ]
 },
 "2024-03-25-gas-dynamics-ch-7-moving-and-oblique-shocks-part-1-d4beaaa7.html": {
+"content": [
+[
+301,
+"airvelocity",
+"음속으"
+]
+],
 "spelling": [
 [
 803,
@@ -734,6 +855,18 @@
 ]
 },
 "2024-03-26-gas-dynamics-ch-8-prandtl-meyer-flow-compression-flow-c7801886.html": {
+"content": [
+[
+2379,
+"t",
+"T"
+],
+[
+2566,
+"w",
+"x"
+]
+],
 "spelling": [
 [
 53,
@@ -836,6 +969,13 @@
 ]
 },
 "2024-03-27-gas-dynamics-ch-10-rayleigh-flow-part-2-shock-and-heat-chocking-ee3887c2.html": {
+"content": [
+[
+2244,
+"Exi",
+"Inle"
+]
+],
 "markup": [
 [
 "<em>",
@@ -954,6 +1094,38 @@
 ]
 },
 "2024-03-27-gas-dynamics-ch-9-fanno-flow-part-1-87b2b40b.html": {
+"content": [
+[
+612,
+"7",
+"1"
+],
+[
+1446,
+"적",
+"체"
+],
+[
+1504,
+"Stagnation",
+""
+],
+[
+1517,
+"hal",
+"ro"
+],
+[
+2597,
+"2419",
+"0336"
+],
+[
+2864,
+"",
+"4"
+]
+],
 "markup": [
 [
 "<em>",
@@ -1160,6 +1332,18 @@
 ]
 },
 "2024-03-28-heat-and-mass-transfer-ch-3-1-dimensional-steady-state-conduction-overall-surface-efficiency-21006c70.html": {
+"content": [
+[
+381,
+"이",
+"으로인한온도변화가"
+],
+[
+625,
+"이",
+"으로인한온도변화가"
+]
+],
 "markup": [
 [
 "<em>",
@@ -1194,6 +1378,18 @@
 ]
 },
 "2024-03-28-heat-and-mass-transfer-ch-3-1-dimensional-steady-state-conduction-thermal-resistance-20f4a2ab.html": {
+"content": [
+[
+226,
+"2",
+"1"
+],
+[
+234,
+"1",
+"2"
+]
+],
 "spelling": [
 [
 643,
@@ -1271,6 +1467,28 @@
 ]
 },
 "2024-03-30-fluid-mechanics-ch-4-differential-relations-for-fluid-flow-linear-momentum-6f983610.html": {
+"content": [
+[
+1125,
+"",
+"rate"
+],
+[
+1193,
+"",
+"rate"
+],
+[
+1262,
+"",
+"rate"
+],
+[
+1283,
+"",
+"rate"
+]
+],
 "spelling": [
 [
 650,
@@ -1319,6 +1537,23 @@
 ]
 },
 "2024-03-30-fluid-mechanics-viscous-dissipation-rate-053ea7c0.html": {
+"content": [
+[
+854,
+"벡터",
+"텐서"
+],
+[
+873,
+"",
+"이중"
+],
+[
+885,
+"벡터",
+"텐서"
+]
+],
 "spelling": [
 [
 196,
@@ -1368,6 +1603,23 @@
 ]
 },
 "2024-03-31-fluid-mechanics-ch-4-the-stream-function-40586bcd.html": {
+"content": [
+[
+489,
+"gradient",
+"vector"
+],
+[
+500,
+"직",
+"곡"
+],
+[
+564,
+"Streamlin",
+"Controlsurfac"
+]
+],
 "spelling": [
 [
 54,
@@ -1387,6 +1639,28 @@
 ]
 },
 "2024-03-31-fluid-mechanics-ch-4-vorticity-and-irrotationality-ea1dc8d0.html": {
+"content": [
+[
+149,
+"",
+"d"
+],
+[
+917,
+"x/∂ϕ",
+"ϕ/∂x"
+],
+[
+925,
+"y/∂ϕ",
+"ϕ/∂y"
+],
+[
+933,
+"z/∂ϕ",
+"ϕ/∂z"
+]
+],
 "spelling": [
 [
 600,
@@ -1426,6 +1700,23 @@
 ]
 },
 "2024-03-31-fluid-mechanics-ch-6-law-of-the-wall-97c544f6.html": {
+"content": [
+[
+697,
+"turbulence",
+""
+],
+[
+906,
+"으로",
+"에서"
+],
+[
+1652,
+"5<y+<",
+"y+>"
+]
+],
 "spelling": [
 [
 55,
@@ -1485,6 +1776,33 @@
 ]
 },
 "2024-03-31-fluid-mechanics-ch-6-turbulence-modeling-62f07462.html": {
+"content": [
+[
+1672,
+"",
+"LowRe"
+],
+[
+1675,
+"sst2.",
+"2.LowRe"
+],
+[
+1683,
+"SST",
+""
+],
+[
+2333,
+"0",
+"1"
+],
+[
+2346,
+"1",
+"0"
+]
+],
 "spelling": [
 [
 186,
@@ -1579,6 +1897,13 @@
 ]
 },
 "2024-04-01-fluid-mechanics-ch-6-viscous-flow-in-ducts-moody-chart-0932c709.html": {
+"content": [
+[
+1557,
+"증가",
+"감소"
+]
+],
 "spelling": [
 [
 238,
@@ -1608,6 +1933,18 @@
 ]
 },
 "2024-04-02-fluid-mechanics-ch-7-flow-past-immersed-bodies-flow-separation-8975f264.html": {
+"content": [
+[
+608,
+"x",
+"y"
+],
+[
+643,
+"y/du",
+"u/dy"
+]
+],
 "spelling": [
 [
 120,
@@ -1632,6 +1969,13 @@
 ]
 },
 "2024-04-08-engineering-mathematics-ch-1-1st-order-ode-ca5620a2.html": {
+"content": [
+[
+1465,
+"x",
+""
+]
+],
 "spelling": [
 [
 794,
@@ -1661,6 +2005,23 @@
 ]
 },
 "2024-04-09-engineering-mathematics-ch-1-1st-order-ode-part-2-792b56b4.html": {
+"content": [
+[
+646,
+"",
+"Exact"
+],
+[
+1342,
+"Non-l",
+"L"
+],
+[
+1352,
+"",
+"Non-"
+]
+],
 "markup": [
 [
 "<em>",
@@ -1794,6 +2155,13 @@
 ]
 },
 "2024-04-09-engineering-mathematics-ch-2-2st-order-ode-part-2-ad088e2a.html": {
+"content": [
+[
+937,
+"1/(2i)",
+"2i"
+]
+],
 "spelling": [
 [
 29,
@@ -1927,6 +2295,23 @@
 ]
 },
 "2024-04-09-engineering-mathematics-ch-3-higher-order-linear-ode-485424fb.html": {
+"content": [
+[
+165,
+"2",
+"3"
+],
+[
+707,
+"y=yh+yp가최종GeneralSolution이",
+"r(x)가함수들의합이면yp(x)도합으로놓으"
+],
+[
+962,
+"I",
+"[0,...,0,1]"
+]
+],
 "spelling": [
 [
 110,
@@ -1960,6 +2345,18 @@
 ]
 },
 "2024-04-10-engineering-mathematics-ch-4-systems-of-ode-phase-plane-part1-50a09498.html": {
+"content": [
+[
+778,
+"=0",
+"가singular"
+],
+[
+1800,
+"T",
+"(λt)"
+]
+],
 "spelling": [
 [
 351,
@@ -2132,6 +2529,13 @@
 ]
 },
 "2024-04-10-engineering-mathematics-ch-6-laplace-transform-convolution-integral-eq-0a0e11de.html": {
+"content": [
+[
+181,
+"*",
+""
+]
+],
 "spelling": [
 [
 433,
@@ -2141,6 +2545,18 @@
 ]
 },
 "2024-04-10-engineering-mathematics-ch-6-laplace-transform-unit-step-function-diracs-delta-function-fde234b5.html": {
+"content": [
+[
+569,
+"Dirac'sdeltafunction이",
+"fk(t-a)"
+],
+[
+688,
+"높이",
+"함수"
+]
+],
 "spelling": [
 [
 403,
@@ -2170,6 +2586,18 @@
 ]
 },
 "2024-04-13-heat-and-mass-transfer-ch-5-transient-conduction-part-1-3e305984.html": {
+"content": [
+[
+53,
+"일정한",
+"있는"
+],
+[
+299,
+"flux",
+"rate"
+]
+],
 "spelling": [
 [
 689,
@@ -2194,6 +2622,13 @@
 ]
 },
 "2024-04-13-heat-and-mass-transfer-ch-5-transient-conduction-part-2-87908a7a.html": {
+"content": [
+[
+1298,
+"",
+"L"
+]
+],
 "markup": [
 [
 "<em>",
@@ -2218,6 +2653,33 @@
 ]
 },
 "2024-04-17-heat-and-mass-transfer-ch-1-introduction-cc73a560.html": {
+"content": [
+[
+253,
+"4",
+"1"
+],
+[
+1608,
+"",
+"4"
+],
+[
+1782,
+"1보다작은경우,",
+""
+],
+[
+1797,
+"부반사",
+"혀투과"
+],
+[
+1803,
+"기때문에",
+"는경우"
+]
+],
 "spelling": [
 [
 221,
@@ -2252,6 +2714,48 @@
 ]
 },
 "2024-04-18-thermodynamics-ch-1-introduction-ecbc9fe3.html": {
+"content": [
+[
+859,
+"h,u,s",
+"H,U,S"
+],
+[
+1551,
+"모든온도가다른",
+"두"
+],
+[
+1561,
+"만나면,",
+"각각다른한물질과"
+],
+[
+1588,
+"로전환된다",
+"라면,두물질도서로Thermalequilibriumstate라"
+],
+[
+1650,
+"Tripl",
+"Ic"
+],
+[
+1661,
+"",
+"(물의어는점)"
+],
+[
+1767,
+"삼중",
+"어는"
+],
+[
+2721,
+"톰슨",
+"제벡"
+]
+],
 "spelling": [
 [
 44,
@@ -2326,6 +2830,43 @@
 ]
 },
 "2024-04-18-thermodynamics-ch-2-properties-of-a-pure-substance-c40fcb2e.html": {
+"content": [
+[
+296,
+"phase",
+"성분"
+],
+[
+569,
+"왼",
+"오른"
+],
+[
+756,
+"6~7",
+"5~6"
+],
+[
+773,
+"0.987",
+"1.013"
+],
+[
+1389,
+"Fluid",
+"Vapor"
+],
+[
+1790,
+"T",
+"v"
+],
+[
+1825,
+"기체상수를",
+"상태방정식을"
+]
+],
 "spelling": [
 [
 534,
@@ -2350,6 +2891,13 @@
 ]
 },
 "2024-04-18-thermodynamics-ch-3-energy-equation-and-1st-law-of-td-c8ad81cb.html": {
+"content": [
+[
+1267,
+"거리가",
+"상호작용이"
+]
+],
 "spelling": [
 [
 314,
@@ -2374,6 +2922,13 @@
 ]
 },
 "2024-04-18-thermodynamics-ch-5-carnot-cycle-reversibility-19ab1a59.html": {
+"content": [
+[
+1687,
+"h/Tl",
+"l/Th"
+]
+],
 "spelling": [
 [
 158,
@@ -2470,6 +3025,18 @@
 ]
 },
 "2024-04-23-thermodynamics-ch-10-brayton-cycle-fc6c7e2e.html": {
+"content": [
+[
+1826,
+"h/Ql",
+"l/Qh"
+],
+[
+2014,
+"실제를",
+"이상을"
+]
+],
 "spelling": [
 [
 910,
@@ -2514,6 +3081,28 @@
 ]
 },
 "2024-04-23-thermodynamics-ch-10-otto-diesel-cycle-2e16d991.html": {
+"content": [
+[
+330,
+"료",
+"소"
+],
+[
+1338,
+"1→4는",
+"4→1은"
+],
+[
+1591,
+"감소",
+"증가"
+],
+[
+1620,
+"증가",
+"감소"
+]
+],
 "spelling": [
 [
 41,
@@ -2558,6 +3147,28 @@
 ]
 },
 "2024-04-23-thermodynamics-ch-6-entropy-thermodynamic-relation-b2f6cf88.html": {
+"content": [
+[
+1174,
+"1",
+"2"
+],
+[
+1476,
+"2",
+"1"
+],
+[
+1493,
+"3",
+"2"
+],
+[
+1511,
+"4",
+"3"
+]
+],
 "spelling": [
 [
 53,
@@ -2631,6 +3242,13 @@
 ]
 },
 "2024-04-23-thermodynamics-ch-9-rankine-cycle-424599d3.html": {
+"content": [
+[
+1219,
+"Quality",
+""
+]
+],
 "spelling": [
 [
 92,
@@ -2705,6 +3323,18 @@
 ]
 },
 "2024-04-23-thermodynamics-ch-9-refrigeration-cycle-739e9fa5.html": {
+"content": [
+[
+719,
+"2'→1",
+"1'→2"
+],
+[
+838,
+"실제와",
+"이상과"
+]
+],
 "spelling": [
 [
 43,
@@ -2882,6 +3512,13 @@
 ]
 },
 "2024-05-11-fluid-mechanics-ch-7-boundary-layer-equation-momentum-integral-relation-24bdd97e.html": {
+"content": [
+[
+1629,
+"작",
+"크"
+]
+],
 "spelling": [
 [
 4,
@@ -2936,6 +3573,18 @@
 ]
 },
 "2024-05-13-fluid-mechanics-reynolds-stress-16650681.html": {
+"content": [
+[
+622,
+"ma",
+""
+],
+[
+724,
+"z'z",
+"w'w"
+]
+],
 "spelling": [
 [
 144,
@@ -2970,6 +3619,18 @@
 ]
 },
 "2024-05-13-fluid-mechanics-strain-tensor-9adf946e.html": {
+"content": [
+[
+538,
+"",
+"rate"
+],
+[
+752,
+"1/",
+""
+]
+],
 "spelling": [
 [
 649,
@@ -3013,6 +3674,28 @@
 ]
 },
 "2024-05-13-fluid-mechanics-stress-tensor-lames-parameters-part2-cdf35039.html": {
+"content": [
+[
+215,
+"en",
+"o"
+],
+[
+334,
+"en",
+"o"
+],
+[
+407,
+"Modulus",
+"viscosity"
+],
+[
+432,
+"en",
+"o"
+]
+],
 "spelling": [
 [
 54,
@@ -3032,6 +3715,23 @@
 ]
 },
 "2024-09-20-physiology-of-blood-flow-and-metabolism-9cdb66e4.html": {
+"content": [
+[
+316,
+"LEF",
+"RIGH"
+],
+[
+355,
+"→",
+"&"
+],
+[
+2220,
+"경정맥내",
+"내경"
+]
+],
 "spelling": [
 [
 138,
@@ -3121,6 +3821,28 @@
 ]
 },
 "2024-09-21-blood-viscosity-5fca10bc.html": {
+"content": [
+[
+295,
+"1",
+"0.7"
+],
+[
+520,
+"nn",
+"ss"
+],
+[
+548,
+"nn",
+"ss"
+],
+[
+1098,
+"nn",
+"ss"
+]
+],
 "spelling": [
 [
 358,
@@ -3150,6 +3872,13 @@
 ]
 },
 "2024-09-21-cardiovascular-disease-plaque-formation-cc39eedf.html": {
+"content": [
+[
+734,
+"화",
+""
+]
+],
 "spelling": [
 [
 25,
@@ -3318,6 +4047,43 @@
 ]
 },
 "2024-09-23-cardiovascular-disease-aneurysm-part1-643043e1.html": {
+"content": [
+[
+216,
+"",
+"대"
+],
+[
+303,
+"",
+"대"
+],
+[
+806,
+"세포",
+"혈관"
+],
+[
+1179,
+"대",
+""
+],
+[
+1197,
+"대",
+""
+],
+[
+1205,
+"대",
+""
+],
+[
+1253,
+"대",
+""
+]
+],
 "spelling": [
 [
 41,
@@ -3357,6 +4123,28 @@
 ]
 },
 "2024-09-23-cardiovascular-disease-aneurysm-part2-ct-e93e237e.html": {
+"content": [
+[
+172,
+"할수있",
+"못하"
+],
+[
+203,
+"",
+"-"
+],
+[
+350,
+"ed",
+"y"
+],
+[
+388,
+"Angiogram",
+"Contrastagent"
+]
+],
 "spelling": [
 [
 546,
@@ -3366,6 +4154,13 @@
 ]
 },
 "2024-09-23-cardiovascular-disease-aneurysm-part2-mri-e19f95f2.html": {
+"content": [
+[
+937,
+"종",
+"횡"
+]
+],
 "spelling": [
 [
 1406,
@@ -3380,6 +4175,58 @@
 ]
 },
 "2024-09-23-cardiovascular-disease-aneurysm-part3-9d95a72b.html": {
+"content": [
+[
+46,
+"대",
+""
+],
+[
+1032,
+"",
+">"
+],
+[
+1086,
+"l",
+"narr"
+],
+[
+1446,
+"표준편차",
+"방향변화정도"
+],
+[
+1650,
+"inflammatory",
+"mural"
+],
+[
+1867,
+"하위",
+""
+],
+[
+1872,
+"",
+"이하"
+],
+[
+2008,
+"inflammatory",
+"mural"
+],
+[
+2047,
+"High",
+"Low"
+],
+[
+2148,
+"1",
+"0"
+]
+],
 "spelling": [
 [
 4,
@@ -3499,6 +4346,28 @@
 ]
 },
 "2024-09-23-cardiovascular-disease-aneurysm-part4-d06476e2.html": {
+"content": [
+[
+90,
+"제거하",
+"클립으로집"
+],
+[
+191,
+"비",
+"최소"
+],
+[
+350,
+"압력을",
+"WSS를"
+],
+[
+364,
+"압력이",
+"WSS가"
+]
+],
 "spelling": [
 [
 122,
@@ -3591,6 +4460,13 @@
 ]
 },
 "2024-09-24-ch2-1-regression-6130913c.html": {
+"content": [
+[
+693,
+"",
+"h"
+]
+],
 "spelling": [
 [
 21,
@@ -3699,6 +4575,18 @@
 ]
 },
 "2024-09-25-ch3-2-classification-logistic-regression-2d38745f.html": {
+"content": [
+[
+131,
+"의합이최소일",
+"가서로같을"
+],
+[
+160,
+"소",
+"대"
+]
+],
 "spelling": [
 [
 4,
@@ -3792,6 +4680,13 @@
 ]
 },
 "2024-09-26-bessels-equation-part1-f0c658ed.html": {
+"content": [
+[
+601,
+"함수",
+"방정식"
+]
+],
 "spelling": [
 [
 142,
@@ -3816,6 +4711,13 @@
 ]
 },
 "2024-09-29-bessels-equation-part2-aa6b0545.html": {
+"content": [
+[
+359,
+"함수",
+"방정식"
+]
+],
 "spelling": [
 [
 5,
@@ -3875,6 +4777,18 @@
 ]
 },
 "2024-09-29-ch1-kinematics-095db3e9.html": {
+"content": [
+[
+212,
+"gradient",
+"divergence"
+],
+[
+228,
+"gradient",
+"divergence"
+]
+],
 "spelling": [
 [
 166,
@@ -3909,6 +4823,38 @@
 ]
 },
 "2024-09-29-pulsatile-flow-1-flow-on-a-rigid-tube-a2e7aace.html": {
+"content": [
+[
+98,
+"order",
+"kind"
+],
+[
+538,
+"5",
+"3"
+],
+[
+1567,
+"",
+"h"
+],
+[
+2088,
+"동",
+""
+],
+[
+2405,
+"더",
+"대입"
+],
+[
+2778,
+"차",
+"종"
+]
+],
 "spelling": [
 [
 37,
@@ -3953,6 +4899,13 @@
 ]
 },
 "2024-09-29-pulsatile-flow-1-steady-flow-poiseuille-flow-3b681b4c.html": {
+"content": [
+[
+138,
+"order",
+"kind"
+]
+],
 "spelling": [
 [
 77,
@@ -4026,6 +4979,13 @@
 ]
 },
 "2024-09-30-ch2-conservation-laws-part2-bd80a4d3.html": {
+"content": [
+[
+962,
+"shear",
+"normal"
+]
+],
 "spelling": [
 [
 177,
@@ -4060,6 +5020,13 @@
 ]
 },
 "2024-09-30-ch2-conservation-laws-part3-58e9ad57.html": {
+"content": [
+[
+817,
+"내부",
+"역학적"
+]
+],
 "spelling": [
 [
 5,
@@ -4084,6 +5051,23 @@
 ]
 },
 "2024-10-02-ch2-conservation-laws-part4-boundary-condition-425d15ed.html": {
+"content": [
+[
+1344,
+"일정",
+"동일"
+],
+[
+1795,
+"2",
+"3"
+],
+[
+1804,
+"",
+",z"
+]
+],
 "markup": [
 [
 "<em>",
@@ -4152,6 +5136,23 @@
 ]
 },
 "2024-10-03-ch3-vorticity-dynamics-part1-circulation-vorticity-b7632fee.html": {
+"content": [
+[
+562,
+"직",
+"곡"
+],
+[
+595,
+"직",
+"곡"
+],
+[
+1828,
+"shearstress",
+"viscousforce"
+]
+],
 "spelling": [
 [
 126,
@@ -4284,6 +5285,18 @@
 ]
 },
 "2024-10-09-ch3-vorticity-dynamics-part3-vorticity-equation2-c39e8f20.html": {
+"content": [
+[
+1325,
+"",
+"-("
+],
+[
+1332,
+"",
+")"
+]
+],
 "markup": [
 [
 "<em>",
@@ -4372,6 +5385,28 @@
 ]
 },
 "2024-10-10-ch3-vorticity-dynamics-part4-non-inertial-rotating-frame-932839e9.html": {
+"content": [
+[
+748,
+"Divergence",
+"Gradient"
+],
+[
+855,
+"divergence",
+"gradient"
+],
+[
+875,
+"발산",
+"gradient"
+],
+[
+1039,
+"divergence",
+"gradient"
+]
+],
 "spelling": [
 [
 57,
@@ -4460,6 +5495,13 @@
 ]
 },
 "2024-10-18-ch3-vorticity-dynamics-biot-savart-vortex-induction-law1-a0f20ad4.html": {
+"content": [
+[
+1266,
+"연산자",
+"변수"
+]
+],
 "spelling": [
 [
 67,
@@ -4528,6 +5570,18 @@
 ]
 },
 "2024-11-02-coronary-artery-f85e0a5f.html": {
+"content": [
+[
+804,
+"lef",
+"righ"
+],
+[
+1076,
+"lef",
+"righ"
+]
+],
 "spelling": [
 [
 18,
@@ -4582,6 +5636,13 @@
 ]
 },
 "2024-11-02-heart-blood-circulation-a832e994.html": {
+"content": [
+[
+736,
+"근육섬유",
+"힘줄"
+]
+],
 "spelling": [
 [
 692,
@@ -4611,6 +5672,13 @@
 ]
 },
 "2024-11-02-lumped-parameter-modeling-coronary-artery-inlet-boundary-condition-a0d60591.html": {
+"content": [
+[
+412,
+"s",
+"min"
+]
+],
 "spelling": [
 [
 224,
@@ -4635,6 +5703,63 @@
 ]
 },
 "2024-11-03-pulsatile-flow-1-flow-on-a-elastic-tube-fed7f8d5.html": {
+"content": [
+[
+445,
+"벽면의두께",
+"튜브의반지름"
+],
+[
+460,
+"벽면의두께",
+"튜브의반지름"
+],
+[
+469,
+"두껍",
+"길"
+],
+[
+555,
+"두께가",
+"반지름이"
+],
+[
+561,
+"얇",
+"작"
+],
+[
+651,
+"",
+"변화"
+],
+[
+1279,
+"1",
+"0"
+],
+[
+1285,
+",",
+"종"
+],
+[
+1334,
+"specific",
+"particular"
+],
+[
+2040,
+"1차",
+"제1종"
+],
+[
+2077,
+"차",
+"종"
+]
+],
 "spelling": [
 [
 24,
@@ -4679,6 +5804,13 @@
 ]
 },
 "2024-11-17-pulsatile-flow-2-force-on-the-elastic-tube-wall-24dfbfde.html": {
+"content": [
+[
+878,
+"1",
+"2"
+]
+],
 "spelling": [
 [
 4,
@@ -4733,6 +5865,13 @@
 ]
 },
 "2024-11-17-pulsatile-flow-3-coupling-with-fluid-motion-on-the-elastic-tube-wall-679a15e3.html": {
+"content": [
+[
+1159,
+"",
+"변화율"
+]
+],
 "spelling": [
 [
 69,
@@ -4797,6 +5936,43 @@
 ]
 },
 "2024-11-17-pulsatile-flow-4-coupling-with-fluid-motion-on-the-elastic-tube-wall2-boundary-condition-c01a0707.html": {
+"content": [
+[
+148,
+"항등",
+"방정"
+],
+[
+220,
+"어떠한수가와도성립하는항등식이",
+"전부0인해말고다른해가있"
+],
+[
+419,
+"rigidwall",
+"inviscidflow"
+],
+[
+447,
+"rigid",
+"elastic"
+],
+[
+550,
+"o",
+"0"
+],
+[
+859,
+"Attenuat",
+"Dispers"
+],
+[
+952,
+"dispers",
+"attenuat"
+]
+],
 "spelling": [
 [
 83,
@@ -4821,6 +5997,18 @@
 ]
 },
 "2024-11-24-ch4-laminar-flow-c9d7693c.html": {
+"content": [
+[
+2013,
+"-",
+""
+],
+[
+2284,
+"유체",
+"실린더"
+]
+],
 "spelling": [
 [
 118,
@@ -4895,6 +6083,13 @@
 ]
 },
 "2024-11-24-ch4-laminar-flow-lubrication-theory-aae3dbcd.html": {
+"content": [
+[
+1327,
+"모",
+"수"
+]
+],
 "spelling": [
 [
 368,
@@ -4924,6 +6119,33 @@
 ]
 },
 "2024-11-24-ch4-laminar-flow-oseen-lamb-vortex-stokes-2nd-theorem-0df4ad37.html": {
+"content": [
+[
+42,
+"Theor",
+"Probl"
+],
+[
+643,
+"이론을",
+"문제를"
+],
+[
+1129,
+"를증가시켜",
+"에영향을주어"
+],
+[
+1140,
+"까지도달하게만들",
+"가0.06U까지줄어들게되"
+],
+[
+1167,
+"다시",
+"더"
+]
+],
 "spelling": [
 [
 37,
@@ -4963,6 +6185,23 @@
 ]
 },
 "2024-11-24-ch4-laminar-flow-stokes-first-theorem-7778353d.html": {
+"content": [
+[
+27,
+"Theor",
+"Probl"
+],
+[
+306,
+"theor",
+"probl"
+],
+[
+697,
+"3",
+"5"
+]
+],
 "spelling": [
 [
 20,
@@ -5012,6 +6251,18 @@
 ]
 },
 "2024-11-25-ch4-laminar-flow-hele-shaw-flow-68143f20.html": {
+"content": [
+[
+620,
+"Stream",
+"Potential"
+],
+[
+760,
+"Stream",
+"Potential"
+]
+],
 "spelling": [
 [
 52,
@@ -5046,6 +6297,13 @@
 ]
 },
 "2024-11-26-ch5-low-reynolds-number-flow-stokes-flow-part1-f1b8c02a.html": {
+"content": [
+[
+1454,
+"Body",
+"Surface"
+]
+],
 "spelling": [
 [
 133,
@@ -5090,6 +6348,18 @@
 ]
 },
 "2024-11-26-ch5-low-reynolds-number-flow-stokes-flow-part2-60a289e0.html": {
+"content": [
+[
+504,
+"",
+"h"
+],
+[
+1186,
+"",
+"/"
+]
+],
 "spelling": [
 [
 249,
@@ -5159,6 +6429,33 @@
 ]
 },
 "2024-11-28-ch5-low-reynolds-number-flow-stokes-flow-part3-72fa097f.html": {
+"content": [
+[
+1212,
+"j",
+"i"
+],
+[
+1298,
+"반대",
+"같은"
+],
+[
+1303,
+"-",
+"+"
+],
+[
+1916,
+"viscous",
+"Inertia"
+],
+[
+1942,
+"Inertia",
+"viscous"
+]
+],
 "spelling": [
 [
 397,
@@ -5292,6 +6589,13 @@
 ]
 },
 "2024-12-10-ch7-instability-3-inviscid-stability-03f09d6e.html": {
+"content": [
+[
+670,
+"*",
+"i"
+]
+],
 "markup": [
 [
 "<em>",
@@ -5326,6 +6630,33 @@
 ]
 },
 "2024-12-10-ch7-instability-3363abe8.html": {
+"content": [
+[
+824,
+"",
+"|k|"
+],
+[
+828,
+"|k|",
+""
+],
+[
+2727,
+"2",
+"1"
+],
+[
+2927,
+"ax",
+"in"
+],
+[
+2934,
+"",
+"이상"
+]
+],
 "spelling": [
 [
 386,
@@ -5443,6 +6774,13 @@
 ]
 },
 "2024-12-11-diffusion-model-212c4535.html": {
+"content": [
+[
+916,
+"독립시행",
+"Markovchain"
+]
+],
 "spelling": [
 [
 123,
@@ -5551,6 +6889,13 @@
 ]
 },
 "2024-12-11-image-segmentation-object-detection-e0d261df.html": {
+"content": [
+[
+568,
+"의갯수",
+"map의크기"
+]
+],
 "spelling": [
 [
 891,
@@ -5560,6 +6905,18 @@
 ]
 },
 "2024-12-11-physical-informed-neural-network-pinn-operator-learning-203823b9.html": {
+"content": [
+[
+550,
+"al",
+"s"
+],
+[
+1714,
+"합성곱",
+"내적"
+]
+],
 "spelling": [
 [
 6,
@@ -5649,6 +7006,13 @@
 ]
 },
 "2024-12-11-pre-trained-model-transfer-learning-89cf8306.html": {
+"content": [
+[
+1106,
+"분류",
+"segmentation"
+]
+],
 "spelling": [
 [
 590,
@@ -5698,6 +7062,13 @@
 ]
 },
 "2024-12-11-recurrent-neural-networkrnn-lstm-53bf1843.html": {
+"content": [
+[
+1067,
+"중에서",
+"을가지고"
+]
+],
 "spelling": [
 [
 41,
@@ -5771,6 +7142,13 @@
 ]
 },
 "2024-12-12-ch6-boundary-layer-theory-part1-thickness-e333fbd7.html": {
+"content": [
+[
+3184,
+"displacement",
+"boundarylayer"
+]
+],
 "markup": [
 [
 "<em>",
@@ -5840,6 +7218,18 @@
 ]
 },
 "2024-12-12-ch6-boundary-layer-theory-part2-blasius-solution-e4d5d87a.html": {
+"content": [
+[
+664,
+"x",
+"y"
+],
+[
+1742,
+"y",
+"η"
+]
+],
 "spelling": [
 [
 4,
@@ -5904,6 +7294,18 @@
 ]
 },
 "2024-12-12-ch6-boundary-layer-theory-part3-faker-skan-solution-thwaites-method-2dcedc07.html": {
+"content": [
+[
+591,
+"지수",
+"거듭제곱"
+],
+[
+632,
+"지수",
+"거듭제곱"
+]
+],
 "markup": [
 [
 "<em>",
@@ -5963,6 +7365,13 @@
 ]
 },
 "2024-12-12-ch6-boundary-layer-theory-part4-jets-5f6c8029.html": {
+"content": [
+[
+843,
+"급수",
+""
+]
+],
 "spelling": [
 [
 58,
@@ -5997,6 +7406,23 @@
 ]
 },
 "2024-12-12-ch6-boundary-layer-theory-part5-wake-70ff6dee.html": {
+"content": [
+[
+741,
+"non",
+""
+],
+[
+1041,
+"",
+"defect"
+],
+[
+1239,
+"8",
+"9"
+]
+],
 "markup": [
 [
 "<U0 ",
@@ -6111,6 +7537,13 @@
 ]
 },
 "2025-01-26-ch1-kinematics-part1-26ee5056.html": {
+"content": [
+[
+360,
+"0",
+"O"
+]
+],
 "spelling": [
 [
 412,
@@ -6185,6 +7618,23 @@
 ]
 },
 "2025-01-31-ch1-kinematics-part2-fc-6333c2e2.html": {
+"content": [
+[
+661,
+"L이",
+"V가"
+],
+[
+1174,
+"LV",
+"VR"
+],
+[
+1387,
+"를",
+"의제곱을"
+]
+],
 "spelling": [
 [
 1027,
@@ -6194,6 +7644,13 @@
 ]
 },
 "2025-01-31-ch1-kinematics-part3-strain-tensore-e-750e69fb.html": {
+"content": [
+[
+144,
+"UV",
+"VR"
+]
+],
 "markup": [
 [
 "<em>",
@@ -6233,6 +7690,18 @@
 ]
 },
 "2025-01-31-ch1-kinematics-part5-time-rate-of-change-of-a-material-element-faf22351.html": {
+"content": [
+[
+797,
+"",
+"의trace"
+],
+[
+807,
+"div",
+"grad"
+]
+],
 "spelling": [
 [
 76,
@@ -6242,6 +7711,18 @@
 ]
 },
 "2025-02-02-ch1-kinematics-part4-be-volume-and-area-deformation-16d08ca7.html": {
+"content": [
+[
+195,
+"",
+"^T"
+],
+[
+198,
+"^T",
+""
+]
+],
 "markup": [
 [
 "<em>",
@@ -6344,6 +7825,18 @@
 ]
 },
 "2025-02-02-ch2-stress-part3-p-piola-kirchhoff-stress-tensors-ccacb3e5.html": {
+"content": [
+[
+255,
+"전",
+"후"
+],
+[
+272,
+"후",
+"전"
+]
+],
 "spelling": [
 [
 461,
@@ -6363,6 +7856,13 @@
 ]
 },
 "2025-02-02-ch2-stress-part4-stress-power-ac22419a.html": {
+"content": [
+[
+281,
+"3",
+"2"
+]
+],
 "spelling": [
 [
 487,
@@ -6417,6 +7917,28 @@
 ]
 },
 "2025-03-19-cardiovascular-disease-plaque-calcification-e1a7eb30.html": {
+"content": [
+[
+1333,
+"B",
+"A"
+],
+[
+1801,
+"빛",
+"X선"
+],
+[
+2048,
+"Onlyc",
+"C"
+],
+[
+2121,
+"Onlyc",
+"C"
+]
+],
 "spelling": [
 [
 148,
@@ -6560,6 +8082,28 @@
 ]
 },
 "2025-04-11-ch1-introduction-to-vectors-and-tensors-part1-a0c37ca4.html": {
+"content": [
+[
+823,
+"",
+"^2"
+],
+[
+1434,
+"1",
+"2"
+],
+[
+2023,
+"사",
+"육"
+],
+[
+2210,
+"사",
+"육"
+]
+],
 "spelling": [
 [
 4,
@@ -6708,6 +8252,23 @@
 ]
 },
 "2025-04-11-ch1-introduction-to-vectors-and-tensors-part2-2e608b1d.html": {
+"content": [
+[
+1680,
+"ector",
+"alue"
+],
+[
+2517,
+"",
+"ntra"
+],
+[
+2734,
+"ntra",
+""
+]
+],
 "spelling": [
 [
 22,
@@ -6787,6 +8348,33 @@
 ]
 },
 "2025-04-11-ch1-introduction-to-vectors-and-tensors-part3-73f15381.html": {
+"content": [
+[
+183,
+"tensorproduct를",
+"contraction을"
+],
+[
+292,
+"tensorproduct",
+"contraction"
+],
+[
+696,
+"vecto",
+"scala"
+],
+[
+856,
+"x",
+"phi"
+],
+[
+1653,
+"2",
+"3"
+]
+],
 "spelling": [
 [
 407,
@@ -6811,6 +8399,18 @@
 ]
 },
 "2025-04-12-ch2-kinematics-part1-9b3a369d.html": {
+"content": [
+[
+2877,
+"x",
+"X"
+],
+[
+3494,
+"tenso",
+"scala"
+]
+],
 "spelling": [
 [
 305,
@@ -6880,6 +8480,28 @@
 ]
 },
 "2025-04-12-ch2-kinematics-part2-ce7942ef.html": {
+"content": [
+[
+1234,
+"후",
+"전"
+],
+[
+1460,
+"Mater",
+"Spat"
+],
+[
+1498,
+"Spat",
+"Mater"
+],
+[
+1569,
+"tenso",
+"scala"
+]
+],
 "spelling": [
 [
 443,
@@ -6909,6 +8531,18 @@
 ]
 },
 "2025-04-12-ch3-stress-part1-507a0d99.html": {
+"content": [
+[
+1204,
+"전",
+"후"
+],
+[
+1214,
+"후",
+"전"
+]
+],
 "spelling": [
 [
 339,
@@ -6923,6 +8557,13 @@
 ]
 },
 "2025-04-13-ch4-balance-principles-part1-mass-balance-and-rtt-17d2ccc5.html": {
+"content": [
+[
+332,
+",energy",
+""
+]
+],
 "spelling": [
 [
 99,
@@ -7100,6 +8741,38 @@
 ]
 },
 "2025-04-14-ch2-mathematical-description-of-physical-phenomena-058401ad.html": {
+"content": [
+[
+1316,
+"hyperbol",
+"ellipt"
+],
+[
+1555,
+"<",
+"="
+],
+[
+1680,
+"=",
+"<"
+],
+[
+1979,
+"influ",
+"depend"
+],
+[
+1997,
+"influ",
+"depend"
+],
+[
+2027,
+"influ",
+"depend"
+]
+],
 "spelling": [
 [
 49,
@@ -7253,6 +8926,13 @@
 ]
 },
 "2025-04-14-ch3-discretization-method-part2-wrm-fvm-82d3b5fd.html": {
+"content": [
+[
+1041,
+"x",
+"phi"
+]
+],
 "spelling": [
 [
 247,
@@ -7302,6 +8982,23 @@
 ]
 },
 "2025-04-14-ch3-discretization-method-part3-4-basic-rules-35c73bd3.html": {
+"content": [
+[
+2125,
+"e",
+"E"
+],
+[
+3787,
+"시간",
+"온도"
+],
+[
+3983,
+"음",
+"양"
+]
+],
 "spelling": [
 [
 23,
@@ -7401,6 +9098,18 @@
 ]
 },
 "2025-04-15-ch3-discretization-method-summary-90532705.html": {
+"content": [
+[
+360,
+"분",
+"산"
+],
+[
+465,
+"V",
+"D"
+]
+],
 "spelling": [
 [
 16,
@@ -7435,6 +9144,23 @@
 ]
 },
 "2025-04-15-ch4-balance-principles-part3-energy-balance-d7d79ef4.html": {
+"content": [
+[
+4032,
+"가",
+"의contraction이"
+],
+[
+4043,
+"",
+"변화율"
+],
+[
+4049,
+"",
+"거나같"
+]
+],
 "spelling": [
 [
 778,
@@ -7509,6 +9235,18 @@
 ]
 },
 "2025-04-16-ch5-elasticity-part1-d19ef153.html": {
+"content": [
+[
+989,
+"No",
+""
+],
+[
+3966,
+"3",
+"4"
+]
+],
 "spelling": [
 [
 13,
@@ -7726,6 +9464,18 @@
 ]
 },
 "2025-04-19-ch4-heat-conduction-part2-source-term-linearization-a8919f49.html": {
+"content": [
+[
+1493,
+"\"",
+"*"
+],
+[
+1569,
+"\"",
+"*"
+]
+],
 "spelling": [
 [
 136,
@@ -7770,6 +9520,18 @@
 ]
 },
 "2025-04-19-ch4-heat-conduction-part3-boundary-conditions-tdma-1aa1cf5b.html": {
+"content": [
+[
+1294,
+"-",
+"_"
+],
+[
+1538,
+"o",
+"0"
+]
+],
 "spelling": [
 [
 186,
@@ -7854,6 +9616,13 @@
 ]
 },
 "2025-05-03-ch4-heat-conduction-part4-implicit-explicit-d04bc961.html": {
+"content": [
+[
+3012,
+"obey",
+"violate"
+]
+],
 "spelling": [
 [
 35,
@@ -7943,6 +9712,13 @@
 ]
 },
 "2025-05-03-ch5-convection-and-diffusion-part1-upwind-scheme-80c14310.html": {
+"content": [
+[
+656,
+"Uns",
+"S"
+]
+],
 "spelling": [
 [
 188,
@@ -8042,6 +9818,13 @@
 ]
 },
 "2025-05-03-ch5-convection-and-diffusion-part2-exact-solution-vs-upwind-scheme-cd7bd5ce.html": {
+"content": [
+[
+1022,
+"분",
+"확"
+]
+],
 "spelling": [
 [
 100,
@@ -8106,6 +9889,33 @@
 ]
 },
 "2025-05-03-ch5-convection-and-diffusion-part3-expotential-hybrid-scheme-22af9e34.html": {
+"content": [
+[
+1117,
+"다",
+"따"
+],
+[
+1406,
+"속도는",
+"량은"
+],
+[
+1459,
+"속도는",
+"량은"
+],
+[
+1841,
+"발",
+"확"
+],
+[
+1871,
+"발",
+"확"
+]
+],
 "spelling": [
 [
 36,
@@ -8240,6 +10050,13 @@
 ]
 },
 "2025-05-03-ch5-convection-and-diffusion-part4-general-scheme-form-e7a6ff14.html": {
+"content": [
+[
+1627,
+"4",
+"5"
+]
+],
 "markup": [
 [
 "<em>",
@@ -8314,6 +10131,18 @@
 ]
 },
 "2025-05-07-turbulent-ch2-the-equation-of-fluid-motion-fc38a101.html": {
+"content": [
+[
+2860,
+"strainrate",
+"velocitygradient"
+],
+[
+2977,
+"strai",
+"rotatio"
+]
+],
 "spelling": [
 [
 217,
@@ -8383,6 +10212,33 @@
 ]
 },
 "2025-05-07-turbulent-ch3-the-statistical-description-of-turbulent-flows-27f64aa4.html": {
+"content": [
+[
+759,
+"F",
+"f"
+],
+[
+1713,
+"V",
+"U"
+],
+[
+1743,
+"V",
+"U"
+],
+[
+2050,
+"V",
+"U"
+],
+[
+3266,
+"vector",
+"matrix"
+]
+],
 "markup": [
 [
 "<U>",
@@ -8488,6 +10344,13 @@
 ]
 },
 "2025-06-11-ch5-elasticity-part3-bvp-intro-5e6b2f3f.html": {
+"content": [
+[
+549,
+"v",
+"u"
+]
+],
 "spelling": [
 [
 427,
@@ -8560,6 +10423,13 @@
 ]
 },
 "2025-06-11-ch5-elasticity-part7-thermal-elasticity1-76b95ff1.html": {
+"content": [
+[
+498,
+"4를",
+"3을"
+]
+],
 "spelling": [
 [
 112,
@@ -8619,6 +10489,13 @@
 ]
 },
 "2025-06-11-ch5-elasticity-part8-plain-strain-85c580ec.html": {
+"content": [
+[
+1048,
+"ess",
+"ain"
+]
+],
 "spelling": [
 [
 34,
@@ -8727,6 +10604,13 @@
 ]
 },
 "2025-06-11-ch6-plasticity-part1-about-plastic-direction-ddd4f984.html": {
+"content": [
+[
+964,
+"",
+"rate"
+]
+],
 "spelling": [
 [
 53,
@@ -8801,6 +10685,13 @@
 ]
 },
 "2025-06-11-ch6-plasticity-part2-flow-strength-0fc07e03.html": {
+"content": [
+[
+1368,
+"elastic으로",
+""
+]
+],
 "spelling": [
 [
 150,
@@ -8929,6 +10820,13 @@
 ]
 },
 "2025-06-13-ch6-finite-deformation-part1-referential-frame-momentum-balance-eq-b75875fb.html": {
+"content": [
+[
+1188,
+"ed",
+""
+]
+],
 "spelling": [
 [
 155,
@@ -9003,6 +10901,18 @@
 ]
 },
 "2025-06-13-ch6-finite-deformation-part2-finite-deformation-frame-indifference-f64ba720.html": {
+"content": [
+[
+940,
+"R",
+"B"
+],
+[
+1007,
+"V",
+"U"
+]
+],
 "markup": [
 [
 "<em>",
@@ -9097,6 +11007,18 @@
 ]
 },
 "2025-06-13-ch6-finite-deformation-part3-finite-deformation-balance-law-material-symmetry-c2c98b7a.html": {
+"content": [
+[
+357,
+"",
+"cyclic하게"
+],
+[
+398,
+"L",
+"D"
+]
+],
 "spelling": [
 [
 132,
@@ -9190,6 +11112,33 @@
 ]
 },
 "2025-09-04-ch2-qr-factorization-part1-gram-schmedit-2a1fae7c.html": {
+"content": [
+[
+334,
+"",
+"v는"
+],
+[
+343,
+"",
+"Pv-v는"
+],
+[
+964,
+"njugate",
+"mplement"
+],
+[
+1041,
+"P",
+"x"
+],
+[
+1636,
+"v",
+"q"
+]
+],
 "markup": [
 [
 "<em>",
@@ -9234,6 +11183,33 @@
 ]
 },
 "2025-09-04-ch2-qr-factorization-part2-householder-50d01ddf.html": {
+"content": [
+[
+1300,
+"",
+"^2"
+],
+[
+2580,
+"전체",
+"loop당"
+],
+[
+2667,
+"1",
+"n"
+],
+[
+2672,
+"n",
+"1"
+],
+[
+2695,
+"R을",
+"v를"
+]
+],
 "markup": [
 [
 "<em>",
@@ -9432,6 +11408,33 @@
 ]
 },
 "2025-09-04-random-forest-64bd6dc2.html": {
+"content": [
+[
+2518,
+"randomfores",
+"stratifiedspli"
+],
+[
+2644,
+"훈련",
+"테스트"
+],
+[
+2665,
+"학습",
+"테스트"
+],
+[
+2731,
+"",
+"s"
+],
+[
+2944,
+"독립",
+"의존"
+]
+],
 "spelling": [
 [
 641,
@@ -9466,6 +11469,13 @@
 ]
 },
 "2025-09-04-sobol-indices-93e8b2d1.html": {
+"content": [
+[
+1349,
+"u",
+"i"
+]
+],
 "spelling": [
 [
 555,
@@ -9495,6 +11505,23 @@
 ]
 },
 "2025-09-05-ch2-qr-factorization-part3-given-qr-method-2da4b405.html": {
+"content": [
+[
+240,
+"",
+"s"
+],
+[
+376,
+"",
+"s"
+],
+[
+612,
+"",
+"s"
+]
+],
 "spelling": [
 [
 180,
@@ -9519,6 +11546,18 @@
 ]
 },
 "2025-09-06-ch3-least-square-problem-fed1364e.html": {
+"content": [
+[
+554,
+"",
+"*"
+],
+[
+1350,
+"",
+"가fullrank면A"
+]
+],
 "markup": [
 [
 "<em>",
@@ -9593,6 +11632,73 @@
 ]
 },
 "2025-09-07-ch4-eigen-value-problems-part1-4b0a2a91.html": {
+"content": [
+[
+905,
+"",
+",4차"
+],
+[
+927,
+"4",
+"5"
+],
+[
+1215,
+"오름",
+"내림"
+],
+[
+1273,
+"",
+">"
+],
+[
+1553,
+"",
+"|"
+],
+[
+1558,
+"<0",
+"|<1"
+],
+[
+1566,
+"",
+"="
+],
+[
+1606,
+"",
+"^"
+],
+[
+2126,
+"",
+"en"
+],
+[
+2363,
+"u",
+"μ"
+],
+[
+2552,
+"",
+"-1"
+],
+[
+3509,
+"",
+"transpose"
+],
+[
+3535,
+"대칭",
+"전치"
+]
+],
 "markup": [
 [
 "<em>",
@@ -9742,6 +11848,88 @@
 ]
 },
 "2025-09-08-ch4-eigen-value-problem-part2-48b08863.html": {
+"content": [
+[
+606,
+"Sigm",
+"Lambd"
+],
+[
+617,
+"nonsingular",
+"diagonalizable"
+],
+[
+650,
+"Sigm",
+"Lambd"
+],
+[
+1752,
+"1과",
+"와"
+],
+[
+1791,
+"행",
+"열"
+],
+[
+1880,
+"행의1열,2열",
+"열의1행,2행"
+],
+[
+1952,
+"행",
+"열"
+],
+[
+1959,
+"열",
+"행"
+],
+[
+2294,
+"",
+"etranspos"
+],
+[
+2783,
+"행",
+"열"
+],
+[
+2853,
+"무시하",
+"없애려"
+],
+[
+2861,
+"2행의offdiagonal",
+"1열의bulge"
+],
+[
+3187,
+"2행의offdiagonal",
+"1열의bulge"
+],
+[
+3260,
+"행",
+"열"
+],
+[
+3279,
+"행",
+"열"
+],
+[
+3318,
+"행",
+"열"
+]
+],
 "markup": [
 [
 "<em>",
@@ -9861,6 +12049,38 @@
 ]
 },
 "2025-09-09-ch5-singular-value-decompositionsvd-part1-b7b20751.html": {
+"content": [
+[
+827,
+"rxn",
+"nxr"
+],
+[
+1365,
+"만",
+"도"
+],
+[
+1373,
+"진",
+"지도"
+],
+[
+1809,
+"Matrix",
+"Vector"
+],
+[
+2296,
+"Matrix",
+"value"
+],
+[
+2475,
+"오름",
+"내림"
+]
+],
 "markup": [
 [
 "<em>",
@@ -9945,6 +12165,28 @@
 ]
 },
 "2025-09-11-ch5-singular-value-decompositionsvd-part2-dc0c75b4.html": {
+"content": [
+[
+716,
+"일",
+"이고Σ성분이전부다를"
+],
+[
+1074,
+"지않",
+""
+],
+[
+2618,
+"V",
+"U"
+],
+[
+3535,
+"안정적이고,conditionnumber",
+"간단하고,연산량"
+]
+],
 "markup": [
 [
 "<em>",
@@ -9958,6 +12200,33 @@
 "spelling": []
 },
 "2025-09-12-ch3-probability-multi-model-gmm-a87f5c52.html": {
+"content": [
+[
+2418,
+"8",
+"1"
+],
+[
+2489,
+"1,z2,z",
+"=1,2,"
+],
+[
+2925,
+"가우시안",
+""
+],
+[
+2951,
+"랑",
+"란"
+],
+[
+3450,
+"",
+",z"
+]
+],
 "spelling": [
 [
 717,
@@ -10062,6 +12331,43 @@
 ]
 },
 "2025-09-12-ch3-probability-part1-multivariant-gaussian-distribution-c2a22bd6.html": {
+"content": [
+[
+365,
+"공분산으",
+"표준편차"
+],
+[
+557,
+"",
+"or-1"
+],
+[
+570,
+"0",
+"-1"
+],
+[
+1402,
+"공분산",
+"상관계수"
+],
+[
+2002,
+"^T",
+""
+],
+[
+2081,
+"열",
+"행"
+],
+[
+2843,
+"nc",
+"t"
+]
+],
 "spelling": [
 [
 972,
@@ -10141,6 +12447,13 @@
 ]
 },
 "2025-09-12-ch3-probability-part2-linear-gaussian-systems-0c42ee02.html": {
+"content": [
+[
+1830,
+"수",
+"원이"
+]
+],
 "spelling": [
 [
 96,
@@ -10200,6 +12513,23 @@
 ]
 },
 "2025-09-12-ch3-probability-part3-the-exponential-family-multi-model-12d95d9e.html": {
+"content": [
+[
+607,
+"Laplac",
+"Hess"
+],
+[
+821,
+"제약조건",
+"항"
+],
+[
+1047,
+"소",
+"대"
+]
+],
 "spelling": [
 [
 55,
@@ -10249,6 +12579,38 @@
 ]
 },
 "2025-09-13-ch4-statistics-maximum-likelihood-estimationmle-665924c5.html": {
+"content": [
+[
+1554,
+"BoundaryCondition",
+"제약조건"
+],
+[
+2400,
+"AC",
+"CA"
+],
+[
+2407,
+"자유롭게",
+"순환으로"
+],
+[
+2832,
+"gna",
+""
+],
+[
+2839,
+"",
+"ary"
+],
+[
+2860,
+"ost",
+"aximum"
+]
+],
 "spelling": [
 [
 410,
@@ -10308,6 +12670,38 @@
 ]
 },
 "2025-09-13-ch6-conditioning-and-stability-part1-ff23598e.html": {
+"content": [
+[
+777,
+"al",
+"ed"
+],
+[
+1639,
+"e",
+"um"
+],
+[
+2356,
+"e",
+"um"
+],
+[
+2510,
+"e",
+"um"
+],
+[
+3609,
+"함수",
+"행렬"
+],
+[
+3687,
+"",
+"A"
+]
+],
 "spelling": [
 [
 622,
@@ -10417,6 +12811,38 @@
 ]
 },
 "2025-09-13-ch6-conditioning-and-stability-part2-95925f9b.html": {
+"content": [
+[
+241,
+"차이",
+"비율"
+],
+[
+259,
+"를",
+"의하한을"
+],
+[
+1337,
+"",
+"^"
+],
+[
+1348,
+"",
+"^"
+],
+[
+1382,
+"",
+"^"
+],
+[
+1393,
+"",
+"^"
+]
+],
 "spelling": [
 [
 186,
@@ -10451,6 +12877,13 @@
 ]
 },
 "2025-09-14-ch4-statistics-bayesian-statistics-c6351fc3.html": {
+"content": [
+[
+1798,
+"가속해있는",
+"와conjugate인"
+]
+],
 "spelling": [
 [
 605,
@@ -10585,6 +13018,53 @@
 ]
 },
 "2025-09-14-ch4-statistics-other-estimation-methods-map-regularization-1c4de794.html": {
+"content": [
+[
+1235,
+"",
+"-"
+],
+[
+1927,
+"gna",
+""
+],
+[
+1934,
+"",
+"ary"
+],
+[
+1996,
+"Regularized",
+""
+],
+[
+2021,
+"MAP",
+""
+],
+[
+2447,
+"Regularized",
+""
+],
+[
+2488,
+"RegularizedEmpirical",
+"Cross-validated"
+],
+[
+2537,
+"",
+"lambda5개에대해"
+],
+[
+2575,
+"집합의",
+""
+]
+],
 "spelling": [
 [
 84,
@@ -10669,6 +13149,58 @@
 ]
 },
 "2025-09-28-ch7-state-of-equation-last-of-direct-method-b040537e.html": {
+"content": [
+[
+623,
+"ingular",
+"quare"
+],
+[
+671,
+"umber",
+"orm"
+],
+[
+1089,
+"Fullrank,",
+""
+],
+[
+1310,
+"기저",
+""
+],
+[
+1840,
+"열1-열",
+"행1-행"
+],
+[
+2216,
+"e",
+"l"
+],
+[
+2220,
+"T",
+""
+],
+[
+2235,
+"",
+"-1"
+],
+[
+2551,
+"열",
+"행"
+],
+[
+2556,
+"열",
+"행"
+]
+],
 "spelling": [
 [
 232,
@@ -10763,6 +13295,23 @@
 ]
 },
 "2025-09-28-ch8-classical-iterative-method-part1-d4512312.html": {
+"content": [
+[
+1116,
+"Jacobi",
+"Gauss-seidel"
+],
+[
+1134,
+"이전의",
+"된"
+],
+[
+1574,
+"e(k+1)-e(k)를",
+"위두식의뺄셈을"
+]
+],
 "spelling": [
 [
 91,
@@ -10802,6 +13351,13 @@
 ]
 },
 "2025-10-12-ch8-krylov-subspace-2b8c713c.html": {
+"content": [
+[
+2041,
+"곱",
+"더"
+]
+],
 "spelling": [
 [
 1163,
@@ -10846,6 +13402,28 @@
 ]
 },
 "2025-10-30-ch9-fenicsx-and-parallel-computing-c21eba90.html": {
+"content": [
+[
+172,
+"영국",
+"미국,스웨덴"
+],
+[
+350,
+"ambridge",
+"hicago,Chalmers"
+],
+[
+2356,
+"r",
+"d"
+],
+[
+2411,
+"++",
+""
+]
+],
 "spelling": [
 [
 164,
@@ -10900,6 +13478,28 @@
 ]
 },
 "2026-02-24-agentic-ai-design-patterns-c300e756.html": {
+"content": [
+[
+1962,
+"e",
+"or"
+],
+[
+2368,
+"e",
+"or"
+],
+[
+4283,
+"자",
+""
+],
+[
+4299,
+"r",
+""
+]
+],
 "spelling": [
 [
 909,

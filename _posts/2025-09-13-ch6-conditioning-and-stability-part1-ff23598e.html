@@ -54,7 +54,7 @@
 <blockquote class="callout callout-yellow" data-icon="💡"><p><strong>Conditioning</strong> - 수학적 문제 자체에서 오차에 민감정도,</p>
 <p><strong>Stability</strong> - 알고리즘 자체에서 floating 오차에 민감정도</p></blockquote>
 <hr />
-<p>이제 수학적으로 분석해보자. Normal vector 집합 X, Y가 있고 Mapping해주는 연속적인 함수 f가 있다고 하자.</p>
+<p>이제 수학적으로 분석해보자. Normed vector 집합 X, Y가 있고 Mapping해주는 연속적인 함수 f가 있다고 하자.</p>
 <p><img width="150" alt="Ch6. Conditioning and Stability - part1" src="./images/img-004.png" /></p>
 <p>여기서, 하나의 데이터 x를 추출해보자.</p>
 <p><img width="120" alt="Ch6. Conditioning and Stability - part1" src="./images/img-005.png" /></p>
@@ -91,7 +91,7 @@
 <p><img width="390" alt="Ch6. Conditioning and Stability - part1" src="./images/img-014.png" /></p>
 <p>Condition Number를 정의대로 구하기 위해 구해보면, 다음과 같이 θ에 관한 함수로 나온다.</p>
 <p><img width="860" alt="Ch6. Conditioning and Stability - part1" src="./images/img-015.png" /></p>
-<p>즉 <strong>sup</strong>는 supreme의 약자로, 가능한 방향중에서 가장 큰값을 의미한다.</p>
+<p>즉 <strong>sup</strong>는 supremum의 약자로, 가능한 방향중에서 가장 큰값을 의미한다.</p>
 <p><img width="290" alt="Ch6. Conditioning and Stability - part1" src="./images/img-009.png" /></p>
 <p>따라서, 가장 큰 값은 θ = 0 일때 이므로, Absolute Condition Number = 3임을 알 수 있다.</p>
 <p><img width="370" alt="Ch6. Conditioning and Stability - part1" src="./images/img-016.png" /></p>
@@ -127,13 +127,13 @@
 <p><img width="520" alt="Ch6. Conditioning and Stability - part1" src="./images/img-024.png" /></p>
 <p><img width="290" alt="Ch6. Conditioning and Stability - part1" src="./images/img-025.png" /></p>
 <p><img width="180" alt="Ch6. Conditioning and Stability - part1" src="./images/img-026.png" /></p>
-<p>이므로, supreme은 등호가 성립할때 이다.</p>
+<p>이므로, supremum은 등호가 성립할때 이다.</p>
 <p><img width="290" alt="Ch6. Conditioning and Stability - part1" src="./images/img-027.png" /></p>
 <p>Relative Condition Number when f(x) = Ax</p>
 <p>재미있는 사실은 A is square and Non singular Matrix의 경우 역행렬이 존재하므로, A-1을 기준으로 operator norm을 정의가 가능하다.</p>
 <p><img width="270" alt="Ch6. Conditioning and Stability - part1" src="./images/img-028.png" /></p>
 <p>Definition of operator Norm</p>
-<p>supreme기호이므로, 아래 부등식이 성립한다는 것.</p>
+<p>supremum기호이므로, 아래 부등식이 성립한다는 것.</p>
 <p><img width="160" alt="Ch6. Conditioning and Stability - part1" src="./images/img-029.png" /></p>
 <p>따라서, Relative Condition Number는 다음처럼 표현가능하다.</p>
 <p><img width="230" alt="Ch6. Conditioning and Stability - part1" src="./images/img-030.png" /></p>
@@ -182,9 +182,9 @@
 <p>||A||2의 정의 자체가 가장 최대로 elongation할 수 있는 값이므로,</p>
 <p><img width="180" alt="Ch6. Conditioning and Stability - part1" src="./images/img-042.png" /></p>
 <p>maximum singular value of A</p>
-<p>역함수의 경우 singular value또한 inverse이므로, 가장 큰값은 sigma가 가장 작을때 일 것이다.</p>
+<p>역행렬의 경우 singular value또한 inverse이므로, 가장 큰값은 sigma가 가장 작을때 일 것이다.</p>
 <p><img width="170" alt="Ch6. Conditioning and Stability - part1" src="./images/img-043.png" /></p>
-<p>σm : smallest singular Value of</p>
+<p>σm : smallest singular Value of A</p>
 <p><img width="860" alt="Ch6. Conditioning and Stability - part1" src="./images/img-044.png" /></p>
 <p><img width="270" alt="Ch6. Conditioning and Stability - part1" src="./images/img-045.png" /></p>
 <p><img width="860" alt="Ch6. Conditioning and Stability - part1" src="./images/img-044.png" /></p>

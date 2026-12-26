@@ -105,7 +105,7 @@ otherwise , 0</p>
 <p><img width="330" alt="Ch3 Discretization method - part3 (4 Basic rules)" src="./images/img-012.png" /></p>
 <p>WMR적용한 우리가 풀고자한 Eq.</p>
 <p><img width="570" alt="Ch3 Discretization method - part3 (4 Basic rules)" src="./images/img-018.png" /></p>
-<p>드디어 Finally, eventually 이렇게 <strong>Tp, Te, TW, b 로 이루어진 algebraic Eq</strong>으로 전환하였다.</p>
+<p>드디어 Finally, eventually 이렇게 <strong>Tp, TE, TW, b 로 이루어진 algebraic Eq</strong>으로 전환하였다.</p>
 <p><img width="230" alt="Ch3 Discretization method - part3 (4 Basic rules)" src="./images/img-019.png" /></p>
 <p>위 식은 잘생각해보면 node P를 기준으로하는 Control volume1개에 관한 1개의 식이다. 따라서, 다시 원점으로 우리가 풀고자한 문제로 돌아가보자.</p>
 <p><img width="390" alt="Ch3 Discretization method - part3 (4 Basic rules)" src="./images/img-006.jpg" /></p>
@@ -157,12 +157,12 @@ otherwise , 0</p>
 <h3>3. negative slope-linearization of source term.</h3>
 <p><img width="180" alt="Ch3 Discretization method - part3 (4 Basic rules)" src="./images/img-029.png" /></p>
 <p>Linearized source term</p>
-<p>다음 챕터에서 바로 다루겠지만, 실제로 source term = S(T) 시간에 따른 함수이다. (보통 quadratic, polynomial eq)</p>
+<p>다음 챕터에서 바로 다루겠지만, 실제로 source term = S(T) 온도에 따른 함수이다. (보통 quadratic, polynomial eq)</p>
 <p>이를 우리는 algebraic eq으로 바꿔주기 위해서, source term linearization을 진행하여 위의 form으로 fix해준다.</p>
 <p>여기서 책의 저자는 <strong>SP가 무조건 0보다 작거나 같아야 한다</strong>고 말하고 있다.</p>
 <p><img width="500" alt="Ch3 Discretization method - part3 (4 Basic rules)" src="./images/img-030.png" /></p>
 <p>3rd rule from the 4 basic rule for the realistic algebraic eq.</p>
-<p>먼저 만약에 SP가 음수라면, linearized source term을 대입한 algebraic eq에서</p>
+<p>먼저 만약에 SP가 양수라면, linearized source term을 대입한 algebraic eq에서</p>
 <p><img width="310" alt="Ch3 Discretization method - part3 (4 Basic rules)" src="./images/img-031.jpg" /></p>
 <p>2번째 규칙을 위반할 수 있다. 왜? TP의 계수가 음수일 여지가 존재하기 때문이다.</p>
 <h3>4. sum of the neighbor coefficients.</h3>

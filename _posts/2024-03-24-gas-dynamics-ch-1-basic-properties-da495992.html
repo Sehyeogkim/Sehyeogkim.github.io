@@ -47,7 +47,7 @@ Therefore, the Chapter 1 deals with the basic prerequisites for Gas dynamics</p>
 <li><strong>Specific volume</strong> : 1/ρ</li>
 <li><strong>Specific weight</strong> : ρg</li>
 </ul>
-<h2>2. Pressure ( P ) [unit : N/㎥]</h2>
+<h2>2. Pressure ( P ) [unit : N/㎡]</h2>
 <ul>
 <li><strong>Absolute pressure</strong>: measured with respect to a perfect vacuum</li>
 <li><strong>Gage pressure</strong>: measured with respect to the surrounding pressure(1atm)</li>
@@ -118,7 +118,7 @@ Therefore, the Chapter 1 deals with the basic prerequisites for Gas dynamics</p>
 <ol>
 <li>Neglect of molecular interaction</li>
 <li>Internal energy = molecule internal E + molecule Potential E + molecule kinetic E = u(T)</li>
-<li>Enthalpy = u + pv = u(T) + nRT = h(T)</li>
+<li>Enthalpy = u + pv = u(T) + RT = h(T)</li>
 </ol>
 <p>즉 내부에너지와 엔탈피 모두 <strong>온도 only dependent</strong> 한 함수라는 것</p>
 <h2>9. Specific heat(c)</h2>
@@ -137,7 +137,7 @@ Therefore, the Chapter 1 deals with the basic prerequisites for Gas dynamics</p>
 <p><img width="230" alt="[Gas Dynamics] Ch 1 Basic properties" src="./images/img-015.png" /></p>
 <p><img width="110" alt="[Gas Dynamics] Ch 1 Basic properties" src="./images/img-016.png" /></p>
 <h3>Liquid 의 경우</h3>
-<p>dh = du +d(pv) = du + pdv + pdv</p>
+<p>dh = du +d(pv) = du + pdv + vdp</p>
 <p>핵심은 liquid 의 경우 incompressible 하므로 dv = 0 뿐만아니라 밀도가 높기때문에 v = 0 이라고 봐도 무방하다</p>
 <p>따라서 dh= du</p>
 <p>결국 <strong>c = cp=cv</strong></p>
@@ -150,12 +150,12 @@ Therefore, the Chapter 1 deals with the basic prerequisites for Gas dynamics</p>
 <p>k = cp/cv (ratio of specific heat)</p>
 <p>R = cp-cv (gas constant)</p>
 <p><img width="650" alt="[Gas Dynamics] Ch 1 Basic properties" src="./images/img-018.png" /></p>
-<p>보통 시간에 따라서 Cp,Cv는 증가한다.</p>
+<p>보통 온도에 따라서 Cp,Cv는 증가한다.</p>
 <p>그 이유는 molecular vibration 이 분자구조가 복잡할수록 더 mode가 많아진다. 따라서 열용량이 커지는 것.</p>
 <h3>General gas 의 경우</h3>
 <p>일반 기체의 경우 Temperature 가 크고 pressure이 0 에 가까울경우 Ideal gas 성질을 띈다. 따라서</p>
 <ul>
-<li>Cv = Cv0: zero-volume specific heat</li>
+<li>Cv = Cv0: zero-pressure specific heat</li>
 <li>Cp = Cp0: Zero-pressure specific heat</li>
 </ul>
 <p>이렇게 두가지로 나누어 정의한다.</p>

@@ -77,7 +77,7 @@
 <li>A : m x n</li>
 <li>U_hat : m x r</li>
 <li>Σ_hat : r x r</li>
-<li>V _hat: r x n</li>
+<li>V _hat: n x r</li>
 </ul>
 <p>즉 필요없는 정보는 저장하지 않는 다는 것.</p>
 <h2>해의 유일성</h2>
@@ -96,7 +96,7 @@
 <p>우리가 방금 전에 다룬 SVD랑 비교해보면,</p>
 <ol>
 <li>SVD는 A: m x n 이어도 가능하고, 모든 상황에서 가능하다.</li>
-<li>U,V는 Orthogonal Matrix ( Orthonormal vector로 구성), (X는 서로 수직이지만 Normal하진 않아도됨)</li>
+<li>U,V는 Orthogonal Matrix ( Orthonormal vector로 구성), (X는 서로 수직이지도 Normal하지도 않아도됨)</li>
 <li>Sigma가 diagonal Matrix이지만 Singular Value, Eigen value 서로 다름.</li>
 </ol>
 <p><img width="160" alt="5. Singular Value Decomposition(SVD) - part1" src="./images/img-009.png" /></p>
@@ -118,7 +118,7 @@
 <h3>1. Spectral Norm</h3>
 <p><img width="350" alt="5. Singular Value Decomposition(SVD) - part1" src="./images/img-018.png" /></p>
 <p>Spectral Norm</p>
-<p>편의상 ||x|| = 1인 x Matrix를 다음과 같이 정의하자.</p>
+<p>편의상 ||x|| = 1인 x Vector를 다음과 같이 정의하자.</p>
 <p><img width="270" alt="5. Singular Value Decomposition(SVD) - part1" src="./images/img-021.png" /></p>
 <p>V: Singular right Matrix. (unitary Matrix)</p>
 <p><img width="820" alt="5. Singular Value Decomposition(SVD) - part1" src="./images/img-022.png" /></p>
@@ -157,7 +157,7 @@
 <p><img width="570" alt="5. Singular Value Decomposition(SVD) - part1" src="./images/img-034.png" /></p>
 <p><img width="320" alt="5. Singular Value Decomposition(SVD) - part1" src="./images/img-035.png" /></p>
 <p>즉 여기서, <strong>r개의 singular value의 정보</strong>가 저장되어 있다.</p>
-<p>여기서 저장공간의 부족으로 중요한 (값이 큰) <strong>k개의 singular Matrix</strong>만 저장할 수 있을까???? (only k singular value Matrix)</p>
+<p>여기서 저장공간의 부족으로 중요한 (값이 큰) <strong>k개의 singular value</strong>만 저장할 수 있을까???? (only k singular value Matrix)</p>
 <p><img width="420" alt="5. Singular Value Decomposition(SVD) - part1" src="./images/img-036.png" /></p>
 <p>당연히, Ak ! = A 일 것이다. 그 오차를 norm 으로 표현하면 다음과 같다.</p>
 <p><img width="140" alt="5. Singular Value Decomposition(SVD) - part1" src="./images/img-037.png" /></p>
@@ -165,6 +165,6 @@
 <p><img width="630" alt="5. Singular Value Decomposition(SVD) - part1" src="./images/img-038.png" /></p>
 <p>best rank k approximation.</p>
 <p>어려워보이지만, 생각보다 쉽게 이해할 수 있다. Ak에서 결국 담지 않은 원래 A의 정보: (σ k+1 ~ r)</p>
-<p>그리고 그 순서는 오름차순이기 때문에 σ k + 1이 가장 담지 못한 정보중에서 큰 정보이다. 따라서, 우리는 error를 σ k+1(scalar)값이 표현한다고 설정하는 것.</p>
+<p>그리고 그 순서는 내림차순이기 때문에 σ k + 1이 가장 담지 못한 정보중에서 큰 정보이다. 따라서, 우리는 error를 σ k+1(scalar)값이 표현한다고 설정하는 것.</p>
 <blockquote class="callout callout-yellow" data-icon="💡"><p>다시 정리하면, 우리는 <strong>threshold e</strong>를 설정하고, 이를 기준으로 저장할 singular Value 들을 분류한후, Ak 새로운 Matrix를 가지고 작업한다. (계산속도 빨라짐, 정보저장공간 확보)</p></blockquote>
 <p><img width="600" alt="5. Singular Value Decomposition(SVD) - part1" src="./images/img-039.png" /></p>{% endraw %}

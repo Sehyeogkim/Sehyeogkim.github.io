@@ -62,7 +62,7 @@
 <p><img width="440" alt="Ch4 Heat conduction - part3 (Boundary Conditions, TDMA)" src="./images/img-009.png" /></p>
 <p>오른쪽 벽면에서 자연대류가 있는 경우.</p>
 <p>위 문제는 Steady 2D Heat conduction problem이고, TP 기준 Control volume에 관한 식을 세우는 과정이다.</p>
-<p>결론적으로 <strong>q''_e = h(T_inf - T-P)</strong> - 자연대류 식 을 이용하여 heat flux를 위 식으로 replace해준 형태이다.</p>
+<p>결론적으로 <strong>q''_e = h(T_inf - T_P)</strong> - 자연대류 식 을 이용하여 heat flux를 위 식으로 replace해준 형태이다.</p>
 <p><img width="470" alt="Ch4 Heat conduction - part3 (Boundary Conditions, TDMA)" src="./images/img-010.png" /></p>
 <p>자 여기까지 boundary condition 설정을 끝냈다면, 이제 모든 control volume에 대해서 방정식을 어떻게 세워야 하는지를 우리는 터득한 것이다. 즉 밑의 임의의 상자에 대해서 5번의 식을 도출 할 수 있다.</p>
 <p><img width="530" alt="Ch4 Heat conduction - part3 (Boundary Conditions, TDMA)" src="./images/img-011.png" /></p>
@@ -72,7 +72,7 @@
 <p>이렇게 1 → N 까지의 Control Volume이 존재한다고 가정하자.</p>
 <p><img width="700" alt="Ch4 Heat conduction - part3 (Boundary Conditions, TDMA)" src="./images/img-013.png" /></p>
 <p>여기서 trick이 있다. 5번식에 i = 1을 넣으면 1번 노드를 기준으로 하는 Control volume의 Discretized Eq이 도출된다.</p>
-<p>하지만 To은 존재를 하지 않는다(1번 노드의 왼쪽 노드는 존재하지 않는다) 따라서 우리는 자동적으로 <strong>c1 = 0</strong> 으로 정의하여 T0값이 무엇이든 영향을 주지 않도록 설정한다.</p>
+<p>하지만 T0은 존재를 하지 않는다(1번 노드의 왼쪽 노드는 존재하지 않는다) 따라서 우리는 자동적으로 <strong>c1 = 0</strong> 으로 정의하여 T0값이 무엇이든 영향을 주지 않도록 설정한다.</p>
 <p><img width="340" alt="Ch4 Heat conduction - part3 (Boundary Conditions, TDMA)" src="./images/img-014.png" /></p>
 <p>같은 원리로 맨 오른쪽 노드는 자신을 기준으로 오른쪽 노드가 존재하지 않으므로, 따라서, <strong>bn = 0</strong> 으로 설정한다.</p>
 <p><img width="360" alt="Ch4 Heat conduction - part3 (Boundary Conditions, TDMA)" src="./images/img-015.png" /></p>

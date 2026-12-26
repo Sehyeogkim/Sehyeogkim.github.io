@@ -83,8 +83,8 @@ jeffdissel.tistory.com</p>
 <p><img width="720" alt="[Fluid mechanics] Ch 6. Turbulence modeling" src="./images/img-009.png" /></p>
 <p><img width="770" alt="[Fluid mechanics] Ch 6. Turbulence modeling" src="./images/img-010.png" /></p>
 <p>하지만 이렇게만 모델링 하면 한계가 있죠, 이전에 karman은 벽에서 거리가 멀수록 Mixing length가 크고, Eddy size가 커지는 경향이 있다고 했습니다. 이것을 위 k-e model에서는 반영이 안된거예요.</p>
-<p>그 단점을 보완한 방법이 바로 k-e sst</p>
-<h2>2. k-e SST</h2>
+<p>그 단점을 보완한 방법이 바로 Low Re k-e</p>
+<h2>2. Low Re k-e</h2>
 <p><strong>Damping function Fu</strong> 를 eddy viscosity 식 앞에 장착 시킨다.</p>
 <p>그리고 벽근처로 갈 수록, 함수값 F가 작아져 eddy viscosity가 감소하게 F를 설계한다.</p>
 <p><img width="710" alt="[Fluid mechanics] Ch 6. Turbulence modeling" src="./images/img-011.jpg" /></p>
@@ -105,7 +105,7 @@ jeffdissel.tistory.com</p>
 <p><img width="860" alt="[Fluid mechanics] Ch 6. Turbulence modeling" src="./images/img-015.png" /></p>
 <p>즉</p>
 <ul>
-<li>k-w model → F1 = 0</li>
-<li>k-e model → F1 = 1</li>
+<li>k-w model → F1 = 1</li>
+<li>k-e model → F1 = 0</li>
 <li>Blending region → 0&lt; F1 &lt; 1</li>
 </ul>{% endraw %}

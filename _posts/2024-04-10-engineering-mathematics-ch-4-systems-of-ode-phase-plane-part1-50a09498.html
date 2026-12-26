@@ -54,7 +54,7 @@
 <p>일단 그런 특정한 벡터를 <strong>(Eigen vector)</strong>, 곱했을때, 결과벡터 = lambda x 라고 했을때, 그 계수 lambda 를 <strong>(Eigenvalue)</strong> 라 정의</p>
 <p>식(12) 의 우항을 좌항으로 넘기면,</p>
 <p><img width="860" alt="[Engineering Mathematics] Ch 4. Systems of ODE, Phase plane - part1" src="./images/img-002.png" /></p>
-<p>이 식이 성립하기 위해서는 A-λI = 0 이어야 한다.</p>
+<p>이 식이 성립하기 위해서는 A-λI 가 singular 이어야 한다.</p>
 <p>선형대수학에서 배웠듯이, 이말이 즉, <strong>Determinant of (A- λI) = 0</strong></p>
 <p>A = 2x2인 경우를 살펴보자.</p>
 <p><img width="860" alt="[Engineering Mathematics] Ch 4. Systems of ODE, Phase plane - part1" src="./images/img-003.png" /></p>
@@ -96,7 +96,7 @@
 <p><img width="520" alt="[Engineering Mathematics] Ch 4. Systems of ODE, Phase plane - part1" src="./images/img-007.png" /></p>
 <p>따라서, 행렬로 표현하면</p>
 <p><img width="170" alt="[Engineering Mathematics] Ch 4. Systems of ODE, Phase plane - part1" src="./images/img-014.png" /></p>
-<p>이제 이 행렬의 해를 구하는 것은 어김 없이 e^T 로 표현하고 시작.</p>
+<p>이제 이 행렬의 해를 구하는 것은 어김 없이 e^(λt) 로 표현하고 시작.</p>
 <p><img width="860" alt="[Engineering Mathematics] Ch 4. Systems of ODE, Phase plane - part1" src="./images/img-015.png" /></p>
 <p>아까 우리가 배운, Eigen value, vector문제로 바뀌게 된다. 따라서, 여기서 <strong>Eigen value가 해를 결정</strong>하고, eigenvector은 그 해들이 서로 linearly independent하게 만들어준다.</p>
 <p>결국, General solution은 각해들이 linearly independent하므로,</p>

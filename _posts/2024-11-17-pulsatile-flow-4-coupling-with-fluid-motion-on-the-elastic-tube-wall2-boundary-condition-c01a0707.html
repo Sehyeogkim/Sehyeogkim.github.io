@@ -5,7 +5,7 @@
   "journal": true,
   "section": "Study",
   "topic": "Blood Flow and Metabolism",
-  "excerpt": "지난 포스트에서 Surface boundary condition을 이용하여, 일반해의 계수를 위한 4가지 식을 유도하였다. 각 식들을 A,B,D,F의 항등식으로 표현해보자. 16'번식 17'번식 18번식 19번식 이를 행렬식으로 표현",
+  "excerpt": "지난 포스트에서 Surface boundary condition을 이용하여, 일반해의 계수를 위한 4가지 식을 유도하였다. 각 식들을 A,B,D,F의 방정식으로 표현해보자. 16'번식 17'번식 18번식 19번식 이를 행렬식으로 표현",
   "permalink": "/blog/biomechanics/blood-flow-and-metabolism/pulsatile-flow-4-coupling-with-fluid-motion-on-the-elastic-tube-wall2-boundary-condition/",
   "study_area": "Mechanical",
   "date": "2024-11-17",
@@ -17,7 +17,7 @@
   "tags": [
     "blood-flow-and-metabolism"
   ],
-  "description": "지난 포스트에서 Surface boundary condition을 이용하여, 일반해의 계수를 위한 4가지 식을 유도하였다. 각 식들을 A,B,D,F의 항등식으로 표현해보자. 16'번식 17'번식 18번식 19번식 이를 행렬식으로 표현",
+  "description": "지난 포스트에서 Surface boundary condition을 이용하여, 일반해의 계수를 위한 4가지 식을 유도하였다. 각 식들을 A,B,D,F의 방정식으로 표현해보자. 16'번식 17'번식 18번식 19번식 이를 행렬식으로 표현",
   "toc": true,
   "math": true,
   "image": {
@@ -30,7 +30,7 @@
 {% raw %}<p class="kicker">[Pulsatile flow] 4. Coupling with Fluid motion on the elastic tube wall2- Boundary condition</p>
 <p>지난 포스트에서 Surface boundary condition을 이용하여, 일반해의 계수를 위한 4가지 식을 유도하였다.</p>
 <p><img width="700" alt="[Pulsatile flow] 4. Coupling with Fluid motion on the elastic tube wall2- Boundary condition" src="./images/img-001.png" /></p>
-<p>각 식들을 A,B,D,F의 항등식으로 표현해보자.</p>
+<p>각 식들을 A,B,D,F의 방정식으로 표현해보자.</p>
 <p><img width="700" alt="[Pulsatile flow] 4. Coupling with Fluid motion on the elastic tube wall2- Boundary condition" src="./images/img-002.png" /></p>
 <p>16'번식</p>
 <p><img width="560" alt="[Pulsatile flow] 4. Coupling with Fluid motion on the elastic tube wall2- Boundary condition" src="./images/img-003.png" /></p>
@@ -41,7 +41,7 @@
 <p>19번식</p>
 <p>이를 행렬식으로 표현하면,</p>
 <p><img width="340" alt="[Pulsatile flow] 4. Coupling with Fluid motion on the elastic tube wall2- Boundary condition" src="./images/img-006.png" /></p>
-<p>중요한 것은 A,B,D,F가 일반해의 임의의 constant이므로 어떠한 수가 와도 성립하는 항등식이어야 한다.</p>
+<p>중요한 것은 A,B,D,F가 일반해의 임의의 constant이므로 전부 0인 해 말고 다른 해가 있어야 한다.</p>
 <blockquote class="callout callout-yellow" data-icon="💡"><p>따라서, det(계수행렬) = 0. 을 만족해야 한다.</p></blockquote>
 <p><img width="500" alt="[Pulsatile flow] 4. Coupling with Fluid motion on the elastic tube wall2- Boundary condition" src="./images/img-007.png" /></p>
 <p>det(계수행렬) = 0 식</p>
@@ -49,13 +49,13 @@
 <p><img width="530" alt="[Pulsatile flow] 4. Coupling with Fluid motion on the elastic tube wall2- Boundary condition" src="./images/img-008.png" /></p>
 <p>위 식으로 우리는 <strong>z의 2차방정식</strong>을 유도하였다.</p>
 <p>방정식의 계수중 g는 유체 propagation 파동의 진동수에 따라 달라지며, 나머지는 모두 유체,고체의 property들이다. 따라서, 파동의 진동수에 따라서, 이차방정식의 . 해 즉 z가 달라지게 된다.</p>
-<p>이후, 우리는 rigid wall일때와의 비교를 위해서,</p>
+<p>이후, 우리는 inviscid flow일때와의 비교를 위해서,</p>
 <p><img width="270" alt="[Pulsatile flow] 4. Coupling with Fluid motion on the elastic tube wall2- Boundary condition" src="./images/img-009.png" /></p>
-<p>Inviscid rigid wall에서 파동의 전파속도.를 이용하여, z를 나타내자.</p>
+<p>Inviscid elastic wall에서 파동의 전파속도.를 이용하여, z를 나타내자.</p>
 <p><img width="330" alt="[Pulsatile flow] 4. Coupling with Fluid motion on the elastic tube wall2- Boundary condition" src="./images/img-010.png" /></p>
 <p>진동수와 c/c0의 관계를 위 방정식을 통해 나타내보면, c = 실수부분 + 허수부분 * i</p>
 <p><img width="630" alt="[Pulsatile flow] 4. Coupling with Fluid motion on the elastic tube wall2- Boundary condition" src="./images/img-011.png" /></p>
-<p>실선: 실수부/c0, 점선: 허수부/c0- normalized by co</p>
+<p>실선: 실수부/c0, 점선: 허수부/c0- normalized by c0</p>
 <p>위를 보면, 진동수가 어느정도 이상이면 c_real/c0 - 1 에 근사해진다는 것을 알 수 있다.</p>
 <blockquote class="callout callout-yellow" data-icon="💡"><p>즉, inviscid flow의 형태로 진동수가 커지면 점성효과가 줄어든다는 것이다.</p></blockquote>
 <p>점성의 효과를 제대로 살펴보기 위해서. 허수부분과 실수부분을 분수형태로 정의해보자.</p>
@@ -71,11 +71,11 @@
 <p>자 위 그래프와 밑 식을 매칭하며 <strong>점성의 효과</strong>를 해석해보자.</p>
 <p><img width="370" alt="[Pulsatile flow] 4. Coupling with Fluid motion on the elastic tube wall2- Boundary condition" src="./images/img-014.png" /></p>
 <p>진동수가 커질수록, c1/c0 - 1을 향해서 가며, inviscid flow를 향해 가는 것을 알 . 수있다.</p>
-<p>반대로, 진동수가 어느 지점 이하일때는 c1이 진동수에 따라서 달라지며 이는 점성효과로 인한 것임을 알 수 있다. 따라서, 우리는 <strong>점성에 의한 파동의 Attenuation</strong> 이라고 할 수 있다.</p>
+<p>반대로, 진동수가 어느 지점 이하일때는 c1이 진동수에 따라서 달라지며 이는 점성효과로 인한 것임을 알 수 있다. 따라서, 우리는 <strong>점성에 의한 파동의 Dispersion</strong> 이라고 할 수 있다.</p>
 <p>그리고 이 파동함수의 진폭은</p>
 <p><img width="150" alt="[Pulsatile flow] 4. Coupling with Fluid motion on the elastic tube wall2- Boundary condition" src="./images/img-016.png" /></p>
 <p>이 식이 결정하는데, c2/c0가 진동수 커지면 -infinity로 발산하는 것을 그래프로 확인 할 수 있다.</p>
-<p>즉, viscosity로 인한 <strong>dispersion</strong> 이며, 진폭 - 1 즉, 원래 inviscid flow의 진폭과 동일하게 된다.</p>
+<p>즉, viscosity로 인한 <strong>attenuation</strong> 이며, 진폭 - 1 즉, 원래 inviscid flow의 진폭과 동일하게 된다.</p>
 <hr />
 <p>여기서, A,B,D,F 식 4개를 통해서, A,D,F 를 B로만 나타내보자.</p>
 <p><img width="290" alt="[Pulsatile flow] 4. Coupling with Fluid motion on the elastic tube wall2- Boundary condition" src="./images/img-017.png" /></p>

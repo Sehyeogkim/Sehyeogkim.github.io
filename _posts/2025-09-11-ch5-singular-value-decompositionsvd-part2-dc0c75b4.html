@@ -68,7 +68,7 @@ Reduced Singular Value Decomposition<br />
 Σ<br />
 는 유일하지만,<br />
 U, V<br />
-는, A - n x n Matrix 일때만 유일하고,<br />
+는, A - n x n Matrix이고 Σ 성분이 전부 다를때만 유일하고,<br />
 나머지는 여러개가 존재할 수 있다.<br />
 <img width="860" alt="5. Singular Value decomposition(SVD) - part2" src="./images/img-003.png" /><br />
 그렇다면, 어떻게 도대체 저렇게 모든 A에 대해<br />
@@ -93,7 +93,7 @@ expand되어있는 정도를 나타낸다.<br />
 그렇다면, 표현하는 방식에 따라서 어떠한 모습이 바뀌지만,<br />
 불변하는 무엇인가<br />
 가 있지 않을까???<br />
-그 불변하지 않는 무엇인가가<br />
+그 불변하는 무엇인가가<br />
 -&gt;<br />
 eigen vectors, eigen values<br />
 이다.<br />
@@ -189,7 +189,7 @@ A*A 이든 AA*이든 둘다 Hermitan 이므로 상관이 없다.(편한걸로)<b
 Σ*Σ 는 eigenvalues가 대각성분<br />
 (singular value of A) ^2 = (Eigen value of AA* or A*A)<br />
 <img width="260" alt="5. Singular Value decomposition(SVD) - part2" src="./images/img-018.png" /><br />
-V는 AA*의 Eigen vector이 열벡터로 이루어진 Matrix이므로,<br />
+U는 AA*의 Eigen vector이 열벡터로 이루어진 Matrix이므로,<br />
 <img width="370" alt="5. Singular Value decomposition(SVD) - part2" src="./images/img-019.png" /><br />
 eigen vectors of AA* = U<br />
 이제 마지막으로 V만 구하면 SVD성공이다.<br />
@@ -238,8 +238,8 @@ Method1<br />
 을 사용해주어,<br />
 B -&gt; Σ<br />
 로 전환해주자.<br />
-이때 Bidiagonal term은 B*B가 훨씬 안정적이고,<br />
-condition number도 굉장히 작아서, Method1에서 단점을 보완할 수 있게 된다.<br />
+이때 Bidiagonal term은 B*B가 훨씬 간단하고,<br />
+연산량도 굉장히 작아서, Method1에서 단점을 보완할 수 있게 된다.<br />
 ========================================================================<br />
 이번시간까지<br />
 EigenValueDecomposition,<br />

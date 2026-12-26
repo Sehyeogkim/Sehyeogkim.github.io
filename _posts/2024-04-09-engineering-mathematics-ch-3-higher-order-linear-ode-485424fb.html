@@ -32,7 +32,7 @@
 <p><img width="700" alt="[Engineering Mathematics] Ch 3. Higher-order Linear ODE" src="./images/img-001.png" /></p>
 <p>그리고 General solution은 n개의 solution의 합으로 나타낼 수 있다.</p>
 <p><img width="720" alt="[Engineering Mathematics] Ch 3. Higher-order Linear ODE" src="./images/img-002.png" /></p>
-<p>여기서 전 2차에서 언급한대로, y1,y2,y2 ... yn은 모두 linearly independent 해야만 한다. 확인하는 방법은???</p>
+<p>여기서 전 2차에서 언급한대로, y1,y2,y3 ... yn은 모두 linearly independent 해야만 한다. 확인하는 방법은???</p>
 <h2>Wronskian</h2>
 <p><img width="560" alt="[Engineering Mathematics] Ch 3. Higher-order Linear ODE" src="./images/img-003.png" /></p>
 <p><img width="720" alt="[Engineering Mathematics] Ch 3. Higher-order Linear ODE" src="./images/img-004.png" /></p>
@@ -76,7 +76,7 @@
 <p><img width="700" alt="[Engineering Mathematics] Ch 3. Higher-order Linear ODE" src="./images/img-017.png" /></p>
 <p><strong>Rule (A)</strong> r(x)의 함수 형태를 보고, 표를 통해 yp(x)를 예측 하는 것이다.</p>
 <p><strong>Rule (B)</strong> 하지만 구한 yp(x)가 만약에 Homogeneous solution yh(x)안에 들어있다면?? y1,y2,y3...yn에 포함 되어있다면, x^k 를 곱하라는 의미이다.</p>
-<p><strong>Rule (C)</strong> y = yh + yp 가 최종 General Solution이라는 의미.</p>
+<p><strong>Rule (C)</strong> r(x)가 함수들의 합이면 yp(x)도 합으로 놓으라는 의미.</p>
 <p>언제나 그렇듯이, 문제를 풀어야 이해가 쉽다...</p>
 <h3>Example)</h3>
 <p><img width="860" alt="[Engineering Mathematics] Ch 3. Higher-order Linear ODE" src="./images/img-018.png" /></p>
@@ -91,7 +91,7 @@
 <p><img width="570" alt="[Engineering Mathematics] Ch 3. Higher-order Linear ODE" src="./images/img-021.png" /></p>
 <p>W는 Wronskian으로 다음과 같고,</p>
 <p><img width="560" alt="[Engineering Mathematics] Ch 3. Higher-order Linear ODE" src="./images/img-003.png" /></p>
-<p>여기서 새롭게 정의된, W1(x) , W2(x),.... Wn(X)는 Wj(x)는 W(x)에서, j번째 column이 <strong>I</strong>인 것을 의미한다.</p>
+<p>여기서 새롭게 정의된, W1(x) , W2(x),.... Wn(X)는 Wj(x)는 W(x)에서, j번째 column이 <strong>[0, ..., 0, 1]</strong>인 것을 의미한다.</p>
 <h3>Example)</h3>
 <p>n = 2인 경우</p>
 <p><img width="850" alt="[Engineering Mathematics] Ch 3. Higher-order Linear ODE" src="./images/img-022.png" /></p>
