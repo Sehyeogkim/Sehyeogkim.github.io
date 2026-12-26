@@ -64,11 +64,14 @@ main.wrap { flex: 1; padding-bottom: 3rem; }
   .site-nav > a { padding: .45rem 1rem; }
 }
 
+/* The space under every title and subheading, about two line breaks. */
+:root { --heading-gap: 2.2rem; }
+
 /* --- Lists --- */
 .crumbs { margin-top: 2rem; color: var(--muted-fg); }
-.page-title { font-size: 1.85rem; font-weight: 600; line-height: 1.3; margin-top: .25rem; overflow-wrap: anywhere; }
-.page-intro { margin: .45rem 0 1.6rem; font-style: italic; }
-.list-heading { font-size: 1.15rem; font-weight: 600; margin: 2rem 0 .8rem; }
+.page-title { font-size: 1.85rem; font-weight: 600; line-height: 1.3; margin: .25rem 0 var(--heading-gap); overflow-wrap: anywhere; }
+.page-intro { margin: 0 0 var(--heading-gap); font-style: italic; }
+.list-heading { font-size: 1.15rem; font-weight: 600; margin: 3rem 0 var(--heading-gap); }
 .post-list { list-style: none; }
 .post-item { margin: 1.5rem 0; }
 .post-item-title { color: var(--accent); font-size: 1.125rem; font-weight: 500; line-height: 1.45; overflow-wrap: anywhere; text-underline-offset: 4px; }
@@ -79,21 +82,21 @@ main.wrap { flex: 1; padding-bottom: 3rem; }
 .pager a, .pager span { display: inline-flex; align-items: center; gap: .4rem; }
 .pager .off { opacity: .45; }
 .hero { padding: 2.2rem 0 1.6rem; border-bottom: 1px solid var(--border); }
-.hero h1 { font-size: 2.6rem; font-weight: 700; line-height: 1.25; margin-bottom: 1rem; }
+.hero h1 { font-size: 2.6rem; font-weight: 700; line-height: 1.25; margin-bottom: var(--heading-gap); }
 .hero p + p { margin-top: 1rem; }
 .prose img.about-photo { float: right; width: 190px; height: auto; margin: .4rem 0 1rem 1.6rem; border-radius: 10px; }
 @media (max-width: 639px) { .prose img.about-photo { float: none; display: block; width: 160px; margin: 0 0 1.2rem; } }
 .hero p a:not(.icon-btn) { text-decoration: underline dashed; text-underline-offset: 4px; }
 .hero-social { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; margin-top: 1rem; }
 .home-section { padding-top: 2.2rem; }
-.home-section h2 { font-size: 1.5rem; font-weight: 600; }
+.home-section h2 { font-size: 1.5rem; font-weight: 600; margin-bottom: var(--heading-gap); }
 .all-posts { text-align: center; margin: 2rem 0 0; }
 .all-posts a { display: inline-flex; align-items: center; gap: .4rem; }
 .tag-row { list-style: none; display: flex; flex-wrap: wrap; gap: .7rem 1.4rem; }
 .tag-row a { display: inline-flex; align-items: center; text-decoration: underline dashed; text-decoration-color: var(--muted-fg); text-underline-offset: 6px; }
 .tag-row .icon { width: 1em; height: 1em; margin-right: .15em; color: var(--muted-fg); }
 .tag-row small { margin-left: .4em; }
-.archive-year h2 { font-size: 1.5rem; font-weight: 600; margin-top: 2rem; }
+.archive-year h2 { font-size: 1.5rem; font-weight: 600; margin: 3rem 0 var(--heading-gap); }
 .archive-month { display: grid; grid-template-columns: 9rem 1fr; gap: .5rem; margin: 1rem 0; }
 .archive-month h3 { font-size: 1rem; font-weight: 600; }
 .archive-month ul { list-style: none; }
@@ -110,7 +113,7 @@ mark { background: color-mix(in srgb, var(--accent) 25%, transparent); color: in
 /* --- Article --- */
 .back { display: inline-flex; align-items: center; gap: .3rem; margin: 1.6rem 0 1rem; }
 .post-title { font-size: 1.85rem; font-weight: 700; line-height: 1.35; color: var(--accent); overflow-wrap: anywhere; word-break: keep-all; }
-.post .content { margin-top: 2rem; }
+.post .content { margin-top: var(--heading-gap); }
 .post-end { margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--border); }
 .post-nav { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid var(--border); }
 .post-nav a { display: flex; align-items: center; gap: .6rem; min-width: 0; overflow-wrap: anywhere; }
@@ -125,8 +128,12 @@ mark { background: color-mix(in srgb, var(--accent) 25%, transparent); color: in
 .prose { overflow-wrap: anywhere; word-break: keep-all; line-height: 1.8; }
 .prose > * + * { margin-top: 1.25rem; }
 .prose p + p { margin-top: 1.25rem; }
-.prose h1, .prose h2, .prose h3, .prose h4, .prose h5 { font-weight: 600; line-height: 1.4; margin: 2.2rem 0 .9rem; }
-.prose h1, .prose h2 { margin-top: 3.2rem; }
+.prose h1, .prose h2, .prose h3, .prose h4, .prose h5 { font-weight: 600; line-height: 1.4; margin: 3rem 0 var(--heading-gap); }
+.prose h1, .prose h2 { margin-top: 4rem; }
+.prose > :is(h1, h2, h3, h4, h5):first-child { margin-top: 0; }
+/* A rule or a subheading right under a heading belongs to it: the wide gap comes after the last one. */
+.prose :is(h1, h2, h3, h4, h5):has(+ :is(hr, h1, h2, h3, h4, h5)) { margin-bottom: 0; }
+.prose :is(h1, h2, h3, h4, h5) + :is(h1, h2, h3, h4, h5) { margin-top: 1.2rem; }
 .prose h1, .prose h2 { font-size: 1.6rem; } .prose h3 { font-size: 1.25rem; } .prose h4 { font-size: 1.08rem; }
 .prose h3 { font-style: italic; }
 .prose ul, .prose ol { padding-left: 1.6rem; }
@@ -138,6 +145,7 @@ mark { background: color-mix(in srgb, var(--accent) 25%, transparent); color: in
 .anchor::after { content: '#'; } .anchor i { display: none; }
 :is(h2, h3, h4, h5):hover > .anchor, .anchor:focus { opacity: .7; }
 .prose hr { border: 0; border-top: 1px solid var(--border); margin: 2.2rem 0; }
+.prose :is(h1, h2, h3, h4, h5) + hr { margin: .8rem 0 var(--heading-gap); }
 .prose blockquote { border-left: 4px solid color-mix(in srgb, var(--accent) 70%, transparent); padding: .2rem 0 .2rem 1rem; opacity: .85; }
 .prose blockquote > * + *, .prose blockquote p + p { margin-top: .5rem; }
 .prose img { display: block; max-width: 100%; height: auto; margin-inline: auto; border-radius: 4px; }
