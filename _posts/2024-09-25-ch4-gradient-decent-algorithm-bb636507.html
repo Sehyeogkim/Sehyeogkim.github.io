@@ -33,7 +33,7 @@ w값을 수정할 텐데<br />
 어떤 방식으로 수정하는지를 살펴보자.<br />
 먼저,<br />
 Batch Gradient Descent<br />
-<img alt="Ch4. Gradient decent algorithm" src="./images/img-001.png" /><br />
+<img width="610" alt="Ch4. Gradient decent algorithm" src="./images/img-001.png" /><br />
 이전 포스터에서 구한, loss funcition<br />
 (log logistic likelihood function)<br />
 의 w에 대한 gradient를 모든 y값들에 대해서 더하고,<br />
@@ -41,7 +41,7 @@ y값의 갯수로 나누어주어,<br />
 평균값을 gradient 로 정의한다.<br />
 그리고, step size = alpha를 곱해주어<br />
 얼마나 w를 변화시킬 지를 계산한다.<br />
-<img alt="Ch4. Gradient decent algorithm" src="./images/img-002.png" /><br />
+<img width="700" alt="Ch4. Gradient decent algorithm" src="./images/img-002.png" /><br />
 위와 같은 방법으로, 점점 최소한의 cost<br />
 로 도달하는 w로 변화한다.<br />
 Stochastic Gradient Descent<br />
@@ -53,7 +53,7 @@ local minimum에 갇힐 확률이 굉장히 높다.<br />
 그에 대한 w, cost gradient를 계산한다.<br />
 때로는, gatch gradient decent보다 연산량이 많을 수 있지만,<br />
 적어도 Local minimum에 빠지는 일은 적다.<br />
-<img alt="Ch4. Gradient decent algorithm" src="./images/img-003.webp" /><br />
+<img width="620" alt="Ch4. Gradient decent algorithm" src="./images/img-003.webp" /><br />
 마지막으로는, 연산시간을 굉장히 줄이는 방법중 하나인<br />
 Mini-batch Gradient decent 이다.<br />
 train data 전부를 가지고, w를 수정하는 것이 아니라,<br />
@@ -61,16 +61,16 @@ train data 전부를 가지고, w를 수정하는 것이 아니라,<br />
 랜덤하기 때문에, 골고루 펴져있는 데이터들일 것임,<br />
 따라서, 이들을 가지고 w를 계속해서 업데이트 한다면<br />
 밑의 사진처럼 minium에 빠르게 도달 할 수 있게된다.<br />
-<img alt="Ch4. Gradient decent algorithm" src="./images/img-004.png" /><br />
+<img width="720" alt="Ch4. Gradient decent algorithm" src="./images/img-004.png" /><br />
 추가로, Gradient decent method들의<br />
 단점에 대해서 언급하고,<br />
 마무리 하도록 하겠습니다.<br />
 경사하강법의 가장 큰 단점은<br />
 Learning rate 설정입니다.<br />
-<img alt="Ch4. Gradient decent algorithm" src="./images/img-005.png" /><br />
+<img width="270" alt="Ch4. Gradient decent algorithm" src="./images/img-005.png" /><br />
 적절한 Learning rate: alpha를 설정해야지,<br />
 최적의 연산속도로 최적의 해답을 찾을 수 있습니다.<br />
-<img alt="Ch4. Gradient decent algorithm" src="./images/img-006.png" /><br />
+<img width="720" alt="Ch4. Gradient decent algorithm" src="./images/img-006.png" /><br />
 따라서, 최적의 learning rate는<br />
 어떻게 정의할까?<br />
 매순간 스텝사이즈를 다르게 정의해주는데,<br />
@@ -81,7 +81,7 @@ Learning rate 설정입니다.<br />
 이전 스텝이 잘 작동했으면 학습률을 늘리고, 잘 작동하지 않았으면 줄임<br />
 위 두가지 사항을 전부 식에 고려해준 방법이 바로.<br />
 Adam (Adaptive Moment Estimation)<br />
-<img alt="Ch4. Gradient decent algorithm" src="./images/img-007.png" /><br />
+<img width="490" alt="Ch4. Gradient decent algorithm" src="./images/img-007.png" /><br />
 위 식을 보면,<br />
 가운데 항이<br />
 1. Loss function의 Gradient를 고려<br />

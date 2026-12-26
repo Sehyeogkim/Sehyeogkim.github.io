@@ -54,7 +54,7 @@ f ( x )<br />
 ==========================================<br />
 1. Important Assumption in the Gaussin Process<br />
 (다변량 정규분포, Multivariant Normal Distribution)<br />
-<img alt="Gaussian Process Regression(GRP)" src="./images/img-001.png" /><br />
+<img width="860" alt="Gaussian Process Regression(GRP)" src="./images/img-001.png" /><br />
 What is 다변량 정규분포???<br />
 : Multivariate Normal Distribution<br />
 두가지 핵심을 기억하자.<br />
@@ -62,10 +62,10 @@ d개의 변수가 있을때 (X1 ... Xd)<br />
 1. X1,X2, .... Xd 모두 정규분포를 띄고,<br />
 2.<br />
 임의의 선형결합 Y 또한 정규분포를 띈다면,<br />
-<img alt="Gaussian Process Regression(GRP)" src="./images/img-002.png" /><br />
+<img width="440" alt="Gaussian Process Regression(GRP)" src="./images/img-002.png" /><br />
 {X1,X2, .... Xd}는 다변량 정규분포를 띈다고 정의한다.<br />
 밑의 그림은 다변량 정규분포를 띄는 {X,Y} 예시이다.<br />
-<img alt="Gaussian Process Regression(GRP)" src="./images/img-003.png" /><br />
+<img width="680" alt="Gaussian Process Regression(GRP)" src="./images/img-003.png" /><br />
 서로 다른 변수 X,Y 각각의 정규분포를 (빨, 파)그래프로 알 수 있다.<br />
 (X,Y) 벡터를 점으로, 2차원 공간에 점을 찍어보면<br />
 타원의 boundary안에 점들이 찍히고,<br />
@@ -79,7 +79,7 @@ X+Y의 합이 아주 크거나 작은 값들은<br />
 한발짝 더 나아가서, 다른 예시로 살펴보자.<br />
 X - height, Y - weight 의 예시로 이해해보자.<br />
 사람 500명을 선정한다음에, (키, 몸무게)를 조사하고 점으로 찍어보자.<br />
-<img alt="Gaussian Process Regression(GRP)" src="./images/img-004.png" /><br />
+<img width="590" alt="Gaussian Process Regression(GRP)" src="./images/img-004.png" /><br />
 위와 같이 타원의 boundary안에 점이 찍히는 것을 알 수 가 있다.<br />
 그리고 타원의중앙점에 점들이 모여있는 것 을 알 수 가 있다.<br />
 즉, 키와 몸무게의 선형결합은 정규분포를 띔을 알 수 있고,<br />
@@ -92,16 +92,16 @@ Gaussian Process 는<br />
 (f(x1), f(x2) .. f(xn) 모두 각각 정규분포를 따르고,<br />
 선형결합도한 정규분포를 따른다고 가정한다는 말임)<br />
 예를들어 n개의 parameter가 있다고 가정하자.<br />
-<img alt="Gaussian Process Regression(GRP)" src="./images/img-005.png" /><br />
+<img width="420" alt="Gaussian Process Regression(GRP)" src="./images/img-005.png" /><br />
 그때 대응하는 함수값을 벡터로 표기하면,<br />
-<img alt="Gaussian Process Regression(GRP)" src="./images/img-006.png" /><br />
+<img width="160" alt="Gaussian Process Regression(GRP)" src="./images/img-006.png" /><br />
 자 이제<br />
 '함수벡터가, 다변량 정규분포를 따른다'<br />
 를 수학식으로 표현하면<br />
-<img alt="Gaussian Process Regression(GRP)" src="./images/img-007.png" /><br />
+<img width="160" alt="Gaussian Process Regression(GRP)" src="./images/img-007.png" /><br />
 여기서 u는 평균벡터<br />
 sigma는 커널함수로 구성된 공분산행렬이다.<br />
-<img alt="Gaussian Process Regression(GRP)" src="./images/img-008.png" /><br />
+<img width="520" alt="Gaussian Process Regression(GRP)" src="./images/img-008.png" /><br />
 대각 성분 -&gt; 분산<br />
 비대각 성분 -&gt; 공분산<br />
 맨처음에 중요하다고 했던 두번째 커널함수가 드디어 등장하였다.<br />
@@ -111,7 +111,7 @@ sigma는 커널함수로 구성된 공분산행렬이다.<br />
 을 할 수 있기 때문이다.<br />
 즉, 서로다른 변수 x,x'이 있을때,<br />
 함수들의 공분산을 우리는 커널함수로 정의한다.<br />
-<img alt="Gaussian Process Regression(GRP)" src="./images/img-009.png" /><br />
+<img width="300" alt="Gaussian Process Regression(GRP)" src="./images/img-009.png" /><br />
 맨처음에 우리의 목표는. X = {x1,x2 ... xn} -&gt; Y = f(x)를 도출 하는 것이었다.<br />
 즉, 위 해답을 알 기 위해서 우리는<br />
 x1,x2 ... xn 들이 바뀔때,<br />
@@ -120,24 +120,24 @@ x1,x2 ... xn 들이 바뀔때,<br />
 그 변화의 방향성을 정량화한 값이 공분산이고,<br />
 이를 함수로 표현한 것이 커널 함수이다.</p>
 <h1>공분산의 정의</h1>
-<p><img alt="Gaussian Process Regression(GRP)" src="./images/img-010.png" /><br />
+<p><img width="270" alt="Gaussian Process Regression(GRP)" src="./images/img-010.png" /><br />
 따라서, 밑의 커널함수의 식을 말로 표현해보자.<br />
 (수학식은 장황한 말의 표현을 압축하고 있다)<br />
-<img alt="Gaussian Process Regression(GRP)" src="./images/img-009.png" /><br />
+<img width="300" alt="Gaussian Process Regression(GRP)" src="./images/img-009.png" /><br />
 x1,x2의 함수값의 변화경향성 -&gt; 공분산 -&gt; 커널함수<br />
 여기서 다양한 커널함수 모델이 존재하고,<br />
 대표적인 모델들부터 하나씩 살펴보자.<br />
-<img alt="Gaussian Process Regression(GRP)" src="./images/img-011.png" /><br />
+<img width="860" alt="Gaussian Process Regression(GRP)" src="./images/img-011.png" /><br />
 특징<br />
 : 입력이 가까우면 함수값도 비슷하다. 멀어지면 상관성이 줄어든다, 매끄러운 함수가정.<br />
 Matern Kernel<br />
-<img alt="Gaussian Process Regression(GRP)" src="./images/img-012.png" /><br />
+<img width="710" alt="Gaussian Process Regression(GRP)" src="./images/img-012.png" /><br />
 (Kv: Bessel function)<br />
 특징<br />
 : RBF보다 덜 매끄러운 함수도 가능하게 한다(for Non linear cases)<br />
 물리적 현상(거친 데이터, 노이즈 많은 데이터)에 잘 맞음.<br />
 Periodic Kernel<br />
-<img alt="Gaussian Process Regression(GRP)" src="./images/img-013.png" /><br />
+<img width="490" alt="Gaussian Process Regression(GRP)" src="./images/img-013.png" /><br />
 특징<br />
 : 데이터가 주기성을 가진다고 가정.<br />
 (더 많은 커널 함수들은 밑의 파이썬 코드 예제에서 더 설명~)<br />
@@ -150,51 +150,51 @@ kernel을 선정한 후에, 가지고 있는 데이터들을 활용하여 traini
 : variance 등)<br />
 을 결정한다.<br />
 (최종적으로 밑의 공분산행렬을 다 완성시킬 수 있다는 말임)<br />
-<img alt="Gaussian Process Regression(GRP)" src="./images/img-007.png" /><br />
+<img width="160" alt="Gaussian Process Regression(GRP)" src="./images/img-007.png" /><br />
 이제 새로운 변수 x<em>를 입력으로 받았을때,<br />
 존재할 수 있는 f(x</em>)의 평균과 분산을 얻을 수 있게 된다.<br />
-<img alt="Gaussian Process Regression(GRP)" src="./images/img-014.png" /><br />
+<img width="160" alt="Gaussian Process Regression(GRP)" src="./images/img-014.png" /><br />
 이게 가장 큰 GP의 장점이다. 즉,<br />
 우리는 어떤 특정 output을 도출 하는게 아니라<br />
 확률변수로 output을 도출한다.<br />
 ==========================================<br />
 Python 코드로 간단하게 어떻게 활용하는지 살펴보자.<br />
 일단 데이터를 정규화 시켜주고, test, train split으로 분리해준다.<br />
-<img alt="Gaussian Process Regression(GRP)" src="./images/img-015.png" /><br />
+<img width="860" alt="Gaussian Process Regression(GRP)" src="./images/img-015.png" /><br />
 그다음, kernel을 어떤 커널함수를 사용할지를 정해야한다.<br />
 (커널을 이것저것 활용하여 결과를 뽑아보고, 가장 신뢰도가 높은 결과를 보는 커널로 선정해야한다)<br />
-<img alt="Gaussian Process Regression(GRP)" src="./images/img-016.png" /><br />
+<img width="860" alt="Gaussian Process Regression(GRP)" src="./images/img-016.png" /><br />
 1. Constant Kernel<br />
-<img alt="Gaussian Process Regression(GRP)" src="./images/img-017.png" /><br />
+<img width="200" alt="Gaussian Process Regression(GRP)" src="./images/img-017.png" /><br />
 [hyper parameter]<br />
 σ f 2 ​ (constant value): 함수 값의 전반적 스케일(분산) 조절.<br />
 2. RBF<br />
-<img alt="Gaussian Process Regression(GRP)" src="./images/img-018.png" /><br />
+<img width="360" alt="Gaussian Process Regression(GRP)" src="./images/img-018.png" /><br />
 [hyper parameter]<br />
 ℓ<br />
 (length scale): 거리에 따른 상관의 감소 속도.<br />
 3. White Kernel<br />
-<img alt="Gaussian Process Regression(GRP)" src="./images/img-019.png" /><br />
+<img width="280" alt="Gaussian Process Regression(GRP)" src="./images/img-019.png" /><br />
 Kronecker delta<br />
 [hyper parameter]<br />
 σn^2 ​<br />
 (noise_level): 관측 잡음의 분산.<br />
 4. Matern<br />
-<img alt="Gaussian Process Regression(GRP)" src="./images/img-020.png" /><br />
+<img width="720" alt="Gaussian Process Regression(GRP)" src="./images/img-020.png" /><br />
 [hyper parameter]<br />
-<img alt="Gaussian Process Regression(GRP)" src="./images/img-021.png" /><br />
+<img width="600" alt="Gaussian Process Regression(GRP)" src="./images/img-021.png" /><br />
 (RBF의 길이 척도에다가, 함수의 부드러움을 상수로 더한 case, v-&gt; inf이라면 RBF와 동일)<br />
 위 커널들을 조합하여 하나의 커널을 형성한다.<br />
 보통 가장 많이 쓰이는 조합이.<br />
 Constant Kernel * (RBF / Matern) + WhiteKernel<br />
 이후에 이제 모델을 train data로 학습하면, 하이퍼 파라메터들이 결정이 된다.<br />
-<img alt="Gaussian Process Regression(GRP)" src="./images/img-022.png" /><br />
+<img width="640" alt="Gaussian Process Regression(GRP)" src="./images/img-022.png" /><br />
 학습된 모델에 test data를 넣어 정확도를 score로 계산.<br />
-<img alt="Gaussian Process Regression(GRP)" src="./images/img-023.png" /><br />
+<img width="860" alt="Gaussian Process Regression(GRP)" src="./images/img-023.png" /><br />
 이제 모델이 학습되었다면, 이 모델에 임의의 데이터를 넣어서<br />
 Sobol Sentivity 즉 민감도 지수를 추출 할 수 있다.<br />
 (정확히 어떤 알고리즘으로 민감도지수를 추출하는지는.. 다음블로그)<br />
-<img alt="Gaussian Process Regression(GRP)" src="./images/img-024.png" /><br />
+<img width="860" alt="Gaussian Process Regression(GRP)" src="./images/img-024.png" /><br />
 ==========================================<br />
 여기까지가 GRP에 관한 내용이고,<br />
 이 GRP가 어떻게 활용되는지 간단하게 이야기하고 마무리하도록 하자.<br />

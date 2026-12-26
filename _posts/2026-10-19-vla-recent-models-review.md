@@ -57,7 +57,7 @@ for _ in range(10):
 
 ---
 
-![](images/img-001.png)
+![](images/img-001.png){: w="860" }
 
 *출처: Kim et al., "OpenVLA: An Open-Source Vision-Language-Action Model", Fig. 2 (*[*arXiv 2406.09246*](https://arxiv.org/abs/2406.09246)*, CC BY 4.0)*
 
@@ -113,7 +113,7 @@ action = lo + (ids - (vocab_size - 256)) / 255 * (hi - lo) # [7]  chunk 아님, 
 
 ---
 
-![](images/img-002.jpg)
+![](images/img-002.jpg){: w="860" }
 
 *출처: Kim et al., "Fine-Tuning Vision-Language-Action Models: Optimizing Speed and Success", Fig. 1 (*[*arXiv 2502.19645*](https://arxiv.org/abs/2502.19645)*, CC BY 4.0)*
 
@@ -175,7 +175,7 @@ data    7 종 로봇 + OXE 로 사전학습 후 task 별 fine-tune   # 나: Push
 
 ---
 
-![](images/img-004.png)
+![](images/img-004.png){: w="650" }
 
 *출처: Pertsch et al., "FAST: Efficient Action Tokenization for Vision-Language-Action Models", Fig. 2 (*[*arXiv 2501.09747*](https://arxiv.org/abs/2501.09747)*, CC BY 4.0)*
 

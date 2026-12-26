@@ -39,7 +39,7 @@ Attention Mask라는 개념을 이제 사실 죽도록 들을 것이기 때문�
 
 예를들어보자,
 
-![](images/img-001.png)
+![](images/img-001.png){: w="860" }
 
 **1) 패딩 토큰**
 
@@ -66,7 +66,7 @@ Attention Mask라는 개념을 이제 사실 죽도록 들을 것이기 때문�
 
 실제로 SmolVLA prefix(241개 토큰)의 mask를 뽑아보면 다음과 같다. (흰색 = 볼 수 있음)
 
-![](images/img-002.png)
+![](images/img-002.png){: w="860" }
 
 - 왼쪽 위 큰 흰 사각형: image + language끼리 full attention
 - 검은 띠: language padding (행도 열도 전부 0)
@@ -185,7 +185,7 @@ cases = {
 }
 ```
 
-![](images/img-003.png)
+![](images/img-003.png){: w="820" }
 
 > - `[0,0,0,0]` → full (BERT처럼 양방향)<br>- `[1,1,1,1]` → causal (GPT)<br>- `[0,0,1,1]` → prefix-LM: 앞 블록은 full, 뒤는 causal<br>- 맨 앞 값은 0이든 1이든 결과가 같다 (앞에 아무도 없으니까)<br>→ 결국 1D 리스트 하나로 블록 구조 전체를 표현하는 것이다.
 {: .prompt-info }
@@ -238,7 +238,7 @@ suffix_att_2d_masks = make_att_2d_masks(suffix_pad_masks, suffix_att_masks)     
 full_att_2d_masks = torch.cat([prefix_pad_2d_masks, suffix_att_2d_masks], dim=2)               # [1, 50, 291]
 ```
 
-![](images/img-004.png)
+![](images/img-004.png){: w="860" }
 
 - 빨간 선 왼쪽: KV cache(prefix 241), 오른쪽: 새로 들어온 action 50
 - denoise 때는 action만 query로 들어오니까 정사각형이 아니라 **50 x 291 직사각형**이 된다.

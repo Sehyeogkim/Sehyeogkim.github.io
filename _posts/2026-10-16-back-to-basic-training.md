@@ -48,7 +48,7 @@ Transformer 학습을 진행하면서, 기본적인 학습 지식이 부족하�
 2. 배치 하나가 호출되면 그 안에 데이터를 하나의 텐서로 합치고, 학습 연산을 진행
 3. Loss는 배치 안 데이터들의 loss 평균으로 정의한다.
 
-![](images/img-001.png)
+![](images/img-001.png){: w="850" }
 
 <div class="notion-gap" style="--gap: 2"></div>
 
@@ -170,7 +170,7 @@ torch.Size([32]) torch.int64
 
 여기서 `iter(train_loader)` 가 정확히는 또다른 인스턴스(iterator)를 형성하고 그 안에 이제 loader 내부에 있던 shuffle된 데이터의 인덱스들이 batch size에 맞게 들어있는 상황이다.
 
-![](images/img-002.png)
+![](images/img-002.png){: w="860" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 
@@ -243,7 +243,7 @@ def run_val():
 
 **‘정답칸’만 본다. 라는 것이다.** 
 
-![](images/img-003.png)
+![](images/img-003.png){: w="860" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 

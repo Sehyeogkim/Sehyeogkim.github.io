@@ -37,7 +37,7 @@ Algebra eq으로 전환시켜 주어야 한다.<br />
 (그 이유는 전환한 후, 차근차근 알 수 있다)<br />
 전환하기 위해서 우리가 첫번째로 해야하는 것은,<br />
 해가 존재하는 공간을 discretize해야한다.<br />
-<img alt="Ch3 Discretization method - part1 ( FDM, Ritz method)" src="./images/img-001.png" /><br />
+<img width="710" alt="Ch3 Discretization method - part1 ( FDM, Ritz method)" src="./images/img-001.png" /><br />
 위 그림처럼, 해가 존재하는 공간을 나눈후,<br />
 저 사각형 하나하나를<br />
 grid<br />
@@ -53,10 +53,10 @@ node<br />
 저 그래프 즉, x1 .... xn까지 해의 공간에서<br />
 모든영역에대해서 함수 값을 얻고 싶은 것이다<br />
 (Continous solution)<br />
-<img alt="Ch3 Discretization method - part1 ( FDM, Ritz method)" src="./images/img-002.png" /><br />
+<img width="490" alt="Ch3 Discretization method - part1 ( FDM, Ritz method)" src="./images/img-002.png" /><br />
 하지만, 모든 값을 다 계산하는 것은 analytically 해를 구하는 방법밖에 없으므로,<br />
 우리는 n개의 구역으로 쪼개고(쪼개는 과정을 discreitze라고 부른다)<br />
-<img alt="Ch3 Discretization method - part1 ( FDM, Ritz method)" src="./images/img-003.png" /><br />
+<img width="700" alt="Ch3 Discretization method - part1 ( FDM, Ritz method)" src="./images/img-003.png" /><br />
 n개의 구역의 양옆 점,<br />
 n+1개의 점에서의 함수값을<br />
 구하는 문제로 바꾸어 생각할 것이다.<br />
@@ -66,18 +66,18 @@ n+1개의 점에서의 함수값을<br />
 만약에 저점들 사이의 해를 구하고 싶으면 어떡하지?<br />
 여기서 우리는 사이사이의 해의 profile을 적절한 가정을 통해서 도출할 예정이다.<br />
 (물론 exact solution이 아닐 가능성이 당연히 크다)<br />
-<img alt="Ch3 Discretization method - part1 ( FDM, Ritz method)" src="./images/img-004.png" /><br />
+<img width="540" alt="Ch3 Discretization method - part1 ( FDM, Ritz method)" src="./images/img-004.png" /><br />
 자 이렇게 이산화 과정을 통해서, 영역을 구분한 후에<br />
 도대체 어떻게 PDE를 '변형' 시킬까????<br />
 바로 4가지 방법이 존재한다<br />
-<img alt="Ch3 Discretization method - part1 ( FDM, Ritz method)" src="./images/img-005.png" /><br />
+<img width="600" alt="Ch3 Discretization method - part1 ( FDM, Ritz method)" src="./images/img-005.png" /><br />
 4가지 방법 보면서 차차알겠지만,<br />
 결국 이산화 한 후에 미분 term을 어떻게 변환하는지가 다른 4가지 방법인 것.<br />
 1. Taylor series formulation<br />
-<img alt="Ch3 Discretization method - part1 ( FDM, Ritz method)" src="./images/img-006.png" /><br />
-<img alt="Ch3 Discretization method - part1 ( FDM, Ritz method)" src="./images/img-007.png" /><br />
-<img alt="Ch3 Discretization method - part1 ( FDM, Ritz method)" src="./images/img-006.png" /><br />
-<img alt="Ch3 Discretization method - part1 ( FDM, Ritz method)" src="./images/img-007.png" /><br />
+<img width="410" alt="Ch3 Discretization method - part1 ( FDM, Ritz method)" src="./images/img-006.png" /><br />
+<img width="360" alt="Ch3 Discretization method - part1 ( FDM, Ritz method)" src="./images/img-007.png" /><br />
+<img width="410" alt="Ch3 Discretization method - part1 ( FDM, Ritz method)" src="./images/img-006.png" /><br />
+<img width="360" alt="Ch3 Discretization method - part1 ( FDM, Ritz method)" src="./images/img-007.png" /><br />
 taylor series expansion을 이용하면, 위와 같이 우리가<br />
 일차 이차 미분항을 구할 수가 있다.<br />
 (Called Finite Difference Method)<br />
@@ -85,7 +85,7 @@ taylor series expansion을 이용하면, 위와 같이 우리가<br />
 (그렇기에 복잡한 geometry 에 대해서는 오차가 커진다)<br />
 2. Variational principal<br />
 'variational prinicpal을 책에서는 다음과 같이 설명한다'<br />
-<img alt="Ch3 Discretization method - part1 ( FDM, Ritz method)" src="./images/img-008.png" /><br />
+<img width="360" alt="Ch3 Discretization method - part1 ( FDM, Ritz method)" src="./images/img-008.png" /><br />
 갑자기 이상한 functional이란 단어가 등장해<br />
 당황스러울 것이다.<br />
 (제가 그랬습니다)<br />
@@ -96,20 +96,20 @@ Functional<br />
 이라고 부른다.<br />
 따라서, 우리가 구하고자 하는 해를 가지고 다른 어떠한 함수식에 대입하는 것이다.<br />
 그리고 그 함수식은 보통, Energy minimizing이다.<br />
-<img alt="Ch3 Discretization method - part1 ( FDM, Ritz method)" src="./images/img-009.png" /><br />
+<img width="460" alt="Ch3 Discretization method - part1 ( FDM, Ritz method)" src="./images/img-009.png" /><br />
 아직 개념이 와닿지 않을 수 있다.<br />
 (이해하는데 굉장히 오래걸림)<br />
 e.g.) The Ritz Method<br />
-<img alt="Ch3 Discretization method - part1 ( FDM, Ritz method)" src="./images/img-010.png" /><br />
+<img width="330" alt="Ch3 Discretization method - part1 ( FDM, Ritz method)" src="./images/img-010.png" /><br />
 위 편미분 방정식과 해 함수를 가지고 밑의 functional을 제작하자.<br />
-<img alt="Ch3 Discretization method - part1 ( FDM, Ritz method)" src="./images/img-011.png" /><br />
+<img width="410" alt="Ch3 Discretization method - part1 ( FDM, Ritz method)" src="./images/img-011.png" /><br />
 functional 함수의 의미는 물리적으로 에너지가 최소화도록 phi가 값이 존재하는 것이다.<br />
 (보통 에너지 최소화 개념으로 functional식이 세워진다)<br />
 여기서, 우리는 해를 approximation solution으로 구상한다.<br />
 (이 부분도 처음에는 물음표가 머리에 pop up할 것이다.)<br />
 (쉽게 생각해서 어떠한 미리 알고 있는 함수들의 결합으로 최종적으로 전체 domain에 걸친<br />
 함수를 만든다고 생각할 수 있다)<br />
-<img alt="Ch3 Discretization method - part1 ( FDM, Ritz method)" src="./images/img-012.png" /><br />
+<img width="420" alt="Ch3 Discretization method - part1 ( FDM, Ritz method)" src="./images/img-012.png" /><br />
 즉 알고 있는 기저 함수들의 조합으로 새로운 함수를 만드는 것이다.<br />
 여기서 핵심은 '<br />
 알고 있는 함수<br />
@@ -118,18 +118,18 @@ functional 함수의 의미는 물리적으로 에너지가 최소화도록 phi�
 얼마만큼 곱해서 더하는지 그 계수들을 바꿔가면서<br />
 최종함수를 결정할 수 있다.<br />
 자 여기서, approximation solution을<br />
-<img alt="Ch3 Discretization method - part1 ( FDM, Ritz method)" src="./images/img-013.png" /><br />
+<img width="200" alt="Ch3 Discretization method - part1 ( FDM, Ritz method)" src="./images/img-013.png" /><br />
 functional 함수에 대입한다.<br />
-<img alt="Ch3 Discretization method - part1 ( FDM, Ritz method)" src="./images/img-011.png" /><br />
+<img width="410" alt="Ch3 Discretization method - part1 ( FDM, Ritz method)" src="./images/img-011.png" /><br />
 (현재 미지수는 approximation solution을 구성하는<br />
 a1 ... an , n개의 계수이다)<br />
 따라서, 어떤 계수값일때 functoinal이 최소인지를 우리는 알고 싶기 때문에,<br />
 각 계수로 K를 미분해주어 n개의 식을 유도할 수 있다.<br />
-<img alt="Ch3 Discretization method - part1 ( FDM, Ritz method)" src="./images/img-014.png" /><br />
+<img width="300" alt="Ch3 Discretization method - part1 ( FDM, Ritz method)" src="./images/img-014.png" /><br />
 n개의 색 + n개의 미지수 -&gt; 연립방정식 -&gt; 해 도출가능.<br />
 결론적으로, 모든 계수를 구했으면, 다시말하지만 기저함수는 미리 알고 있었기 때문에<br />
 우리가 최종 함수를 알 수 있다.<br />
-<img alt="Ch3 Discretization method - part1 ( FDM, Ritz method)" src="./images/img-013.png" /><br />
+<img width="200" alt="Ch3 Discretization method - part1 ( FDM, Ritz method)" src="./images/img-013.png" /><br />
 지금까지가 Ritz method에 대해서 설명하였고,<br />
 다음 포스터에서 이어서<br />
 남은 2가지 방법에 대해서 알아보자.<br />

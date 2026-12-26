@@ -17,7 +17,7 @@ mermaid: true
 
 <div class="notion-gap" style="--gap: 1"></div>
 
-![](images/img-001.png)
+![](images/img-001.png){: w="860" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 
@@ -69,7 +69,7 @@ LLM은 인터넷에 있는 엄청난 양의 text를 학습하면서 빠르게 �
 
 **사실 Cosmos = 하나의 거대한 모델 이름**이 아니다. 여러 World Foundation Model을 묶어놓은 **model family / platform**이라고 보는 게 맞다.
 
-![](images/img-002.png)
+![](images/img-002.png){: w="860" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 
@@ -97,7 +97,7 @@ Predict는 지금의 image/video나 text condition을 보고,
 
 <div class="notion-gap" style="--gap: 2"></div>
 
-![](images/img-003.png)
+![](images/img-003.png){: w="860" }
 
 Cosmos Predict 2.5에서는 **Text2World, Image2World, Video2World**가 하나의 모델 안으로 합쳐졌다.
 
@@ -123,7 +123,7 @@ Transfer는 이런 structured input을 조건으로 받아서,
 
 로 바꿔준다.
 
-![](images/img-004.png)
+![](images/img-004.png){: w="860" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 
@@ -253,20 +253,20 @@ NVIDIA Cosmos
 
 다음은 행동(action)을 조건으로 미래 영상을 만드는 forward dynamics 예시다.
 
-![](images/img-007.png)
+![](images/img-007.png){: w="860" }
 
 <div class="notion-gap" style="--gap: 2"></div>
 
 반대로 Inverse Dynamics는 관측 영상(+ 원하면 작업 설명)을 조건으로 줬을 때, 그 장면 변화를 만들어낼 수 있는 행동 궤적을 추정하는 것이다. 출력은 그 도메인의 action 표현인데, 이게 실제로 수행된 행동의 정답이라는 보장은 없다.
 
-![](images/img-008.png)
+![](images/img-008.png){: w="860" }
 
 > 관측된 장면의 변화(비디오)를 보고,
 >
 > **"어떤 행동 궤적이 이 변화를 설명할 수 있을까?"를 거꾸로 추정하는 것.**
 {: .prompt-info }
 
-![](images/img-009.png)
+![](images/img-009.png){: w="860" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 

@@ -85,7 +85,7 @@ Language instruction ─→ Tokenizer ─→ text tokens ───────�
 
 - [RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control](https://arxiv.org/html/2307.15818v1)
 
-![RT-2 구조](images/img-001.png)
+![RT-2 구조](images/img-001.png){: w="850" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 
@@ -134,7 +134,7 @@ Cartesian end-effector command → low-level controller
 
 <div class="notion-gap" style="--gap: 1"></div>
 
-![RT-2 model 구조](images/img-002.png)
+![RT-2 model 구조](images/img-002.png){: w="860" }
 
 <div class="notion-gap" style="--gap: 6"></div>
 
@@ -150,7 +150,7 @@ Cartesian end-effector command → low-level controller
 
 <div class="notion-gap" style="--gap: 1"></div>
 
-![OpenVLA architecture](images/img-003.png)
+![OpenVLA architecture](images/img-003.png){: w="860" }
 
 <div class="notion-gap" style="--gap: 2"></div>
 

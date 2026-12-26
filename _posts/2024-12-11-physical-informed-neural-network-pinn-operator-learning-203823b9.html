@@ -32,7 +32,7 @@
 완전 다른 새로운 Neural Network에 대해서 배워보자.<br />
 So far, Data-driven approach로 학습을 진행하였다.<br />
 즉, data를 많이 가지고 있을수록, 모델의 정확성은 올라간다.<br />
-<img alt="Physical Informed Neural Network (PINN) &amp; Operator Learning" src="./images/img-001.jpg" /><br />
+<img width="550" alt="Physical Informed Neural Network (PINN) &amp; Operator Learning" src="./images/img-001.jpg" /><br />
 ANN구조<br />
 Data-driven approach에는 치명적인 두가지 단점이 존재한다.<br />
 1. Black box.<br />
@@ -45,7 +45,7 @@ y= f(x) 에서 y:output, x: input이라고 한다면,<br />
 2. Out of the boundary.<br />
 가지고 있는 데이터의 boundary<br />
 밖의 정보에 대해서 불확실성이 크다.<br />
-<img alt="Physical Informed Neural Network (PINN) &amp; Operator Learning" src="./images/img-003.png" /><br />
+<img width="720" alt="Physical Informed Neural Network (PINN) &amp; Operator Learning" src="./images/img-003.png" /><br />
 위 그림을 보면, interpolation부분을 데이터를 가지고 학습했다고 가정하자.<br />
 이외의 실제 데이터가 빨간색과 같을지라도, Neural network는 regression을 통해<br />
 가지고 있는 데이터를 통한 최적의 파란색 답을 도출할 것이다.<br />
@@ -53,7 +53,7 @@ y= f(x) 에서 y:output, x: input이라고 한다면,<br />
 만족해야하는 physical equation이 존재하다면,<br />
 그것도 만족하도록 구성한 모델이 바로,<br />
 Physical Informed Neural Network(PINN)이다.<br />
-<img alt="Physical Informed Neural Network (PINN) &amp; Operator Learning" src="./images/img-004.png" /><br />
+<img width="580" alt="Physical Informed Neural Network (PINN) &amp; Operator Learning" src="./images/img-004.png" /><br />
 위에서 보이는 것처럼,<br />
 x,t로 부터<br />
 u를 먼저 도출<br />
@@ -75,26 +75,26 @@ Forward Problem<br />
 반대로 x,t,u를 가지고 있을때,<br />
 governing Eq, IC, BC를 예측하는<br />
 Inverse problem을 푸는 모델도 계발할 수 있다.<br />
-<img alt="Physical Informed Neural Network (PINN) &amp; Operator Learning" src="./images/img-005.png" /><br />
+<img width="860" alt="Physical Informed Neural Network (PINN) &amp; Operator Learning" src="./images/img-005.png" /><br />
 ex)<br />
 만약에 PDE의 계수를 모르는 다음과 같은 경우에<br />
 내가 x,t,u 데이터를 가지고 있는 상황이라면,<br />
 PINN모델을 활용하여<br />
 parameter estimation<br />
 을 진행할 수 있다.<br />
-<img alt="Physical Informed Neural Network (PINN) &amp; Operator Learning" src="./images/img-006.png" /><br />
+<img width="700" alt="Physical Informed Neural Network (PINN) &amp; Operator Learning" src="./images/img-006.png" /><br />
 뿐만아니라, 다음과 같이 BC을 모르는 상황에서도,<br />
 같은 방식으로 가지고 있는 데이터를 활용하여<br />
 Estimation을 진행할 수 있다.<br />
-<img alt="Physical Informed Neural Network (PINN) &amp; Operator Learning" src="./images/img-007.png" /><br />
+<img width="550" alt="Physical Informed Neural Network (PINN) &amp; Operator Learning" src="./images/img-007.png" /><br />
 [PINN의 한계]<br />
 1. Automamtic differentiation.(chain rule 사용)<br />
 :불연속점, 미분불가능 점에서 convergence issue가 발생한다.<br />
 해결책: weak form PDE<br />
 적분형태로, 미분차수를 낮추어 준다.<br />
-<img alt="Physical Informed Neural Network (PINN) &amp; Operator Learning" src="./images/img-008.jpg" /><br />
+<img width="700" alt="Physical Informed Neural Network (PINN) &amp; Operator Learning" src="./images/img-008.jpg" /><br />
 2. 다양한 loss가 존재.<br />
-<img alt="Physical Informed Neural Network (PINN) &amp; Operator Learning" src="./images/img-009.png" /><br />
+<img width="700" alt="Physical Informed Neural Network (PINN) &amp; Operator Learning" src="./images/img-009.png" /><br />
 거듭 이야기 했다 싶이, 가지고 있는 정보에 따라서,<br />
 loss function의 종류도 다양하다.<br />
 하지만 여기서 문제가 존재한다.<br />
@@ -119,7 +119,7 @@ DeepOnet 이라 불리는 model은 다음과 같다.<br />
 y: 위치정보 [y1,y2,...yd] 벡터형태.<br />
 u: 각 위치에 inital or boundary condition<br />
 t = t(y), y에관한 함수.<br />
-<img alt="Physical Informed Neural Network (PINN) &amp; Operator Learning" src="./images/img-010.png" /><br />
+<img width="860" alt="Physical Informed Neural Network (PINN) &amp; Operator Learning" src="./images/img-010.png" /><br />
 즉, y,u를 쪼갠후,<br />
 각자의 network에 짚어 넣는다.<br />
 Branch network, Trunk network 결국 둘다<br />
@@ -145,23 +145,23 @@ Deep ONet<br />
 뒤에 , PDE, BC, IC각각 loss를 추가해주면<br />
 PINN- Deep Onet<br />
 이 탄생한다.<br />
-<img alt="Physical Informed Neural Network (PINN) &amp; Operator Learning" src="./images/img-011.png" /><br />
+<img width="720" alt="Physical Informed Neural Network (PINN) &amp; Operator Learning" src="./images/img-011.png" /><br />
 이렇게 하면, 당연히 더 적은 data로도 모델을 학습가능하다.</p>
 <hr />
 <p>지금까지 배운 세개의 모델을 비교하면서,<br />
 총정리해보자.<br />
 1. PINN<br />
-<img alt="Physical Informed Neural Network (PINN) &amp; Operator Learning" src="./images/img-012.png" /><br />
+<img width="720" alt="Physical Informed Neural Network (PINN) &amp; Operator Learning" src="./images/img-012.png" /><br />
 input: geometry(x,y)<br />
 output: physical quantites(u,v,p...)<br />
 Neural NetworkL: Single<br />
 2.DEEP Onet<br />
-<img alt="Physical Informed Neural Network (PINN) &amp; Operator Learning" src="./images/img-013.png" /><br />
+<img width="690" alt="Physical Informed Neural Network (PINN) &amp; Operator Learning" src="./images/img-013.png" /><br />
 Input: PDE condition(u(x)), geometry(y)<br />
 output: Basis function(t), Basis coefficient(b) -&gt; G(u)(y)<br />
 Neural NetworkL: two(Branch, Trunk net)<br />
 3.PI_DEEP Onet<br />
-<img alt="Physical Informed Neural Network (PINN) &amp; Operator Learning" src="./images/img-014.png" /><br />
+<img width="720" alt="Physical Informed Neural Network (PINN) &amp; Operator Learning" src="./images/img-014.png" /><br />
 Input: PDE condition(u(x)), geometry(y)<br />
 output: Basis function(t), Basis coefficient(b) -&gt; G(u)(y)<br />
 Neural NetworkL: two(Branch, Trunk net)</p>{% endraw %}

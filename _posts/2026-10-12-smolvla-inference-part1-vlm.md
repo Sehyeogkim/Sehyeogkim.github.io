@@ -26,7 +26,7 @@ media_subpath: /blog/robotics/vla/smolvla-inference-part1-vlm/
 
 <div class="notion-gap" style="--gap: 2"></div>
 
-![](images/img-001.png)
+![](images/img-001.png){: w="670" }
 
 일단 실습용 로봇을 굉장히 저렴하게 30~40만원정도? 로 판매를 하고 있고 데이터 수집, 학습까지 실제로 할 수 있을 정도로 제작된 아주 행복한 SmolVLA의 코드를 정독해서 읽어보고자 한다. 사실 밖으로 보면 VLA의 구조가 별게 없는 것 같지만, 실제로 코드를 뜯어보면 정말 다양한 테크닉들이 숨겨져있다. 들어가보자.
 
@@ -36,7 +36,7 @@ media_subpath: /blog/robotics/vla/smolvla-inference-part1-vlm/
 
 ---
 
-![](images/img-002.png)
+![](images/img-002.png){: w="860" }
 
 <div class="notion-gap" style="--gap: 2"></div>
 
@@ -48,7 +48,7 @@ media_subpath: /blog/robotics/vla/smolvla-inference-part1-vlm/
 
 (실제 코드에서는 layer가 홀수냐 짝수냐로 두가지를 번갈아 가면서 사용하였다.)
 
-![](images/img-003.png)
+![](images/img-003.png){: w="860" }
 
 <div class="notion-gap" style="--gap: 2"></div>
 
@@ -174,7 +174,7 @@ batch = pre(raw)
 
 코드는 정말 간단하지만, 사실 pre - instance에 들어간 입력이 다음 순서대로 가공이 이루어지는 것이다.
 
-![](images/img-004.png)
+![](images/img-004.png){: w="860" }
 _자세한 내부 과정은 source code에 담겨져 있다_
 
 <div class="notion-gap" style="--gap: 2"></div>
@@ -243,7 +243,7 @@ mask: tensor([ True,  True,  True,  True,  True,  True,  True,  True,  True,  Tr
 
 그러니까 생각을 해보면, 같은 데이터, 로봇에 대해서 우리가 policy모델의 구조를 막 바꿔가면서 실제 실험을 진행할 것이다. 즉 정책 모델에 따라서, 데이터의 dimension이나 구조가 살짝살짝 바뀌어야 한다는 것이다. 따라서, prepare_\*단계를 별도로 설정하여 놓고, 가공하는 단계를 넣어놓은 것이다.
 
-![](images/img-005.png)
+![](images/img-005.png){: w="860" }
 
 ```python
 # Step3 Prepare_* 모델구조가 요구하는 형태로 변환 (모델에 맞춤)
@@ -365,7 +365,7 @@ prefix_att_masks: torch.Size([1, 241])
 
 살짝 여기서 햇갈리지만 정신 바짝 차리고 Mask 2가지를 이해해보자. pad_masks 는 사실 가장 간단하다 우리가 텍스트 state image 모두 상황마다 토큰의 갯수가 다를 것이기 때문에 우리는 실제 받은 토큰이외의 부분을 넉넉하게 잡고 패딩으로 채워넣어 줬다. 그 부분을 boolean 으로 저장해놓은 것이 바로 pad_masks.
 
-![](images/img-006.png)
+![](images/img-006.png){: w="860" }
 
 <div class="notion-gap" style="--gap: 2"></div>
 
@@ -375,7 +375,7 @@ prefix_att_masks: torch.Size([1, 241])
 
 <div class="notion-gap" style="--gap: 1"></div>
 
-![](images/img-007.png)
+![](images/img-007.png){: w="860" }
 
 중요한 개념 중 하나이기 때문에 제대로 짚고 넘어가자. NanoGPT 시간에도 배웠지만, Attention mask의 핵심은 누가 누구를 참고하고, 누구는 누구를 참고할 수 없는지 그 접근 권한에 있다. 여기서 로봇은 총 3가지 블락으로 계급을 나누었고, 아래층은 위를 보지 못하도록 설계가 되어있는 것이다.
 
@@ -396,7 +396,7 @@ tensor([[False, False, False, False, False, False, False, False, False, False,
           True]])
 ```
 
-![](images/img-008.png)
+![](images/img-008.png){: w="860" }
 
 여기서 각 토큰이 몇번째 층에 속해있는지가 적혀있는 것이다. 그리고, 이제 계층구조를 이용하면 우리는 Query × Key 2D attention mask를 형성 할 수 있게 된다. 결국에 재미있는 것은 state 한개의 토큰만 1층이고 나머지는 0층이라서, state만 유일하게 나머지를 전부 다 볼 수 있다. 또한, padding 부분 토큰들은 검정색으로 칠해진 것을 알 수 있다.
 
@@ -502,7 +502,7 @@ layer15 keys  : torch.Size([1, 5, 241, 64])
 
 자 여기까지가 1번 과정이었고, 이 KV 연산된 값이 그대로 이제 Expert의 Self and Cross attention 내부로 들어가는 구조이다.
 
-![](images/img-009.png)
+![](images/img-009.png){: w="860" }
 
 <div class="notion-gap" style="--gap: 2"></div>
 
@@ -518,9 +518,9 @@ layer15 keys  : torch.Size([1, 5, 241, 64])
 
 전체적인 KV Cache 구조는 다음과 같이 16개 의 layer으로 이루어져 있고 그리고 이제 거기서 나오는 K,V 값을 이제 그다음 Action Expert로 넘겨주는 그런식으로 작업이 진행 되는 것. 
 
-![](images/img-010.png)
+![](images/img-010.png){: w="860" }
 
-![](images/img-011.png)
+![](images/img-011.png){: w="860" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 
@@ -586,7 +586,7 @@ past_key_values (DynamicCache)
 
 과정이 굉장히 세부적으로 많지만 정형화 되어있다. 
 
-![](images/img-012.png)
+![](images/img-012.png){: w="850" }
 
 <div class="notion-gap" style="--gap: 2"></div>
 
@@ -622,7 +622,7 @@ value_states.append(value_state)
 
 transformers 파이썬 패키지 → `models/llama/modeling_llama.py` 의 class init 에 정의되어있다. 
 
-![](images/img-013.png)
+![](images/img-013.png){: w="860" }
 
 <div class="notion-gap" style="--gap: 2"></div>
 
@@ -778,7 +778,7 @@ def eager_attention_forward(
 
 ---
 
-![](images/img-014.png)
+![](images/img-014.png){: w="860" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 

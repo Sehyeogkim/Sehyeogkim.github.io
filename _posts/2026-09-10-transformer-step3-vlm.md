@@ -27,7 +27,7 @@ math: true
 
 <div class="notion-gap" style="--gap: 1"></div>
 
-![nanoVLM 전체 구조](images/img-001.png)
+![nanoVLM 전체 구조](images/img-001.png){: w="590" }
 
 전체 스트럭쳐는 위와 같다.
 
@@ -151,7 +151,7 @@ Pixel shuffle은 픽셀들을 다시 8x8 grid로 섞는 과정이고, 이후에 
 
 물론 공짜는 아니다. factor를 너무 키우면 아주 작은 글씨나 세밀한 위치 정보가 뭉개질 수 있다. 그래서 nanoVLM, SmolVLM처럼 작은 모델에서 LLM 문맥을 아끼려고 특히 많이 쓰는 방식이다.
 
-![Pixel shuffle grid factor](images/img-003.png)
+![Pixel shuffle grid factor](images/img-003.png){: w="860" }
 
 <div class="notion-gap" style="--gap: 2"></div>
 
@@ -344,7 +344,7 @@ def _replace_img_tokens(self, input_ids, token_embd, image_embd):
 
 ---
 
-![image token을 image embedding으로 치환](images/img-004.png)
+![image token을 image embedding으로 치환](images/img-004.png){: w="690" }
 
 여기서, 재미있는 일은, 일단 `<|image|>`라는 토큰을 정의하고, text token과 결합을 한다. 그리고, 그 토큰을 실제 image encoder vectors로 대체하는 작업을 진행하는 것이다. 따라서, 결합이라는 단어를 쓰지 않고, replace method를 제작한 것이다.
 

@@ -40,7 +40,7 @@
 <p>기존 agent의 단순 프로세스에서 더 성능을 높이기 위해, 실제로 사용되는 3가지 reasoning / prompting strategy에 대해서 살펴보도록 하자. 이번 시간에도 Cursor IDE에서 어떻게 사용되는 지 이론과 연결해서 살펴보자. (이 방법들은 LLM model 자체를 개선하는 것이 아니라, prompt를 개선하여 performance를 더 높이는 방법이므로, prompt engineering 이라고 불린다)</p>
 <h1>Agent planning</h1>
 <hr />
-<p><img alt="🎐 Agentic AI - advanced reasoning" src="./images/img-001.png" /><br />
+<p><img width="860" alt="🎐 Agentic AI - advanced reasoning" src="./images/img-001.png" /><br />
 에이전트가 <strong>바로 답을 뱉지 않고</strong>, 목표를 쪼개고(서브태스크), 순서/의존성을 정하고, 필요한 도구/정보를 미리 추정하는 단계. (당연히 user자체가 plan을 먼저 주면, LLM을 더 적게 쓰고, 더 좋은 결과가 나올 수 있음)<br />
 - <strong>좋아지는 지점</strong>:<br />
     - 멀티스텝 작업(“자료 조사 → 요약 → 표 만들기 → 보고서 작성”)에서 누락/중복 감소<br />
@@ -52,13 +52,13 @@
 <blockquote>
 <pre><code>Cursor IDE에 들어가게 되면 plan mode를 먼저 활성화 할 수 있다.(필요에 따라 자동으로 활성화)
 </code></pre>
-<p><img alt="🎐 Agentic AI - advanced reasoning" src="./images/img-002.png" /></p>
+<p><img width="720" alt="🎐 Agentic AI - advanced reasoning" src="./images/img-002.png" /></p>
 </blockquote>
 <p>(개인적으로는 이렇게 어떤 작업을 진행할때, 나 스스로도 생각을 깊게 하기 위해서 process를 직접 적어놓고, 실행하라고 하는 편이다, 경험상 훨씬 performance가 좋다)<br />
-<img alt="🎐 Agentic AI - advanced reasoning" src="./images/img-003.png" /></p>
+<img width="700" alt="🎐 Agentic AI - advanced reasoning" src="./images/img-003.png" /></p>
 <h1>Agent  Reflection</h1>
 <hr />
-<p><img alt="🎐 Agentic AI - advanced reasoning" src="./images/img-004.png" /><br />
+<p><img width="720" alt="🎐 Agentic AI - advanced reasoning" src="./images/img-004.png" /><br />
 에이전트가 <strong>자기 결과를 점검하고 고쳐 쓰는</strong> 메커니즘. (자기검토, 비평-수정, hindsight/retrospective 등). 즉, LLM호출을 한번만 하는게 아니라 계속해서 생각이 끝날때 까지, 호출을 한다. 생각을 끝내는 기준은 max iteration = 5 (사용자 지정)으로 보통 설정하고 (LangGraph 기준), 그 전에 스스로 끝낼 수 도 있다. <br />
 - <strong>좋아지는 지점</strong>:<br />
     - 논리 오류/사실 불일치/요구사항 누락을 줄임<br />
@@ -70,7 +70,7 @@
     - 그래서 Reflection은 종종 **외부 근거(툴, 테스트, 검색, 규칙 기반 체크)**와 같이 붙일 때 진짜 강해집니다.</p>
 <h1>Agent - Reason and Act</h1>
 <hr />
-<p><img alt="🎐 Agentic AI - advanced reasoning" src="./images/img-005.png" /><br />
+<p><img width="620" alt="🎐 Agentic AI - advanced reasoning" src="./images/img-005.png" /><br />
 생각(Reasoning)과 행동(Act: 도구 호출/환경 상호작용)을 <strong>번갈아 수행</strong>하면서, 매 단계 도구 결과를 보고 다음 행동을 결정하는 방식. 이전 Reflection은 끊임없이 생각만 진행하지만, Reason and Act는 액션도 같이 진행하여, loop를 돈다. tool<br />
 - <strong>좋아지는 지점</strong>:<br />
     - “정보가 부족하면 검색하고, 계산이 필요하면 실행하고, 확인이 필요하면 테스트”처럼<br />

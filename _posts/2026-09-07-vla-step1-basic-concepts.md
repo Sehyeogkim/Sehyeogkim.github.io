@@ -37,7 +37,7 @@ Q 로봇이 까페 카운터에서 커피를 집은 다음에 어떤 테이블�
 
 ---
 
-![로봇 커피 배달 작업 개념도](images/img-001.png)
+![로봇 커피 배달 작업 개념도](images/img-001.png){: w="620" }
 _Figure 1._
 
 #### 시나리오1
@@ -46,7 +46,7 @@ _Figure 1._
 
 → 로봇 어떤 행동을 해야할지 생각한다  → 가장 적합한 행동을 수행한다.
 
-![시나리오1: 정책 모델이 바로 행동을 고르는 구조](images/img-002.png)
+![시나리오1: 정책 모델이 바로 행동을 고르는 구조](images/img-002.png){: w="820" }
 _Figure2._
 
 #### 시나리오2
@@ -62,7 +62,7 @@ _Figure2._
 → 그 결과에 대응하는 행동i를 수행한다.
 ```
 
-![시나리오2: 플래너와 동역학 모델 구조](images/img-003.png)
+![시나리오2: 플래너와 동역학 모델 구조](images/img-003.png){: w="840" }
 _Figure3._
 
 시나리오1 에서, 어떤 행동을 할지 생각하는 모델이 바로 “정책 모델이다”
@@ -81,7 +81,7 @@ _Figure3._
 
 ## 2. Goal / reward / value
 
-![목표, 보상, 가치 개념도](images/img-004.png)
+![목표, 보상, 가치 개념도](images/img-004.png){: w="860" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 
@@ -134,7 +134,7 @@ Q. 로봇이 3번 테이블에 가까워지려고 움직이는 대신, 잠깐 �
 
 → 목표를 달성할 때까지 반복
 
-![관측-행동 피드백 루프](images/img-005.png)
+![관측-행동 피드백 루프](images/img-005.png){: w="860" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 
@@ -204,7 +204,7 @@ Q. 로봇이 3번 테이블에 가까워지려고 움직이는 대신, 잠깐 �
 
 ---
 
-![모방학습과 강화학습 데이터 비교](images/img-006.png)
+![모방학습과 강화학습 데이터 비교](images/img-006.png){: w="860" }
 _모방학습(행동 복제)과 강화학습의 비교. 아래 시간축은 시연의 기본 기록을 보여주며, 강화학습에는 보상·다음 관측·종료 정보 등이 추가된다. 직접 제작한 개념도._
 
 같은 “커피를 3번 테이블로 옮기는 정책”도 서로 다른 방법으로 학습할 수 있다. 먼저 무엇을 학습의 기준으로 삼는지 구분해보자.
@@ -303,7 +303,7 @@ _모방학습(행동 복제)과 강화학습의 비교. 아래 시간축은 시�
 
   우리가 하는 트렌스포머에 넣기 위해서는 백터 형태로 입력이 들어가야하고, 그 작업을 진행해준다고 생각하면 된다. pre processing.
 
-  ![텍스트와 이미지의 토큰화 및 임베딩](images/img-007.png)
+  ![텍스트와 이미지의 토큰화 및 임베딩](images/img-007.png){: w="860" }
 
   - 텍스트의 경우,
 
@@ -325,7 +325,7 @@ _모방학습(행동 복제)과 강화학습의 비교. 아래 시간축은 시�
 
 ## 8. Vision Language Action (VLA) model
 
-![π₀ 모델 전체 구조](images/img-008.png)
+![π₀ 모델 전체 구조](images/img-008.png){: w="860" }
 _출처: [𝜋\_0: A Vision-Language-Action Flow Model for General Robot Control](https://arxiv.org/html/2410.24164v1#S2-F3)_
 
 <div class="notion-gap" style="--gap: 1"></div>
@@ -358,7 +358,7 @@ Language Prompt ───┘
 
 <div class="notion-gap" style="--gap: 2"></div>
 
-![PaliGemma 구조](images/img-009.png)
+![PaliGemma 구조](images/img-009.png){: w="860" }
 _[PaliGemma: A versatile 3B VLM for transfer](https://arxiv.org/html/2407.07726v2)_
 
 (여기서 VLM은 구글의 PaliGemma를 사용했다고 말하고 있다)
@@ -371,7 +371,7 @@ Gemma - Transformer Decoder Architecture
 
 ---
 
-![Gemma Transformer Decoder 구조](images/img-010.png)
+![Gemma Transformer Decoder 구조](images/img-010.png){: w="530" }
 
 (Transformer Decoder는 이후 실습시간에 따로 다루어 보자.)
 
@@ -464,7 +464,7 @@ WAM은 여기에
 
 <div class="notion-gap" style="--gap: 1"></div>
 
-![Hydra-0 Action Flow 개요](images/img-011.png)
+![Hydra-0 Action Flow 개요](images/img-011.png){: w="860" }
 
 Hydra-0는 action을 단순한 joint angle 값으로만 표현하지 않고 **Action Flow**, 즉 이미지 안에서 로봇과 물체가 어떻게 움직일지를 나타내는 visual motion 형태로 표현한다. (pi 0.0 의 action model 과 비슷)
 

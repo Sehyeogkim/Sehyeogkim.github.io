@@ -42,7 +42,7 @@ Reynolds number<br />
 와<br />
 Turbulence Flow<br />
 는 어떠한 물리적 의미를 함축하고 있을까?<br />
-<img alt="[Turbulent] ch2 - The Equation of Fluid motion" src="./images/img-001.png" /><br />
+<img width="390" alt="[Turbulent] ch2 - The Equation of Fluid motion" src="./images/img-001.png" /><br />
 Defintion of Reynolds Number<br />
 여기서 Reynolds number이<br />
 작을수록<br />
@@ -78,7 +78,7 @@ Reynolds<br />
 안정(Laminar)-불안정(Turbulent)<br />
 이라는 대비 개념을 가지고,<br />
 Boundary layer flow on the flat plate를 밑에 그림에서 살펴보자.<br />
-<img alt="[Turbulent] ch2 - The Equation of Fluid motion" src="./images/img-002.png" /><br />
+<img width="720" alt="[Turbulent] ch2 - The Equation of Fluid motion" src="./images/img-002.png" /><br />
 Boundary layer on the flat plate.<br />
 어떠한 판이 바닥에 깔려있고, 그 판위에 오른쪽(+x)방향으로 유체를 불어 넣어준다.<br />
 여기서 plate와 유체와의 viscous shear stress(마찰력으로 인한 stress)로 인해서<br />
@@ -133,7 +133,7 @@ transition zone<br />
 통계학적 수단 으로만 예측<br />
 이<br />
 가능하다.<br />
-<img alt="[Turbulent] ch2 - The Equation of Fluid motion" src="./images/img-004.png" /><br />
+<img width="440" alt="[Turbulent] ch2 - The Equation of Fluid motion" src="./images/img-004.png" /><br />
 다시 간단한 언어들로 표현하면,<br />
 교란들의 발생을 (점성력 &gt;&gt; 관성력 인 경우)는<br />
 점성효과로<br />
@@ -151,46 +151,46 @@ Wall-bounded flow<br />
 governing equation들을 이번 글에서는 살펴보고<br />
 다음 블로그에서는 통계학적 분석을 자세하게 살펴보자.<br />
 1. mass conservation -&gt; Continuity Eq.<br />
-<img alt="[Turbulent] ch2 - The Equation of Fluid motion" src="./images/img-005.png" /><br />
+<img width="250" alt="[Turbulent] ch2 - The Equation of Fluid motion" src="./images/img-005.png" /><br />
 rho: density , U: Velocity<br />
 여기서 specific volume이 변하지 않으면(Incompressible Flow),<br />
 즉 density가시공간에 따라 일정하다면,<br />
 우리는 위 식을 통해 다음 관계식을 얻을 수 있다.<br />
-<img alt="[Turbulent] ch2 - The Equation of Fluid motion" src="./images/img-006.png" /><br />
+<img width="160" alt="[Turbulent] ch2 - The Equation of Fluid motion" src="./images/img-006.png" /><br />
 Divergence Free condition, Solenodial Flow.<br />
 2. Linear Momentum conservation<br />
-<img alt="[Turbulent] ch2 - The Equation of Fluid motion" src="./images/img-007.png" /><br />
+<img width="290" alt="[Turbulent] ch2 - The Equation of Fluid motion" src="./images/img-007.png" /><br />
 pshi -&gt; body force potential.<br />
 유체역학 시간에, F = ma에서 body, surface force로 분류한 후,<br />
 infinitsimal small fluid 에 대해서 우리는 위 모멘텀 보존 식을 유도하였다.<br />
 여기서 Newtonian fluid 가정을 한다면, 우리는 shear stress tensor를 다음과같이,<br />
 압력 과 strain rate 로 나타낼 수 있다.<br />
-<img alt="[Turbulent] ch2 - The Equation of Fluid motion" src="./images/img-008.png" /><br />
+<img width="390" alt="[Turbulent] ch2 - The Equation of Fluid motion" src="./images/img-008.png" /><br />
 Newtonain fluid shear stress tensor.<br />
 따라서, linear momentum conservation 식에 위 newtonian fluid shear stress를 대입하면,<br />
 다음 식이 유도되고, 여기에 Incompressible flow 가정도 추가해주면,<br />
 다음의 Navier's Stokes 방정식이 유도된다.<br />
-<img alt="[Turbulent] ch2 - The Equation of Fluid motion" src="./images/img-009.png" /><br />
+<img width="430" alt="[Turbulent] ch2 - The Equation of Fluid motion" src="./images/img-009.png" /><br />
 여기서 우리가 압력과 body force potential를 하나의 modified pressure로 정의하면,<br />
-<img alt="[Turbulent] ch2 - The Equation of Fluid motion" src="./images/img-010.png" /><br />
+<img width="210" alt="[Turbulent] ch2 - The Equation of Fluid motion" src="./images/img-010.png" /><br />
 simplified NS 방정식이 유도된다.<br />
-<img alt="[Turbulent] ch2 - The Equation of Fluid motion" src="./images/img-011.png" /><br />
+<img width="290" alt="[Turbulent] ch2 - The Equation of Fluid motion" src="./images/img-011.png" /><br />
 보통 두가지 boundary condition이 가장 많이 쓰이는데,<br />
 1. impermeability condition(벽과 수직방향의 속도성분 = 0 )<br />
 2. no slip condition(벽과 수평방향의 속도성분 = 0)<br />
 따라서, 벽에서의 속도벡터 자체가 0.<br />
-<img alt="[Turbulent] ch2 - The Equation of Fluid motion" src="./images/img-012.png" /><br />
+<img width="370" alt="[Turbulent] ch2 - The Equation of Fluid motion" src="./images/img-012.png" /><br />
 No visocus effect -&gt; Inviscid Flow. 의 가정이 추가된 경우 우리는<br />
 diffustion term을 날려버려 아래와 같이 두가지 term만 남길 수 있고,<br />
 밑의 식을 Euler's Equation이라고 칭한다.<br />
-<img alt="[Turbulent] ch2 - The Equation of Fluid motion" src="./images/img-013.png" /><br />
+<img width="200" alt="[Turbulent] ch2 - The Equation of Fluid motion" src="./images/img-013.png" /><br />
 Inviscid Flow assumption -&gt; Euler equation<br />
 여기서 하나의 식을 더 유도해보자. 먼저 incompressible NS 방정식은 아래와 같다.<br />
-<img alt="[Turbulent] ch2 - The Equation of Fluid motion" src="./images/img-014.png" /><br />
+<img width="350" alt="[Turbulent] ch2 - The Equation of Fluid motion" src="./images/img-014.png" /><br />
 그리고 1식을 divergence를 양변에 진행해준다. 연산을 편하게 하기 위해. Index notation을 사용하자.<br />
-<img alt="[Turbulent] ch2 - The Equation of Fluid motion" src="./images/img-015.png" /><br />
+<img width="610" alt="[Turbulent] ch2 - The Equation of Fluid motion" src="./images/img-015.png" /><br />
 여기에, continutiy Eq(incompressible)가정을 추가해주면 우리는 4번의 Possion Equation을 도출 할 수 있다.<br />
-<img alt="[Turbulent] ch2 - The Equation of Fluid motion" src="./images/img-016.png" /><br />
+<img width="640" alt="[Turbulent] ch2 - The Equation of Fluid motion" src="./images/img-016.png" /><br />
 4번 방정식을 유도한 이유는, 우리가 속도와 압력을 가지고 있을때 이 데이터가<br />
 continutiy eq와 linear momentum Eq을 동시<br />
 에<br />
@@ -198,7 +198,7 @@ continutiy eq와 linear momentum Eq을 동시<br />
 지금까지는 속도장에 관한 식만 살펴보았지만, 이것을 일반화하여, 우리는 Transport Equation으로 확장해보자.<br />
 Conserved Passive scalar function<br />
 Φ(x,t)에 대해서 보존 법칙식은 아래와 같다.<br />
-<img alt="[Turbulent] ch2 - The Equation of Fluid motion" src="./images/img-017.png" /><br />
+<img width="180" alt="[Turbulent] ch2 - The Equation of Fluid motion" src="./images/img-017.png" /><br />
 여기서 아무 scalar function이면 안되고,<br />
 Conserved: 전체 system의 particle이 가지고 있는 scalar값의 총량은 보존<br />
 Passive: 다른 material property, velocity 등등 particle의 다른 값에 영향을 주지 않는다.<br />
@@ -207,13 +207,13 @@ Passive: 다른 material property, velocity 등등 particle의 다른 값에 영
 boundness<br />
 이다. scalar함수의 domain(x,t)에 대해서<br />
 scalar함수값의 범위는 유한하다는 것이다.<br />
-<img alt="[Turbulent] ch2 - The Equation of Fluid motion" src="./images/img-018.png" /></p>
+<img width="250" alt="[Turbulent] ch2 - The Equation of Fluid motion" src="./images/img-018.png" /></p>
 <h1>strain rate tensor</h1>
-<p><img alt="[Turbulent] ch2 - The Equation of Fluid motion" src="./images/img-019.png" /><br />
+<p><img width="110" alt="[Turbulent] ch2 - The Equation of Fluid motion" src="./images/img-019.png" /><br />
 유체역학 시간에 계속해서 나오는 strain rate tensor,<br />
 shear stress와 비례하는 항이기 때문에 계속해서 나올 수 밖에 없다.<br />
 strain rate tensor를 symmetric, antisymmetric part이렇게 2가지로 나누면, 아래와 같다.<br />
-<img alt="[Turbulent] ch2 - The Equation of Fluid motion" src="./images/img-020.png" /><br />
+<img width="260" alt="[Turbulent] ch2 - The Equation of Fluid motion" src="./images/img-020.png" /><br />
 symmetric deviatoric rate of strain tensor<br />
-<img alt="[Turbulent] ch2 - The Equation of Fluid motion" src="./images/img-021.png" /><br />
+<img width="260" alt="[Turbulent] ch2 - The Equation of Fluid motion" src="./images/img-021.png" /><br />
 antisymmetric rate of strain tensor.</p>{% endraw %}

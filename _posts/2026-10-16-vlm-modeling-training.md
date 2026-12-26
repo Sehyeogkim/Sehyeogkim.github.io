@@ -20,7 +20,7 @@ media_subpath: /blog/ai/transformer/vlm-modeling-training/
 
 <div class="notion-gap" style="--gap: 1"></div>
 
-![](images/img-001.png)
+![](images/img-001.png){: w="620" }
 
 바로 들어가보자.
 
@@ -30,7 +30,7 @@ media_subpath: /blog/ai/transformer/vlm-modeling-training/
 
 [HuggingFaceM4/the_cauldron · Datasets at Hugging Face](https://huggingface.co/datasets/HuggingFaceM4/the_cauldron)
 
-![](images/img-002.png)
+![](images/img-002.png){: w="860" }
 
 <div class="notion-gap" style="--gap: 2"></div>
 
@@ -121,7 +121,7 @@ def train_main():
 
 여기서 이제 Dataset → split을 보면 이상적으로는 train / val / test 이렇게 3가지로 분리가 되어야하는데, 그렇지 않은 상황;; 당황하지 않고, train 하나만 가지고 train / val 로 나누어서 진행하자.
 
-![](images/img-003.png)
+![](images/img-003.png){: w="860" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 
@@ -452,7 +452,7 @@ torch.nn.utils.clip_grad_norm_(params, 1.0)
 
 <div class="notion-gap" style="--gap: 1"></div>
 
-![](images/img-004.png)
+![](images/img-004.png){: w="860" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 
@@ -484,7 +484,7 @@ Stage 1 에서 달라진 건 딱 4가지다.
 
 <div class="notion-gap" style="--gap: 1"></div>
 
-![](images/img-005.png)
+![](images/img-005.png){: w="860" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 
@@ -540,7 +540,7 @@ def generate(self, pixel_values, gen_ids, eos_id, max_new_tokens=20):
 
 <div class="notion-gap" style="--gap: 1"></div>
 
-![](images/img-006.png)
+![](images/img-006.png){: w="860" }
 
 <div class="notion-gap" style="--gap: 3"></div>
 

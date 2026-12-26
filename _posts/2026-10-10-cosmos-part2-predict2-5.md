@@ -24,7 +24,7 @@ media_subpath: /blog/robotics/cosmos/part2-cosmos-predict2-5/
 
 [Cosmos 3: Omnimodal World Models for Physical AI](https://arxiv.org/html/2606.02800v4)
 
-![](images/img-001.png)
+![](images/img-001.png){: w="860" }
 
 Cosmos3의 구조를 보기전에, 이제 Cosmos 이전 버전들을 살펴보기로 하였고, 오늘은 그중에서도 
 
@@ -40,7 +40,7 @@ Cosmos3의 구조를 보기전에, 이제 Cosmos 이전 버전들을 살펴보�
 
 Predict모델 계열은 text, image, video → video generation을 하는 모델이고, Transfer은 video edit이다.
 
-![](images/img-002.png)
+![](images/img-002.png){: w="860" }
 
 <div class="notion-gap" style="--gap: 3"></div>
 
@@ -49,7 +49,7 @@ Predict모델 계열은 text, image, video → video generation을 하는 모델
 1. 여기서, 맨처음에 Cosmos-Reason1모델이 image, video , text input 이 들어가고 Decoder only Transformer를 거쳐서 Sequential 한 output token이 나오고 이를 projection 하여 임베딩 벡터로 우리가 얻게 된다. (단순하게 말하면, Cosmos Reason1을 먼저 거친다.)
 2. 그리고 두번째로는 여기서 얻은 특징을  K,V로 디노이징 과정과 Cross-Attention 을 거친다는 것이 핵심이다. 따라서, 최종적으로는 denoised token 즉 하나의 영상으로 output이 도출된다.
 
-![](images/img-003.png)
+![](images/img-003.png){: w="860" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 
@@ -92,7 +92,7 @@ Predict모델 계열은 text, image, video → video generation을 하는 모델
 
 사실 영상 생성 모델에서 제일 노가다이면서 제일 중요한 게 데이터 정제다. 쓰레기 영상을 넣으면 쓰레기 영상이 나오니까. (이게 실제로도 가장 어려운 작업이다, 엔비디아는 이 process를 opensource 로 공개하였고, 이 방식으로 총 학습을 진행했다. 자세히, Predict2.5는 **원본 영상 3,500만 시간(약 2억 개 영상)** 을 가지고 시작해서, 최종적으로 **2억 개의 학습용 clip** 만 남긴다.
 
-![](images/img-004.png)
+![](images/img-004.png){: w="860" }
 
 [논문 원문 · Figure 1](https://arxiv.org/abs/2511.00062) Video Curation Pipeline
 
@@ -232,7 +232,7 @@ Loss = || u(x_t, t, c) - v_t ||²  # c = text embedding, 조건 프레임 등
 - 그리고 4K 고화질 영상으로 learning rate를 0까지 내리는 **cooldown** 모델도 하나 따로 만든다.
 - 마지막으로 이 모델들을 **Model Merging** 으로 하나로 합친다. Model Soup, TIES, DARE-Linear, DARE-TIES를 다 해봤고, 결국 **제일 단순한 Model Soup (가중치 평균)** 을 골랐다.
 
-![](images/img-005.png)
+![](images/img-005.png){: w="700" }
 
 [논문 원문 · Figure 4](https://arxiv.org/abs/2511.00062) 합친 모델이 모든 도메인에서 Base 모델보다 좋고, General 성능도 유지한다
 
@@ -251,7 +251,7 @@ Loss = || u(x_t, t, c) - v_t ||²  # c = text embedding, 조건 프레임 등
 - 조건 하나당 영상 8개를 생성하고, 그 8개 안에서 점수를 정규화해서 advantage로 쓴다. (GRPO랑 똑같음)
 - reward hacking(점수만 잘 받는 이상한 영상)을 막으려고 원래 diffusion loss도 같이 건다.
 
-![](images/img-006.png)
+![](images/img-006.png){: w="610" }
 
 [논문 원문 · Figure 5](https://arxiv.org/abs/2511.00062) 사람 투표에서도 RL 후 영상이 더 선호된다
 
@@ -274,7 +274,7 @@ Loss = || u(x_t, t, c) - v_t ||²  # c = text embedding, 조건 프레임 등
 
 이제 이것을 활용해서 다양한 분야, 즉 정의한 전문가 6개의 영역에 대한 영상을 제작할 수 있고, 우리의 관심사인 로봇의 학습용 데이터를 제작할 수 있게 된다.
 
-![](images/img-007.png)
+![](images/img-007.png){: w="860" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 

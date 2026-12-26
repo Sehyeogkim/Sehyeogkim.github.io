@@ -45,7 +45,7 @@ Gas dynamics 에서 다루었었다.<br />
 요약하자면, 우리는 Steady state, 1-D, incompressible flow에서<br />
 Energy equation eq, momentum eq을 통해서, 마찰에 의한 에너지 손실(Head loss: hf)를<br />
 다음과 같이 유도하였다.<br />
-<img alt="[Fluid mechanics] Ch 6. Viscous Flow in Ducts - Moody chart" src="./images/img-001.png" /><br />
+<img width="150" alt="[Fluid mechanics] Ch 6. Viscous Flow in Ducts - Moody chart" src="./images/img-001.png" /><br />
 그리고,<br />
 Julius Weisbach<br />
 는,<br />
@@ -60,7 +60,7 @@ Re: Pipe reynolds number<br />
 e/d: wall roughness/diameter<br />
 duchshape: 내부관의 모양<br />
 따라서,<br />
-<img alt="[Fluid mechanics] Ch 6. Viscous Flow in Ducts - Moody chart" src="./images/img-002.png" /><br />
+<img width="310" alt="[Fluid mechanics] Ch 6. Viscous Flow in Ducts - Moody chart" src="./images/img-002.png" /><br />
 여기서 friction factor는 Laminar flow, turbulent flow이냐로 구분해서 봐야한다.<br />
 그 이유는 살펴보면서 알아보자.<br />
 1. Laminar flow<br />
@@ -69,31 +69,31 @@ Poiseuille flow를 통해서, 우리는 u = u max (1- radius ratio^2)로 표현 
 <h1>Poiseuille flow식의 경우, Momentum continuity eq을 통해서</h1>
 <p>파이프 내부에서 반지름에 따른 속도 식 derive가능.<br />
 따라서, average velocity, V를 통해 head loss를 derive할 수 있다.<br />
-<img alt="[Fluid mechanics] Ch 6. Viscous Flow in Ducts - Moody chart" src="./images/img-003.png" /><br />
+<img width="860" alt="[Fluid mechanics] Ch 6. Viscous Flow in Ducts - Moody chart" src="./images/img-003.png" /><br />
 그렇다면, friction factor는<br />
-<img alt="[Fluid mechanics] Ch 6. Viscous Flow in Ducts - Moody chart" src="./images/img-004.png" /><br />
+<img width="480" alt="[Fluid mechanics] Ch 6. Viscous Flow in Ducts - Moody chart" src="./images/img-004.png" /><br />
 2. Tubulent flow<br />
 난류의 경우, 우리는 Law of the wall식을 사용해야 한다.<br />
 왜냐하면 위 Laminar 처럼 단순한, 속도에 관한 식이 없기 때문이다.</p>
 <h1>Law of the wall (y = R - r)</h1>
-<p><img alt="[Fluid mechanics] Ch 6. Viscous Flow in Ducts - Moody chart" src="./images/img-005.png" /><br />
-<img alt="[Fluid mechanics] Ch 6. Viscous Flow in Ducts - Moody chart" src="./images/img-006.png" /><br />
+<p><img width="300" alt="[Fluid mechanics] Ch 6. Viscous Flow in Ducts - Moody chart" src="./images/img-005.png" /><br />
+<img width="720" alt="[Fluid mechanics] Ch 6. Viscous Flow in Ducts - Moody chart" src="./images/img-006.png" /><br />
 이 식에 이제 u* (friction velocity) 정의를 이용하면 변수들을 f에 관한 식으로 변환 할 수 있다.<br />
-<img alt="[Fluid mechanics] Ch 6. Viscous Flow in Ducts - Moody chart" src="./images/img-007.png" /><br />
-<img alt="[Fluid mechanics] Ch 6. Viscous Flow in Ducts - Moody chart" src="./images/img-008.png" /><br />
-<img alt="[Fluid mechanics] Ch 6. Viscous Flow in Ducts - Moody chart" src="./images/img-007.png" /><br />
-<img alt="[Fluid mechanics] Ch 6. Viscous Flow in Ducts - Moody chart" src="./images/img-008.png" /><br />
+<img width="220" alt="[Fluid mechanics] Ch 6. Viscous Flow in Ducts - Moody chart" src="./images/img-007.png" /><br />
+<img width="350" alt="[Fluid mechanics] Ch 6. Viscous Flow in Ducts - Moody chart" src="./images/img-008.png" /><br />
+<img width="220" alt="[Fluid mechanics] Ch 6. Viscous Flow in Ducts - Moody chart" src="./images/img-007.png" /><br />
+<img width="350" alt="[Fluid mechanics] Ch 6. Viscous Flow in Ducts - Moody chart" src="./images/img-008.png" /><br />
 그리고 다시 원래 식에 대입해준다면.<br />
 다음과 같은, Re와 f의 식이 도출된다.<br />
 따라서, 우리는 Re를 통해서 f를 유도할 수 있다.<br />
-<img alt="[Fluid mechanics] Ch 6. Viscous Flow in Ducts - Moody chart" src="./images/img-009.png" /><br />
+<img width="350" alt="[Fluid mechanics] Ch 6. Viscous Flow in Ducts - Moody chart" src="./images/img-009.png" /><br />
 하지만, 한가지 더 고려할 점이 있다.<br />
 바로, Roughness of the wall.<br />
 그림과 같이, wall rougness의 높이가 viscous sublayer과 일치한다고 가정해보자.<br />
-<img alt="[Fluid mechanics] Ch 6. Viscous Flow in Ducts - Moody chart" src="./images/img-010.jpg" /><br />
+<img width="530" alt="[Fluid mechanics] Ch 6. Viscous Flow in Ducts - Moody chart" src="./images/img-010.jpg" /><br />
 즉, Re = 10^5, f = 0.0180 -&gt; ys/d =0.001<br />
 wall roughness = 0.001라는 의미이다.<br />
-<img alt="[Fluid mechanics] Ch 6. Viscous Flow in Ducts - Moody chart" src="./images/img-011.png" /><br />
+<img width="520" alt="[Fluid mechanics] Ch 6. Viscous Flow in Ducts - Moody chart" src="./images/img-011.png" /><br />
 그니까, wall roughness는 전체적으로 위 u+,y+그래프를 오른쪽으로, 평행이동 시킬것이다.<br />
 왜?? roughness덕분에 바닥면이 위로 올라가버린거지,<br />
 layer가 전체적으로 더 벽면에서 멀리떨어져서 생기기 때문에<br />
@@ -101,25 +101,25 @@ Prandtl's student Nikuradse는<br />
 이를 dimensionless parameter e+를 가지고 plot하면,<br />
 lne+만큼 전체적으로 lny+가 증가함을 알 수 있다.<br />
 또한, u+는 그에 대응하여, △B만큼 증가한다.<br />
-<img alt="[Fluid mechanics] Ch 6. Viscous Flow in Ducts - Moody chart" src="./images/img-012.png" /><br />
+<img width="300" alt="[Fluid mechanics] Ch 6. Viscous Flow in Ducts - Moody chart" src="./images/img-012.png" /><br />
 (x축: ln y+, y축 u+)<br />
-<img alt="[Fluid mechanics] Ch 6. Viscous Flow in Ducts - Moody chart" src="./images/img-013.png" /><br />
+<img width="480" alt="[Fluid mechanics] Ch 6. Viscous Flow in Ducts - Moody chart" src="./images/img-013.png" /><br />
 그리고 실험을 통해서,<br />
 e+ &gt; 70 인 경우, sublayer가 totally break up함을 확인 하였고,<br />
 이때, Fully rough flow라고 칭한다.<br />
-<img alt="[Fluid mechanics] Ch 6. Viscous Flow in Ducts - Moody chart" src="./images/img-014.png" /><br />
+<img width="860" alt="[Fluid mechanics] Ch 6. Viscous Flow in Ducts - Moody chart" src="./images/img-014.png" /><br />
 Fully rough flow일때는, 실험을 통해서,<br />
-<img alt="[Fluid mechanics] Ch 6. Viscous Flow in Ducts - Moody chart" src="./images/img-015.png" /><br />
+<img width="230" alt="[Fluid mechanics] Ch 6. Viscous Flow in Ducts - Moody chart" src="./images/img-015.png" /><br />
 임을 확인하였고,(일일이 plot해서 roughness에 따른 그래프를 그린후, 식을 구한 것)<br />
 평행이동한 식에서, viscosity 가 소거됨을 확인하였다.<br />
-<img alt="[Fluid mechanics] Ch 6. Viscous Flow in Ducts - Moody chart" src="./images/img-016.png" /><br />
+<img width="480" alt="[Fluid mechanics] Ch 6. Viscous Flow in Ducts - Moody chart" src="./images/img-016.png" /><br />
 이제 이식을 가지고 위에서 우리가 한것처럼, f와 Re의 관계식을 세워주면.<br />
-<img alt="[Fluid mechanics] Ch 6. Viscous Flow in Ducts - Moody chart" src="./images/img-017.png" /><br />
+<img width="500" alt="[Fluid mechanics] Ch 6. Viscous Flow in Ducts - Moody chart" src="./images/img-017.png" /><br />
 다음과 같은 식이 나오고,<br />
 Re의 변화에 따라 f가 일정한 것을 확인 할 수 있다.<br />
 그리고, 이 모든 범위의, f,Re,e/d의 관계를 식으로 표현하고 그래프로 그린 것이<br />
 Moody chart 이다.<br />
-<img alt="[Fluid mechanics] Ch 6. Viscous Flow in Ducts - Moody chart" src="./images/img-018.png" /><br />
-<img alt="[Fluid mechanics] Ch 6. Viscous Flow in Ducts - Moody chart" src="./images/img-019.png" /><br />
-<img alt="[Fluid mechanics] Ch 6. Viscous Flow in Ducts - Moody chart" src="./images/img-018.png" /><br />
-<img alt="[Fluid mechanics] Ch 6. Viscous Flow in Ducts - Moody chart" src="./images/img-019.png" /></p>{% endraw %}
+<img width="400" alt="[Fluid mechanics] Ch 6. Viscous Flow in Ducts - Moody chart" src="./images/img-018.png" /><br />
+<img width="710" alt="[Fluid mechanics] Ch 6. Viscous Flow in Ducts - Moody chart" src="./images/img-019.png" /><br />
+<img width="400" alt="[Fluid mechanics] Ch 6. Viscous Flow in Ducts - Moody chart" src="./images/img-018.png" /><br />
+<img width="710" alt="[Fluid mechanics] Ch 6. Viscous Flow in Ducts - Moody chart" src="./images/img-019.png" /></p>{% endraw %}

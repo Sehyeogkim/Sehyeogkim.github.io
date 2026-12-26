@@ -23,7 +23,7 @@ media_subpath: /blog/robotics/industry/skild-ai-in-context-learning/
 
 <div class="notion-gap" style="--gap: 1"></div>
 
-![](images/img-001.png)
+![](images/img-001.png){: w="860" }
 
 <div class="notion-gap" style="--gap: 2"></div>
 
@@ -51,7 +51,7 @@ From JIM FAN, chef of Nivida Robotics Team
 
 즉 단순하게 영상을 하나 input으로 넣어주어서, 시연하는 것만 보여주면 이제 그 일을 해보지 않았어도, Fine tunning학습하지 않았어도 그 일을 해내도록, 학습 시킨다는 것이 핵심이다.
 
-![](images/img-002.png)
+![](images/img-002.png){: w="860" }
 
 <div class="notion-gap" style="--gap: 2"></div>
 
@@ -92,7 +92,7 @@ Skild는 로봇 학습 데이터의 가치를 다음 세 가지로 구분한다.
 
 ---
 
-![](images/img-003.png)
+![](images/img-003.png){: w="860" }
 
 여기서 재미있는 그래프를 하나 공개하는데, 같은 데이터로 점진적으로 늘리면서(x축) 학습을 진행하였을 때, VLA와 ICL은 학습한 테스크에 대해서는 비슷한 성공률을 보인다. 하지만, 학습하지 않은 테스크에 대해서 급격하게 많은 차이를 보이는 것을 알 수 있다.
 
@@ -114,7 +114,7 @@ Skild는 로봇 학습 데이터의 가치를 다음 세 가지로 구분한다.
 
   재미있는 사실이 실행 도중 물체를 옮기거나 바꾸고 조명까지 변경했는데도 작업을 이어서 완료했다. 시연 영상을 단순히 복제하는 것이 아니라, 현재 관측에 맞춰 행동을 조정한다는 사례를 보여주는 것.
 
-  ![](images/img-004.png)
+  ![](images/img-004.png){: w="700" }
 - **Mistake recovery (실수 복구)**
 
   실수를 하였을 때, 중지하는 것이 아니라 recovery를 진행하여 테스크를 완료 해낸다는 점에서 VLA와 차별점이 있다.
@@ -128,7 +128,7 @@ Skild는 로봇 학습 데이터의 가치를 다음 세 가지로 구분한다.
 
   물체 위치·각도 변경(L2–L3), 비슷한 기능의 다른 물체로 교체(L4), 반대쪽 팔 사용이 필요한 배치(L5)를 시험했다. 가장 어려운 L5 조건에서 언어 기반 VLA의 성능 저하가 ICL보다 최대 3배 컸다고 보고했다. 반면 시연 영상과 실제 현장의 차이가 너무 커져 실행 계획 자체가 달라지면 ICL도 성능이 떨어진다.
 
-  ![](images/img-005.png)
+  ![](images/img-005.png){: w="790" }
 - **Demonstration efficiency (시연 1개의 가치)**: 미학습 작업에서 영상 시연 1개로 얻은 ICL 성공률(66%)에 도달하려면, 비교 대상 VLA를 약 380개 로봇 teleop 에피소드로 추가 학습해야 했다(실험치 사이 보간 추정). 약 50–100시간의 수집량에 해당한다. 단, VLA는 2,000개 시연으로 post-training했을 때 성공률 86%로 더 높아졌다.
 
 <div class="notion-gap" style="--gap: 2"></div>
@@ -141,7 +141,7 @@ Skild는 로봇 학습 데이터의 가치를 다음 세 가지로 구분한다.
 
 일단 정리를 해보면, 지금 현재 로봇은 연구하는 곳들마다 하드웨어가 조금씩 다르다. 즉, 핸드폰이 처음 나올때 그때의 상황인 것이다. 다시 말해서, 핸드폰의 기능은 다들 똑같이 정의를 하지만, Hardware가 다른것이다. 여기서, 하드웨어가 바뀌어도 똑같은 테스크를 성공할 수 있도록 학습을 시키는 것이 이 들의 목표이다. 
 
-![](images/img-006.png)
+![](images/img-006.png){: w="860" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 

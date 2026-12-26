@@ -159,7 +159,7 @@ LLaMA는 RMSNorm을 **Pre-Norm**으로 사용한다. 즉 Attention/FFN을 통과
 
 ---
 
-![Absolute Position Embedding과 RoPE](images/img-001.png)
+![Absolute Position Embedding과 RoPE](images/img-001.png){: w="860" }
 
 **Absolute Position Embedding**은 token embedding에 위치 vector를 더한다. 반면 **RoPE (Rotary Positional Embedding)**는 Attention 내부에서 position에 따라 **Q와 K vector를 회전**시킨다.
 
@@ -224,7 +224,7 @@ SWA:            token i → [i-W, …, i]
 
 직접 Attention 범위가 짧아져 계산량을 줄일 수 있다. 여러 layer가 쌓이면 hidden state를 통해 더 먼 정보가 간접적으로 전달된다.
 
-![Sliding Window Attention](images/img-002.png)
+![Sliding Window Attention](images/img-002.png){: w="860" }
 
 > **SWA가 줄이는 것:** 한 layer에서 직접 비교하는 token 수
 > <br>원문: [Mistral 7B §2 Architectural details](https://arxiv.org/html/2310.06825#S2)
@@ -471,7 +471,7 @@ hidden state
 
 MoE는 Attention을 바꾸는 것이 아니다. **Transformer block의 FFN 부분을 sparse expert 구조로 교체**하는 것이다.
 
-![Mixture of Experts layer](images/img-004.png)
+![Mixture of Experts layer](images/img-004.png){: w="810" }
 
 ```plaintext
 입력 hidden state x
@@ -501,7 +501,7 @@ Router Linear → Top-k routing
                            Residual Add
 ```
 
-![Dense block과 MoE block 비교](images/img-005.png)
+![Dense block과 MoE block 비교](images/img-005.png){: w="790" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 

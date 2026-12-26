@@ -207,7 +207,7 @@ def scaled_dot_product_attention(query, key, value, attn_mask=None, dropout_p=0.
 
 한눈에 보면 이런 흐름이다.
 
-![](images/img-001.png)
+![](images/img-001.png){: w="860" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 
@@ -291,7 +291,7 @@ _, w = sa(x, x, x, attn_mask=causal, need_weights=True)
 
 여기서 하나 궁금했던 게 있다. 내 SmolVLA 구조 코드에서는 action 끼리 **causal** 로 가렸는데, GR00T 는 self-attn 에 mask 를 아예 안 준다. 둘 중 뭐가 맞는 걸까?
 
-![](images/img-002.png)
+![](images/img-002.png){: w="860" }
 
 |  | 내 코드 / SmolVLA | GR00T N1.7 |
 |---|---|---|

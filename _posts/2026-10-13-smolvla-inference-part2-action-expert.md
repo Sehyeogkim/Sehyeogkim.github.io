@@ -28,7 +28,7 @@ mermaid: true
 
 <div class="notion-gap" style="--gap: 1"></div>
 
-![](images/img-001.png)
+![](images/img-001.png){: w="670" }
 
 VLA중에서 가장 흠… 저렴한 그리고 가벼운 VLA → SmolVLA를 운이 좋게 발견하였다. lerobot이라는 커뮤니티라고 해야할까? 곳에서 로봇의 학습을 중요시하고 저렴한 모델과 로봇, 그리고 데이터셋을 공개해주는 아주 착한 커뮤니티이다. 
 
@@ -46,7 +46,7 @@ VLA중에서 가장 흠… 저렴한 그리고 가벼운 VLA → SmolVLA를 운�
 
 결국 우리가 받는 image, prompt , state → 를 가지고 원하는 관절값 액션을 뽑아내야한다. 여기서 대부분까지는 아니어도 다들 “아 우리가 pre-trained된 VLM을 가져다 쓰자”라고 이 VLA연구들이 시작되었다. 따라서, 사전학습된 VLM에 넣고, 그리고 얻어낸 16개 self attention layer마다의 Key, Value vector을 Cache에 저장해서 그대로 Action Expert의 self attention layer and cross attention layer에다가 넣어준다.
 
-![](images/img-002.png)
+![](images/img-002.png){: w="860" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 
@@ -130,7 +130,7 @@ $$
 
 진짜로 한단계씩 살펴보자.
 
-![](images/img-003.png)
+![](images/img-003.png){: w="490" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 
@@ -140,7 +140,7 @@ $$
 
 그러니까 이게 가장 중요하다, queue라는 곳은 예전에 추론해놓은 액션 리스트들이 있고, 실제로 액션이 일어난 것들은 대기목록에서 제외되는 구조이다. 여기서, 결국 추론은 큐가 비어있지 않을때는 일어나지 않는 것이 핵심적인 아이디어이다. 
 
-![](images/img-004.png)
+![](images/img-004.png){: w="860" }
 
 <div class="notion-gap" style="--gap: 2"></div>
 
@@ -172,7 +172,7 @@ config 기본값이 `chunk_size = 50`, `n_action_steps = 50`이라 50개를 다 
 
 <div class="notion-gap" style="--gap: 1"></div>
 
-![](images/img-005.png)
+![](images/img-005.png){: w="860" }
 
 실제로 “chunk 사이를 어떻게 이어붙이냐”를 다루는 건 따로있고, 이를 우리는 RTC(Real-Time Chunking) 모드라고 부른다. 그리고 존재만 알아 놓고, 다음 블로그에서 살펴보자.
 
@@ -307,7 +307,7 @@ print("prefix len:", prefix_embs.shape[1])  # K/V의 seq 축과 같아야 함
 
 ---
 
-![](images/img-006.png)
+![](images/img-006.png){: w="860" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 
@@ -421,7 +421,7 @@ Attention 연산을 하기전에 임베딩 벡터로 전환하는 것은 국룰�
 suffix_embs, suffix_pad_masks, suffix_att_masks = self.embed_suffix(x_t, timestep)
 ```
 
-![](images/img-007.png)
+![](images/img-007.png){: w="860" }
 
 내부 코드 `embed_suffix` 메서드를 살펴보면, 우리는 `Noisy_action , time 두가지를 다 임베딩`해야하고, 
 
@@ -437,7 +437,7 @@ action_time_mask = torch.ones(bsize, action_time_dim, dtype=torch.bool, device=d
 
 그리고 padding을 넣지는 않았지만 우리의 prefix와 같이 나중에 작업을 하려면 그래도 만들어주고 나중에 합칠 예정이다.
 
-![](images/img-008.png)
+![](images/img-008.png){: w="860" }
 
 <div class="notion-gap" style="--gap: 2"></div>
 
@@ -502,7 +502,7 @@ suffix_att_2d_masks = make_att_2d_masks(suffix_pad_masks, suffix_att_masks)
 full_att_2d_masks = torch.cat([prefix_pad_2d_masks, suffix_att_2d_masks], dim=2)
 ```
 
-![](images/img-009.png)
+![](images/img-009.png){: w="860" }
 
 <div class="notion-gap" style="--gap: 2"></div>
 
@@ -511,7 +511,7 @@ full_att_2d_masks = torch.cat([prefix_pad_2d_masks, suffix_att_2d_masks], dim=2)
 - 액션입장에서 image, prompt padding은 볼 필요가 없고,
 - 그리고 미래 step-action은 볼 수 없기 때문에 저렇게 **Causal Mask**
 
-![](images/img-010.png)
+![](images/img-010.png){: w="860" }
 
 <div class="notion-gap" style="--gap: 2"></div>
 
@@ -554,7 +554,7 @@ outputs_embeds, _ = self.vlm_with_expert.forward(
 
 - `inputs_embs = [prefix_embs, None] `이었던 사실이 기억날 것이다. (no action chunk)
 
-![](images/img-011.png)
+![](images/img-011.png){: w="860" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 
@@ -618,13 +618,13 @@ def forward(
 
 여기서 이제 우리가 짝수층 홀수층 다르게 self attention, cross attention을 진행하는게 **SmolVLA**의 가장 큰 특징이었다.
 
-![](images/img-012.png)
+![](images/img-012.png){: w="860" }
 
 <div class="notion-gap" style="--gap: 2"></div>
 
 자 지난시간에는 forward_attn_layer method만 살펴보았는데, 이번에는 둘다 쓰이므로 둘다 파헤쳐 보자.
 
-![](images/img-013.png)
+![](images/img-013.png){: w="860" }
 
 <div class="notion-gap" style="--gap: 2"></div>
 
@@ -711,7 +711,7 @@ def forward_attn_layer(
 > 여기서 재미있는게 이제 Q,K,V는 prefix suffix 같이 일어나니까<br>Q - 960 , K,V - 320 으로 맞춰준다.
 {: .prompt-info }
 
-![](images/img-014.png)
+![](images/img-014.png){: w="860" }
 
 <div class="notion-gap" style="--gap: 2"></div>
 
@@ -757,7 +757,7 @@ def forward_attn_layer(
 
 <div class="notion-gap" style="--gap: 1"></div>
 
-![](images/img-015.png)
+![](images/img-015.png){: w="860" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 
@@ -838,7 +838,7 @@ def forward_cross_attn_layer(
 
 ```
 
-![](images/img-016.png)
+![](images/img-016.png){: w="860" }
 
 결국에 사실 291 → 241길이의 K, V 를 가지고 진행하는 것이라고 이해하면 된다. 사실 이전 이랑 크게 다를 것이 없다. 
 
@@ -1041,7 +1041,7 @@ actions_real = post(actions_norm)   # 역정규화
 
 최종적으로 디멘션을 중심으로 어떻게 우리가 관절값을 얻는지 한눈에 봐보자.
 
-![](images/img-017.png)
+![](images/img-017.png){: w="520" }
 
 <div class="notion-gap" style="--gap: 2"></div>
 
@@ -1051,4 +1051,4 @@ actions_real = post(actions_norm)   # 역정규화
 
 어텐션의 가중치(W_q)가 결국에 suffix(720) and prefix(960) Embedding → 960차원(15 head × 64)으로 맞춰주는 역할을 진행한다. (K, V는 320차원 = 5 head × 64, GQA) → 그래서 입력 차원이 달라도 같은 attention 연산을 할 수 있는 것.
 
-![](images/img-018.png)
+![](images/img-018.png){: w="860" }

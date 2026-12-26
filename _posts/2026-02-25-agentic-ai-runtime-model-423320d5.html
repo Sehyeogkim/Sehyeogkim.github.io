@@ -39,11 +39,11 @@
 <li><span color="red"><strong>Model runtime: 모델을 서빙하는 인프라(관리형 API/컨테이너/GKE 등) (part 3)</strong></span></li>
 </ul>
 <h1>Introduction</h1>
-<p><img alt="🎐 Agentic AI - runtime, model" src="./images/img-001.png" /><br />
+<p><img width="720" alt="🎐 Agentic AI - runtime, model" src="./images/img-001.png" /><br />
 Agentic AI를 한 문장으로 정리하면, <strong>사용자 의도를 이해하고 → 여러 단계 계획을 세우고 → 도구를 호출해 실행까지 끝내는</strong> 자율 시스템이다. 단순히 “답변을 생성하는 모델”이 아니라, <strong>계획(Planning)</strong> 과 <strong>도구(Tools)</strong> 를 통해 실제 업무를 완료하도록 설계된 아키텍처인 것이다.</p>
 <p>Agent AI structure 마지막 시간이다. 지금까지는 agent의 팔다리에 대해서 이야기를 하였다. 결국 이 모든 것들이 컴퓨팅(메모리, CPU, network …) 시스템에서 작동하는 것을 잊으면 안된다. <br />
 즉, 심장과 이 에이전트(몸체)를 어떻게 연결하는지 그 환경/공간인 runtime을 이해해야한다.</p>
-<p><img alt="🎐 Agentic AI - runtime, model" src="./images/img-002.png" /><br />
+<p><img width="630" alt="🎐 Agentic AI - runtime, model" src="./images/img-002.png" /><br />
 (google cloud에서 보여주는 run time, agent architecture)</p>
 <h1>What is runtime?</h1>
 <hr />
@@ -59,22 +59,22 @@ Agentic AI를 한 문장으로 정리하면, <strong>사용자 의도를 이해
 <pre><code>*즉, 설계도는 코드이고,*
 *runtime은 그 설계도가 실제로 작동하는 “현실 세계”다.*
 </code></pre>
-<p><img alt="🎐 Agentic AI - runtime, model" src="./images/img-003.png" /><br />
+<p><img width="560" alt="🎐 Agentic AI - runtime, model" src="./images/img-003.png" /><br />
 (이러한 runtime을 제공하는 platform은 대표적으로, Docker, AWS ECS, Cloud Run … 이 있다)</p>
 </blockquote>
 <h1>Agent runtime</h1>
 <hr />
 <p>agent runtime은 그렇다면 단순히, 우리가 설계해놓은 agent system, framework가 구현되는 환경/공간이다. 아래의 google cloud에서 예시로 가져온 <code>multi agent system</code>을 살펴보면, Cloud run/Agent engine/GKE 플랫폼이 agent 의 작업공간을 제공한다.<br />
-<img alt="🎐 Agentic AI - runtime, model" src="./images/img-004.png" /></p>
+<img width="720" alt="🎐 Agentic AI - runtime, model" src="./images/img-004.png" /></p>
 <p>Agent runtime은 에이전트 애플리케이션이 실행되는 인프라 환경이다. Google Cloud에서는 대표적으로 Cloud Run과 GKE가 이를 담당한다.<br />
 - Cloud Run은 서버리스 컨테이너 실행 플랫폼으로, 인프라 관리 없이 Agent를 빠르게 배포할 수 있다. <strong>→ 간편 배포.</strong><br />
 - GKE는 Kubernetes 기반의 클러스터 환경으로, 대규모 트래픽과 복잡한 서비스 구성이 필요한 경우 적합하다 <strong>→ 대규모 정밀 제어.</strong></p>
 <h2>Google Kuernetes Engine</h2>
 <hr />
 <p>조금 더 깊게 들어가보록 하자. 일단 GKE를 더 깊게 이해하기 위해서 container 의 개념을 잠깐 짚고 넘어가자.<br />
-<img alt="🎐 Agentic AI - runtime, model" src="./images/img-005.png" /><br />
+<img width="720" alt="🎐 Agentic AI - runtime, model" src="./images/img-005.png" /><br />
 container은 우리가 실행 코드 + 관련 패키지(dependencies)들을 하나로 묶어서 저장하는 공간이다. 즉, 우리는 이렇게 묶어서 image(템플렛)형태로 저장을 하고, docker 를 이용하여 image를 어느 컴퓨터에서나 호출하면 저렇게 container가 생기는 것이다.(굉장히 portable, sharable함) <br />
-<img alt="🎐 Agentic AI - runtime, model" src="./images/img-006.png" /></p>
+<img width="440" alt="🎐 Agentic AI - runtime, model" src="./images/img-006.png" /></p>
 <p>앞에서 우리는 다음을 이해했다.<br />
 - Agent는 <code>코드 + 모델 호출 + 도구 실행</code>으로 구성된다.<br />
 - 이 코드는 <span color="red"><strong>container</strong></span>로 묶을 수 있다.<br />
@@ -82,7 +82,7 @@ container은 우리가 실행 코드 + 관련 패키지(dependencies)들을 하�
 <p>그런데 문제가 생긴다.</p>
 <blockquote>
 <p>컨테이너가 하나가 아니라, 수십 개, 수백 개라면?<br />
-<img alt="🎐 Agentic AI - runtime, model" src="./images/img-007.png" /></p>
+<img width="520" alt="🎐 Agentic AI - runtime, model" src="./images/img-007.png" /></p>
 </blockquote>
 <p>예를 들어,<br />
 - Agent A (Planning), Agent B (Tool execution), Agent C (Memory service)<br />
@@ -97,9 +97,9 @@ container은 우리가 실행 코드 + 관련 패키지(dependencies)들을 하�
 - 트래픽에 따라 자동으로 확장하고, 장애가 나면 자동 복구하는 컨테이너 오케스트레이션 플랫폼이다.</p>
 </blockquote>
 <p><strong>“google에서 제공하고 관리해주는 kubernetes 이 단순히 Google Kubernets Engine(GKE)”</strong><br />
-<img alt="🎐 Agentic AI - runtime, model" src="./images/img-008.png" /></p>
+<img width="700" alt="🎐 Agentic AI - runtime, model" src="./images/img-008.png" /></p>
 <p>Kubernetes구조에 대해서 자세하게 살펴보자.<br />
-<img alt="🎐 Agentic AI - runtime, model" src="./images/img-009.png" /></p>
+<img width="700" alt="🎐 Agentic AI - runtime, model" src="./images/img-009.png" /></p>
 <ul>
 <li><strong>Node</strong> → 실제 컴퓨터</li>
 <li><strong>Pod</strong> → 컨테이너 실행 단위</li>
@@ -154,7 +154,7 @@ GKE는 이걸:<br />
 
 <h1>Model</h1>
 <hr />
-<p><img alt="🎐 Agentic AI - runtime, model" src="./images/img-010.png" /><br />
+<p><img width="840" alt="🎐 Agentic AI - runtime, model" src="./images/img-010.png" /><br />
 수많은 LLM 모델들이 현재 존재하는 상황이다. agent 설계에서 LLM을 사용하는 방법은 단순히 python code로 다음 예시(opanAI)를 호출할 수 있다. 여기서 중요한점은 해당 회사에서 발급을 받은 API key가 있어야 한다.</p>
 <pre><code class="language-python">from openai import OpenAI
 client = OpenAI(api_key=&quot;...&quot;)
@@ -162,19 +162,19 @@ client = OpenAI(api_key=&quot;...&quot;)
 <h3>#OpenAI API key 발급 방법.</h3>
 <ol>
 <li><a href="https://openai.com/api/">API Platform</a> 에 접속<br />
-<img alt="🎐 Agentic AI - runtime, model" src="./images/img-011.png" /></li>
+<img width="860" alt="🎐 Agentic AI - runtime, model" src="./images/img-011.png" /></li>
 <li>우측 상단의 API platform 클릭</li>
 <li>좌측 Side bar → API keys</li>
 </ol>
-<p><img alt="🎐 Agentic AI - runtime, model" src="./images/img-012.png" /></p>
+<p><img width="430" alt="🎐 Agentic AI - runtime, model" src="./images/img-012.png" /></p>
 <ol>
 <li>
 <p>우측 상단 Create new secret key → Name 작성 , project 선택 → Create secret key.<br />
-<img alt="🎐 Agentic AI - runtime, model" src="./images/img-013.png" /></p>
+<img width="720" alt="🎐 Agentic AI - runtime, model" src="./images/img-013.png" /></p>
 </li>
 <li>
 <p>발급된 API key copy → paste to the python code<br />
-<img alt="🎐 Agentic AI - runtime, model" src="./images/img-014.png" /></p>
+<img width="610" alt="🎐 Agentic AI - runtime, model" src="./images/img-014.png" /></p>
 </li>
 </ol>
 <pre><code class="language-python">from openai import OpenAI
@@ -240,7 +240,7 @@ client = OpenAI(api_key=&quot;sk-proj-eivw_9cNtm5Gh7flhiQszio8ppdT4UrVcD------&q
 <p>모델을 학습하고, 배포하고, 운영하고, 모니터링하는<br />
     전체 AI lifecycle을 관리하는 플랫폼</p>
 </blockquote>
-<p><img alt="🎐 Agentic AI - runtime, model" src="./images/img-015.png" /></p>
+<p><img width="600" alt="🎐 Agentic AI - runtime, model" src="./images/img-015.png" /></p>
 <p>Model runtime은 다음을 담당한다:<br />
 - 모델 weight 로딩, GPU 메모리 관리, 병렬 추론 처리<br />
 - 요청 큐 관리, 트래픽 스케일링장애 복구</p>
@@ -250,7 +250,7 @@ client = OpenAI(api_key=&quot;sk-proj-eivw_9cNtm5Gh7flhiQszio8ppdT4UrVcD------&q
 - 내부 GPU, TPU, 스케일링은 Google이 관리한다.</p>
 <p>실제 google cloud → vertex AI console에 접속해보면,(url console창)<br />
 <a href="https://console.cloud.google.com/vertex-ai/studio/prompt-gallery/47d889d2-b22d-46ed-b986-ca3bcbeb5a47?hl=en&amp;project=lofty-cabinet-478609-f4">Google Cloud console</a></p>
-<p><img alt="🎐 Agentic AI - runtime, model" src="./images/img-016.png" /><br />
+<p><img width="650" alt="🎐 Agentic AI - runtime, model" src="./images/img-016.png" /><br />
 직접 model setting을 UI를 통해 할 수 있고, input, output도 관리가 가능하다.</p>
 <h1>Conclusion</h1>
 <p>이번 시간에는 agent 시스템이 실제로 동작하기 위한 핵심 요소인 computing 환경 runtime(심장)과 model(뇌)에 대해 살펴보았다. 지금까지 agent의 구조와 팔다리를 이해했다면, 이제 그것이 실제로 작동하는 실행 환경까지 연결된 것이다.<br />

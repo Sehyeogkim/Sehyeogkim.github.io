@@ -45,7 +45,7 @@ data를 정돈하는 회사가 따로 있을 정도이다.<br />
 model 이 직접, labeling을 진행하는<br />
 self-supervised Learning<br />
 에 대해서 알아보자.<br />
-<img alt="Self-Supervised Learning" src="./images/img-001.png" /><br />
+<img width="860" alt="Self-Supervised Learning" src="./images/img-001.png" /><br />
 Process of Self-supervised Learning<br />
 self-supervised Learning에서는 두가지 Task 과정이 순서대로 진행된다.<br />
 1. Pretext task.<br />
@@ -67,25 +67,25 @@ a) Context Prediction<br />
 가지고 있는 고양이 사진에서 9개의 조각을 임의로 빼낸후,<br />
 각 조각이 어디에 들어가야할지(번호)를 정확히 예측하도록<br />
 모델을 학습시킨다.<br />
-<img alt="Self-Supervised Learning" src="./images/img-002.png" /><br />
+<img width="550" alt="Self-Supervised Learning" src="./images/img-002.png" /><br />
 b) Jigsaw puzzle<br />
 [학습과정]<br />
 이번에는 조각들을 무작위로 섞은 후에,<br />
 원래 이미지의 조각으로 맞추도록<br />
 모델을 학습시킨다.<br />
-<img alt="Self-Supervised Learning" src="./images/img-003.png" /><br />
+<img width="720" alt="Self-Supervised Learning" src="./images/img-003.png" /><br />
 c) Image colorization<br />
 [학습과정]<br />
 기존 사진에서 색을 제거한 후에, 따로 저장한다.<br />
 이후, CAE를 통해서 색을 예측한 사진을 만들고,<br />
 기존 저장된 진짜 색과 비교하여 CAE를 학습시킨다.<br />
-<img alt="Self-Supervised Learning" src="./images/img-004.png" /><br />
+<img width="720" alt="Self-Supervised Learning" src="./images/img-004.png" /><br />
 d) super-resolution<br />
 [학습과정]<br />
 기존 사진의 크기를 강제로 축소시킨다.<br />
 이후, generator로 크기를 키우도록하고, 실제 사진과 비교한다.<br />
 (GAN으로 학습가능)<br />
-<img alt="Self-Supervised Learning" src="./images/img-005.png" /><br />
+<img width="720" alt="Self-Supervised Learning" src="./images/img-005.png" /><br />
 e) Image-Impainting<br />
 [학습과정]<br />
 실제 사진의 부분을 일부러 제거해주고,<br />
@@ -93,7 +93,7 @@ generator보고 제거한 부분을 예측해서 생성하도록 학습시킨다
 이후, 제거하기 전 실제 사진과 generator가 만든 사진을<br />
 discriminator가 구분하도록 학습시킨다.<br />
 (GAN)<br />
-<img alt="Self-Supervised Learning" src="./images/img-006.png" /><br />
+<img width="860" alt="Self-Supervised Learning" src="./images/img-006.png" /><br />
 이제.<br />
 이렇게<br />
 pretext task<br />
@@ -102,7 +102,7 @@ pretext task<br />
 Downstream task<br />
 )<br />
 로 transfer 시킨다.<br />
-<img alt="Self-Supervised Learning" src="./images/img-007.png" /><br />
+<img width="470" alt="Self-Supervised Learning" src="./images/img-007.png" /><br />
 결국, unlabeled dataset -&gt; pretextask에서<br />
 feature extacting을 하는 모델로 학습하였고,<br />
 이를 그대로 tranfer learning하여<br />
@@ -117,10 +117,10 @@ Large Language Model(LLM)<br />
 unlabeled data이다.<br />
 따라서, 우리는 수 많은 public source들에서<br />
 문장들을 수집한다.<br />
-<img alt="Self-Supervised Learning" src="./images/img-008.png" /><br />
+<img width="470" alt="Self-Supervised Learning" src="./images/img-008.png" /><br />
 이후, 임의로 user 가 변형, 조작을 진행시켜 주어,<br />
 pre-text task로 모델을 학습시킨다.<br />
-<img alt="Self-Supervised Learning" src="./images/img-009.png" /><br />
+<img width="780" alt="Self-Supervised Learning" src="./images/img-009.png" /><br />
 만들어진 최종 모델을<br />
 donwstream task<br />
 를 위한 모델로 transfer 시킨다.<br />

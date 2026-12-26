@@ -44,7 +44,7 @@ media_subpath: /blog/robotics/vla/smolvla-training/
 
 [lerobot/svla_so101_pickplace · Datasets at Hugging Face](https://huggingface.co/datasets/lerobot/svla_so101_pickplace)
 
-![](images/img-001.png)
+![](images/img-001.png){: w="860" }
 
 들어가보면, 로봇 공부를 위한 수많은 데이터들이 존재한다. 그리고 핵심은 이제 데이터가 굉장히 잘 정돈이 되어있는 상황이다.
 
@@ -365,7 +365,7 @@ freeze W 변함?  False
 
 ```
 
-![](images/img-002.png)
+![](images/img-002.png){: w="860" }
 
 loss 가 0.87 → 0.04 로 떨어진다. (근데 이건 똑똑해진게 아니라 **외운거다;;**)
 

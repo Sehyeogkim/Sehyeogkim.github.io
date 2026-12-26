@@ -71,7 +71,7 @@
 <a href="https://developers.openai.com/codex/skills/">Agent Skills</a><br />
 공식문서를 살펴보면, skill dir이 이런식으로 구성이 되어 있다. <br />
 skill을 위한 데이터와 설명 파일 (.md)가 들어있다.<br />
-<img alt="🎐 Agentic AI - skills" src="./images/img-001.png" /></p>
+<img width="860" alt="🎐 Agentic AI - skills" src="./images/img-001.png" /></p>
 <p><code>SKILL.md</code>파일이 가장 중요하다. 이 <span color="red" underline="true"><strong>스킬의 이름, 용도, process</strong></span>를 자연어로 정확히 적어주어야 실수하지 않고 LLM이 사용할 수 있다.</p>
 <pre><code class="language-python">---
 name: check-openai-latest-model
@@ -116,15 +116,15 @@ See [references/official_sources.md](references/official_sources.md).
   short_description: &quot;Verify newest OpenAI model via official web sources&quot;
   default_prompt: &quot;Use web browser steps to verify the latest OpenAI model from official OpenAI pages and report with source links and dates.&quot;
 </code></pre>
-<p><img alt="🎐 Agentic AI - skills" src="./images/img-002.png" /></p>
+<p><img width="720" alt="🎐 Agentic AI - skills" src="./images/img-002.png" /></p>
 <p>실제 CODEX 코드 내부를 살펴보면,<br />
 Dir: <code>skills</code> → <code>check-openai-latest-model</code> 이 존재하고, 내부에 <code>SKILL.md</code>가 존재한다.</p>
 <hr />
 <p>(DEMO작업으로는 CODEX UI를 사용하도록 하겠습니다. 이후에 CLI, UI, IDE(cursor) …. 등등 다양한 플랫폼 설명예정, 일단은 skill이 어떤 것인지 간단하게 보여주는 용도로만)</p>
 <p>Codex UI에 들어가서 (2026.02기준 mac os만 지원) <code>/ch</code> 을 기입하면 이렇게 생성된 skill이 뜨게 된다.<br />
-<img alt="🎐 Agentic AI - skills" src="./images/img-003.png" /></p>
+<img width="720" alt="🎐 Agentic AI - skills" src="./images/img-003.png" /></p>
 <p>이제 실행을 해보자.<br />
-<img alt="🎐 Agentic AI - skills" src="./images/img-004.png" /></p>
+<img width="740" alt="🎐 Agentic AI - skills" src="./images/img-004.png" /></p>
 <p><a href="http://SKILL.md">SKILL.md</a> 파일에 적힌대로, OPENAI 공식문서만 참고해서 정보를 전달하는 것을 알 수 있다.</p>
 <h3>Skills Recognition</h3>
 <hr />
@@ -140,16 +140,16 @@ Dir: <code>skills</code> → <code>check-openai-latest-model</code> 이 존재�
 </ol>
 </blockquote>
 <p>그 설정도 <span color="blue"><strong>CODEX</strong></span>, <span color="orange"><strong>CLAUDE</strong></span> 모두 따로 옵션으로 유저가 설정 할 수 있다.<br />
-<img alt="🎐 Agentic AI - skills" src="./images/img-006.png" /><br />
+<img width="860" alt="🎐 Agentic AI - skills" src="./images/img-006.png" /><br />
 <code>openai.yaml</code> 파일에서, <code>allow_implicit_invocation</code> 을 on/off로 설정할 수 가 있다.</p>
 <h3>Context window</h3>
 <hr />
 <p>이제 모든 토큰 (돈)과 연결되는 context window 관점에서 살펴보자.<br />
 좌측의 경우 skilll.md파일 내용 자체가들어가고, 우측은 현재 가지고 있는 접근가능한 skill들의 이름과 간단한 사용목적만 들어간다.<br />
-<img alt="🎐 Agentic AI - skills" src="./images/img-007.png" /><br />
+<img width="860" alt="🎐 Agentic AI - skills" src="./images/img-007.png" /><br />
 (우측의 경우 LLM이 판단해서 스킬을 사용하면, 문제를 해결할 수 있을 경우만 사용, 대부분 계발자들은 직접 스킬을 알려주는게 가장 효율적이라고 함)</p>
 <p>최종적으로 skills의 구조를 정리된 구조로 나타낸 figure이다.<br />
-<img alt="🎐 Agentic AI - skills" src="./images/img-008.png" /></p>
+<img width="720" alt="🎐 Agentic AI - skills" src="./images/img-008.png" /></p>
 <h3>Priorities of the skills</h3>
 <hr />
 <p>여기서 <a href="http://skills.md">skills.md</a> 파일이 작업을 하다보면 굉장히 다양한 곳에 여러개가 존재할 것이다.<br />
@@ -157,16 +157,16 @@ Dir: <code>skills</code> → <code>check-openai-latest-model</code> 이 존재�
 - <em>Application 설치 장소</em><br />
 - <em>Project 공간</em></p>
 <h3>1. Application 설치 장소 (e.g) ./jeff/.codex</h3>
-<p><img alt="🎐 Agentic AI - skills" src="./images/img-009.png" /></p>
+<p><img width="590" alt="🎐 Agentic AI - skills" src="./images/img-009.png" /></p>
 <p>codex를 저는 user directory에 설치를 하였고, 그 내부에 skills라는 폴더가 있다.<br />
 안에 보게 되면 굉장히 다양한 Skills들이 이미 만들어져 있는 상황이다. UI로 같은 codex system을 확인하면, 해당 skill들이 사용할 수 있도록 리스트화 되어 있는 것을 확인 할 수 있다.<br />
-<img alt="🎐 Agentic AI - skills" src="./images/img-010.png" /></p>
+<img width="720" alt="🎐 Agentic AI - skills" src="./images/img-010.png" /></p>
 <p>(이 codex의 skills는 어떻게 보면 공공장소 라고 생각하면 된다. 여기에 skills를 만들어 놓으면, 누구나 어디에 있던지 간에 skill을 폴더에서 꺼내서 쓸 수 있다)</p>
 <h3>2. Project dir</h3>
 <p>내가 진행하고 있는 프로젝트에 따라서 여러 project 폴더가 존재한다. 그리고 그 프로젝트에서 codex를 열게 되면, 해당 프로젝트를 기준으로 항상 작업을 하게 된다.</p>
 <blockquote>
 <p>IDE or CLI 에서 open한 project위치를 기준으로 SKILL.md, <a href="http://AGENTS.md">AGENTS.md</a>(추후에 설명) 들을 main으로 prompt(context window)에 추가한다는 것.<br />
-<img alt="🎐 Agentic AI - skills" src="./images/img-011.png" /></p>
+<img width="560" alt="🎐 Agentic AI - skills" src="./images/img-011.png" /></p>
 </blockquote>
 <p>tistory의 블로그 내용을 github -pages로 전부 옮기는 프로젝트를 진행하고자. proejct내부에 스킬들을 생성한 것을 확인 할 수 있다.<br />
 (즉 현재 프로젝트에서는 global skill + current dir skill 둘다 사용가능하다는 것)</p>

@@ -39,13 +39,13 @@ media_subpath: /blog/robotics/vla/groot-n1-7-code-scratch-part1/
 
 ([nvidia/GR00T-N1.7-3B](https://huggingface.co/nvidia/GR00T-N1.7-3B), 논문: [GR00T N1 White Paper (arXiv 2503.14734)](https://arxiv.org/abs/2503.14734))
 
-![](images/img-001.png)
+![](images/img-001.png){: w="860" }
 
 <div class="notion-gap" style="--gap: 3"></div>
 
 내부 구조를 간략하게 보면, 사실 우리가 지금까지 다루었던 SmolVLA, π0 이랑 거의 유사한 구조의 아키텍쳐를 지닌다. 다른 점은 그냥 VLM을 한번에 통과시키고 나온 `hiddenstate`를 그대로 모든 DiT layer에 K,V로 넣어준다. 물론 `hiddenstate`는 Cross-attention 일 때만 K, V 로 쓰이고, self attention 에서는 쓰이지 않는다.
 
-![](images/img-002.png)
+![](images/img-002.png){: w="860" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 
@@ -86,7 +86,7 @@ media_subpath: /blog/robotics/vla/groot-n1-7-code-scratch-part1/
 
 <div class="notion-gap" style="--gap: 2"></div>
 
-![](images/img-003.png)
+![](images/img-003.png){: w="860" }
 
 그리고 더해서 위 사진처럼 벤치마크 별로 fine-tune 된 Check point 들이 존재한다. 그러니까, LIBERO, DROID, SimplerEnv 라는 ‘시험지(벤치마크)’가 이미 사람들 사이에서 consensus 로 정리가 되어있는 상황이다. 그래서 이제 우리는 저걸로 테스트를 해서 학습이 잘 되었는지 구조는 잘 짜졌는지를 바로 점검 할 수 있게 된다. (이후에 직접 SO-101 로봇을 구매해서 테스트도 할 예정이다)<br><br>
 
@@ -94,7 +94,7 @@ media_subpath: /blog/robotics/vla/groot-n1-7-code-scratch-part1/
 
 ---
 
-![](images/img-004.png)
+![](images/img-004.png){: w="860" }
 
 > - **N1 (2025.03)**: Eagle VLM + DiT action head + flow matching. "보고 이해하는 System 2 + 빠르게 움직이는 System 1" 구조가 여기서 시작됐다.
 > - **N1.5 (2025 중반)**: VLM 을 사전학습·fine-tuning 모두에서 **얼린다**. Eagle 2.5 로 grounding 을 개선했고, flow matching loss 에 **FLARE** loss 를 더해 사람 1인칭 영상에서도 배울 수 있게 했다.
@@ -122,7 +122,7 @@ media_subpath: /blog/robotics/vla/groot-n1-7-code-scratch-part1/
 
 ---
 
-![](images/img-005.png)
+![](images/img-005.png){: w="860" }
 
 > - Vision + text → VLM → Hidden state
 > - Action(noise) + State + (hidden state) → Attention → decoder → action
@@ -134,7 +134,7 @@ media_subpath: /blog/robotics/vla/groot-n1-7-code-scratch-part1/
 
 조금더 이해하기 쉽게 Schematic Block으로 살펴보면, 아래와 같다. (**`Version N1.7`**의 경우이다)
 
-![](images/img-006.png)
+![](images/img-006.png){: w="760" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 
@@ -372,7 +372,7 @@ We need tokenizer, processor, and VLM.
 
 이제 사진을 preprocessing해주는 함수를 정의하자. 여기서 train이냐 아니냐에 따라서 처리방식이 달라지게 된다. 쉽게말하면 사진을 잘랐다가, 확대시키는 작업을 진행해준다. 왜?? 로봇이 물체의 위치를 외우는 일이 발생하기 때문이다. 매번 살짝 다른 위치를 잘라서 보여주면, 픽셀 자리를 통째로 외울 수가 없다.(학습과정에서만 진행한다, 평가는 불필요)
 
-![](images/img-007.png)
+![](images/img-007.png){: w="860" }
 
 <div class="notion-gap" style="--gap: 2"></div>
 
@@ -538,7 +538,7 @@ class Groot_DiT(torch.nn.Module):
         return UtilsForVLA.sinusoidal_time_emb(t, self.dim)
 ```
 
-![](images/img-008.png)
+![](images/img-008.png){: w="590" }
 
 맨처음에 들어가는 요소들의 디멘션이 굉장히 많이 바뀌는게 결국에 Transformer attention 그것도 **Multi Head attention**을 하기 위해서이다.
 
@@ -642,7 +642,7 @@ class _DiTBlock(torch.nn.Module):
 
 이렇게 2가지이다. (time embedding 자체는 전에도 있었지만, 그걸 넣는 방식이 이전에는 없었던 새로운 친구이기 때문이다)
 
-![](images/img-009.png)
+![](images/img-009.png){: w="620" }
 
 <div class="notion-gap" style="--gap: 2"></div>
 
@@ -675,7 +675,7 @@ class _AdaLN(torch.nn.Module):
 
 위 코드를 보기 쉽게 블락으로 표현하면 다음과 같다.
 
-![](images/img-010.png)
+![](images/img-010.png){: w="860" }
 
 <div class="notion-gap" style="--gap: 4"></div>
 
@@ -861,7 +861,7 @@ self.cross_attn = torch.nn.MultiheadAttention(
 )
 ```
 
-![](images/img-011.png)
+![](images/img-011.png){: w="860" }
 
 <div class="notion-gap" style="--gap: 2"></div>
 

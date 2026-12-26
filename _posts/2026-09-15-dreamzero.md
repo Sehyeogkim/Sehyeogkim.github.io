@@ -51,7 +51,7 @@ math: true
 
 ---
 
-![](images/img-001.png)
+![](images/img-001.png){: w="700" }
 _논문 Figure 4 왼쪽: Training — Joint Video-Action Flow Matching_
 
 <div class="notion-gap" style="--gap: 2"></div>
@@ -85,7 +85,7 @@ _논문 Figure 4 왼쪽: Training — Joint Video-Action Flow Matching_
 
 ---
 
-![](images/img-004.png)
+![](images/img-004.png){: w="860" }
 _Joint Flow Matching 정리 그림_
 
 <div class="notion-gap" style="--gap: 1"></div>
@@ -102,7 +102,7 @@ _Joint Flow Matching 정리 그림_
 
 ---
 
-![](images/img-002.png)
+![](images/img-002.png){: w="750" }
 _논문 Figure 4 오른쪽: Inference — closed-loop 실행과 KV cache 교체_
 
 입력: **c = past real frames, language, proprioception** → Past frames는 VAE encoder를 거쳐 clean video latent/context가 되고, language/state도 encoder를 거쳐 conditioning이 된다. 여기서, 생성해야 할 것은 두 가지: **`noisy future-video latent`**와 **`noisy future-action latent`**.
@@ -113,7 +113,7 @@ _논문 Figure 4 오른쪽: Inference — closed-loop 실행과 KV cache 교체_
 
 <div class="notion-gap" style="--gap: 3"></div>
 
-![](images/img-004.png)
+![](images/img-004.png){: w="860" }
 _Joint Flow Matching 정리 그림_
 
 <div class="notion-gap" style="--gap: 1"></div>
@@ -185,7 +185,7 @@ $$
 
 ---
 
-![](images/img-003.png)
+![](images/img-003.png){: w="860" }
 _논문 Figure 14: (a) 학습 때 attention mask, (b) 추론 때 attention mask. row = Query, column = Key/Value_
 
 <div class="notion-gap" style="--gap: 1"></div>

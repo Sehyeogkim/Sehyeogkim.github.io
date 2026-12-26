@@ -70,7 +70,7 @@ export MUJOCO_GL=egl PYOPENGL_PLATFORM=egl      # 모니터 없는 서버에서 
 
 장면 하나 띄워서 찍어본 카메라 2 대. 왼쪽이 3인칭 (agentview), 오른쪽이 손목 카메라 (eye-in-hand). 둘 다 256 x 256.
 
-![](images/img-001.png)
+![](images/img-001.png){: w="620" }
 
 <div class="notion-gap" style="--gap: 2"></div>
 
@@ -142,13 +142,13 @@ RunPod A40 (\$0.59/h) 한 장, setup 5 분 + eval 약 38 분 (episode 당 약 23
 
 먼저 task 0 만 3 episode 로 환경 확인 (try). 3 / 3 성공. 그릇을 집어서 → 접시 위로 옮겨서 → 내려놓는다.
 
-![](images/img-002.png)
+![](images/img-002.png){: w="770" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 
 그리고 본 eval. LIBERO-Spatial 10 task x 10 episode = 100 번. SmolVLA 도 똑같은 조건 (lerobot-eval, 20 Hz, EGL, 같은 init state) 으로 돌린 결과랑 나란히 놓았다.
 
-![](images/img-003.png)
+![](images/img-003.png){: w="860" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 
@@ -176,7 +176,7 @@ RunPod A40 (\$0.59/h) 한 장, setup 5 분 + eval 약 38 분 (episode 당 약 23
 
 그릇이 작은 ramekin 위에 얹혀 있어서 집기 까다로운 task. GR00T 는 위에서 내려와 그릇만 집어 올리고, 접시까지 옮겨서 내려놓는다.
 
-![](images/img-004.png)
+![](images/img-004.png){: w="700" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 
@@ -184,7 +184,7 @@ RunPod A40 (\$0.59/h) 한 장, setup 5 분 + eval 약 38 분 (episode 당 약 23
 
 그릇이 나무 캐비닛 **위** 에 있는 task. 팔이 캐비닛 쪽으로 가서 손을 뻗지만 그릇을 못 잡고 280 step (최대) 이 끝난다. GR00T 가 제일 낮았던 task (8 / 10).
 
-![](images/img-005.png)
+![](images/img-005.png){: w="770" }
 
 <div class="notion-gap" style="--gap: 3"></div>
 

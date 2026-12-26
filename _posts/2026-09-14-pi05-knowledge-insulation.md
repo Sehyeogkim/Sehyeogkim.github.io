@@ -25,9 +25,9 @@ math: true
 
 "*How can we augment VLMs to get VLAs with continuous action outputs in a way that they maximally inherit all of the capabilities that come with web-scale pretraining?*"
 
-![](images/img-001.png)
+![](images/img-001.png){: w="860" }
 
-![](images/img-002.png)
+![](images/img-002.png){: w="860" }
 
 언어능력 + 시각능력 + Motion 능력으로 이렇게 우리가 계속해서 인간이 AI에게 팔다리를 붙여주고 있는데 모션 능력을 붙히면서 학습하면서 발생하는 현상이 언어능력을 잃고, 시각능력을 잃는게 보인다는 것이다. 즉, 모션능력을 학습하면서 기존의 능력을 유지할 수 없을까??
 
@@ -39,7 +39,7 @@ math: true
 
 **Q. pretraining에서는 그냥 학습하고, post training에서는 가중치를 그대로 둔다(freeze)는 건가??**
 
-![](images/img-003.png)
+![](images/img-003.png){: w="630" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 
@@ -54,7 +54,7 @@ A. 둘 다 아니다.
 
 → 나만의 언어: "보는 건 되는데(forward), 탓하는 건 안 된다(backward)."
 
-![](images/img-004.png)
+![](images/img-004.png){: w="860" }
 
 <div class="notion-gap" style="--gap: 2"></div>
 
@@ -64,7 +64,7 @@ A. 둘 다 아니다.
 
 > **핵심:** Action Expert는 forward에서 VLM 정보를 참고하지만, Flow Matching gradient는 VLM backbone으로 넘어가지 않는다. VLM backbone은 Text·FAST loss로, Action Expert는 Flow Matching loss로 각각 학습된다.
 
-![](images/img-005.png)
+![](images/img-005.png){: w="860" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 

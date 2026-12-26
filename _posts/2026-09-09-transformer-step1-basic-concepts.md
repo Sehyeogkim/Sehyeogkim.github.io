@@ -17,7 +17,7 @@ math: true
 
 ---
 
-![Attention Is All You Need Figure 1](images/img-001.png)
+![Attention Is All You Need Figure 1](images/img-001.png){: w="520" }
 
 위 사진은 `“attention is all u need”`라는 유명한 논문의 Figure1 이고, cross - attention 그리고 encoder - decoder transform 이다. 즉 지난시간에 nano-GPT에 대해서 코드를 직접 실습을 진행하였던, decoder only transformer이와 다른 구조이다. 그렇다면 딱 봐도 다른 트랜스포머가 있다는 말인데, 다른 트랜스포머는 무엇일까? 그리고 decoder의 반대인 encoder부는 무엇일까?? 하나하나 질문들을 가지고 살펴보자.
 
@@ -248,7 +248,7 @@ Assistant: 중력은 질량을 가진
 
 ### 전체 햇갈리는 포인트들 overview
 
-![Transformer 전체 overview](images/img-005.png)
+![Transformer 전체 overview](images/img-005.png){: w="670" }
 
 <div class="notion-gap" style="--gap: 3"></div>
 
@@ -271,7 +271,7 @@ Assistant: 중력은 질량을 가진
 - **원문:** [Attention Is All You Need](https://arxiv.org/abs/1706.03762)
 - 입력 문장을 Encoder가 읽고, Decoder가 출력 토큰을 한 개씩 생성한다.
 
-![Transformer Architecture](images/img-006.png)
+![Transformer Architecture](images/img-006.png){: w="520" }
 
 <div class="notion-gap" style="--gap: 2"></div>
 
@@ -285,7 +285,7 @@ Decoder는 `Masked Multi-Head Self-Attention → Add & Norm → Cross-Attention 
 - **FFN:** Attention을 거친 각 토큰 벡터를 독립적으로 `확장 → 비선형 활성화 → 축소`하는 작은 신경망이다.
 - Attention은 토큰 사이의 정보를 섞고, FFN은 각 토큰의 정보를 비선형적으로 가공한다.
 
-![Encoder Block과 Decoder Block](images/img-007.png)
+![Encoder Block과 Decoder Block](images/img-007.png){: w="730" }
 
 정확히 짚고 넘어가야하는게 Encoder Block, Decoder Block 6개라고 한다. 여기서, Encoder Block 6개는 직렬로 통과하고 나온 결과가 이제 Decoder block 각각에 있는 Cross Attention (MHA) 내부에 K, V 에 들어가게 된다. 이 부분은 Cross Attention 의 개념을 지난시간에 이해했다면, 바로 잡을 수 있다.
 
@@ -321,7 +321,7 @@ wei = F.softmax(wei, dim=-1)
 out = wei @ v
 ```
 
-![Scaled Dot-Product Attention](images/img-008.png)
+![Scaled Dot-Product Attention](images/img-008.png){: w="240" }
 
 Decoder의 Masked Self-Attention에서는 Softmax 전에 미래 토큰 위치를 `-inf`로 가려, 현재 위치가 미래 토큰을 볼 수 없게 한다. Cross-Attention에서는 `Q`가 Decoder에서 오고, `K,V`가 Encoder 최종 출력에서 온다.
 
@@ -337,7 +337,7 @@ $$
 
 즉, 512차원 입력을 각 Head가 64차원 Q, K, V로 투영하고, 8개 Head의 64차원 출력을 이어 다시 512차원으로 만든다.
 
-![Multi-Head Attention](images/img-009.png)
+![Multi-Head Attention](images/img-009.png){: w="310" }
 
 ### 5.5 Positional Encoding
 
@@ -363,7 +363,7 @@ Sinusoidal encoding은 차원마다 서로 다른 파장의 sin/cos 패턴을 �
 > <br>→ 토큰이 하나씩 생성되면 쌓고 쌓아서 Decoder → Q로 전환
 > <br>→ Cross attention 으로 다음 토큰 예측.
 
-![Encoder-Decoder 전체 process](images/img-010.png)
+![Encoder-Decoder 전체 process](images/img-010.png){: w="740" }
 
 <div class="notion-gap" style="--gap: 3"></div>
 
@@ -404,7 +404,7 @@ BERT의 ‘학습 방법’ 핵심 아이디어는 다음과 같다.
 
 <div class="notion-gap" style="--gap: 1"></div>
 
-![BERT Architecture](images/img-011.png)
+![BERT Architecture](images/img-011.png){: w="860" }
 
 > BERT = Transformer에서 Decoder를 떼어버리고, Encoder만 여러 층 쌓은 모델.
 
@@ -417,7 +417,7 @@ BERT의 ‘학습 방법’ 핵심 아이디어는 다음과 같다.
 
 ### 6.3 Input Representation
 
-![BERT Input Representation](images/img-012.png)
+![BERT Input Representation](images/img-012.png){: w="860" }
 
 입력 토큰 하나의 최종 embedding은 세 embedding의 합이다.
 Input Embedding = Token Embedding + Segment Embedding + Position Embedding
@@ -444,4 +444,4 @@ BERT는 GPT처럼 `다음 token`을 맞히는 방식으로 학습하지 않는�
 
 > 💡 **MLM = 가려진 단어 맞히기 / NSP = 두 문장이 실제로 이어지는지 맞히기**
 
-![BERT Pre-training: MLM과 NSP](images/img-013.png)
+![BERT Pre-training: MLM과 NSP](images/img-013.png){: w="860" }

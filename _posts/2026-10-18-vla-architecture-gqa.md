@@ -20,7 +20,7 @@ media_subpath: /blog/robotics/vla/vla-architecture-gqa/
 > 2. Suffix → `Expert(!!!!)` → Action chunk
 {: .prompt-info }
 
-![](images/img-001.png)
+![](images/img-001.png){: w="860" }
 
 <div class="notion-gap" style="--gap: 2"></div>
 
@@ -28,7 +28,7 @@ media_subpath: /blog/robotics/vla/vla-architecture-gqa/
 
 ---
 
-![](images/img-002.png)
+![](images/img-002.png){: w="720" }
 
 일단 `SmolVLA`의 핵심 구조는 위 그림처럼 총 12개의 transformer block이 연속적으로 있고, 연달아서 Self attention, Cross attention이 왔다 갔다 하는것이 특징이다. 그리고 그 block에 KV Cache가 각 레이어로 들어가는 것이 특징이다.
 
@@ -178,11 +178,11 @@ class SingleTransformerBlock(torch.nn.Module):
 
 [Attention Is All You Need](https://arxiv.org/html/1706.03762v7)
 
-![](images/img-003.png)
+![](images/img-003.png){: w="520" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 
-![](images/img-004.png)
+![](images/img-004.png){: w="310" }
 
 ## 3. Group Multi-head Self attention
 
@@ -190,7 +190,7 @@ class SingleTransformerBlock(torch.nn.Module):
 
 `Self attention` 은 짝수 layer 에서 쓰인다. 핵심은 **suffix 가 만든 K, V 를 prefix cache 뒤에 이어 붙여서**, action 토큰이 관측 (prefix 413) 과 다른 action (suffix 16) 을 한 번에 본다는 것. `Attention` 과정을 한눈에 보여주는 <u><strong>figure</strong></u>는 아래와 같다. 
 
-![](images/img-005.png)
+![](images/img-005.png){: w="700" }
 
 이를 이제 코드로 구현해보자.
 
@@ -320,7 +320,7 @@ return self.W_o(out)                                       # [B, 16, 384]
 
 `Cross attention` 은 홀수 layer 에서 쓰인다. self 와 다른 점은 **suffix 는 q 만 만들고, K, V 는 prefix cache 만** 쓴다는 것. 즉 action 토큰이 이 layer 에서는 관측 (prefix 413) 만 보고, 다른 action 은 보지 않는다. 
 
-![](images/img-010.png)
+![](images/img-010.png){: w="680" }
 
 ### 4-1. Linear 크기 정하기 (`__init__`)
 

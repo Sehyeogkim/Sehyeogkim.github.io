@@ -50,7 +50,7 @@ math: true
 
 ---
 
-![ViT 구조](images/img-001.png)
+![ViT 구조](images/img-001.png){: w="760" }
 
 비전 트랜스포머의 목적 자체는 간단하다 사진을 트랜스포머가 ‘인지’하는 용도이다. 가장 기본적인 구조는 위 논문 구조이고 다음과 같다. 참고로 그림 맨 앞의 `0*`, 캡션의 *"extra learnable classification token"*.
 
@@ -103,7 +103,7 @@ MLP(Multi Layer Perceptron) = FFN (같은 것)
 
 ---
 
-![ViT 최종 출력](images/img-002.png)
+![ViT 최종 출력](images/img-002.png){: w="860" }
 
 학습할때 \[CLS\] 라는 Extra Learning token에 대해서 봤을 것이다. 여기서, 이 토큰은 196개의 이미지 토큰과 함께 학습에 들어가 총 197개의 백터로 임베딩이 된다. 학습이 끝나고 트렌스포머를 나와도 197개의 토큰이며, 여기서 CLS는 이미지의 의미들에 의해 채워지게 된다. 따라서 최종 결과의 맨앞 CLS는 “이미지가 어떤 이미지인지 분류문제에 사용되며” 나머지 196개 는 “다음 토큰의 값으로 사용되는 것이다” 꽤 재미있다. 그러니까 학습이 되면서 비어있던 CLS가 채워지는 거다. 어떻게 이런 구조를 생각햇을까. 분류와 토큰예측을 둘다 할 수 있는.
 
@@ -135,7 +135,7 @@ CLS          [1, 768]
 
 핵심: 플래밍고의 핵심은 이미지와 텍스트를 하나의 cross attention으로 맥락을 파악해 다음 토큰을 예측한다는 점이다.
 
-![Flamingo 전체 구조](images/img-003.png)
+![Flamingo 전체 구조](images/img-003.png){: w="860" }
 
 전체 구조는 위와 같다. 여기서, 우리의 목적은
 
@@ -172,7 +172,7 @@ CLS          [1, 768]
 
 ---
 
-![Gated cross-attention block](images/img-005.png)
+![Gated cross-attention block](images/img-005.png){: w="860" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 

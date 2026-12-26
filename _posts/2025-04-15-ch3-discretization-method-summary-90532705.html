@@ -42,12 +42,12 @@ domain of interest 내부의<br />
 물리법칙이 반영된 방정식 : 열 미분 방정식<br />
 domain of interest: x = (A,B) 점 AB사이<br />
 원하는 솔루션 :Temperature Distribution<br />
-<img alt="Ch3 Discretization method - summary" src="./images/img-001.jpg" /><br />
+<img width="390" alt="Ch3 Discretization method - summary" src="./images/img-001.jpg" /><br />
 4가지 순서로 위 문제를 푼다.<br />
 (computational analysis의 경우)<br />
 1. Discretize the domain that we wanna solve.<br />
-<img alt="Ch3 Discretization method - summary" src="./images/img-001.jpg" /><br />
-<img alt="Ch3 Discretization method - summary" src="./images/img-002.png" /><br />
+<img width="390" alt="Ch3 Discretization method - summary" src="./images/img-001.jpg" /><br />
+<img width="720" alt="Ch3 Discretization method - summary" src="./images/img-002.png" /><br />
 수많은 cv으로 관심영역을 이분화 시킨다.<br />
 2. Integral the differential eq in each Control volume.<br />
 (컴퓨터가 풀기위해서는)<br />
@@ -59,25 +59,25 @@ Method of Weight Residual<br />
 위 방식은<br />
 풀어야 할 미분방정식에 weight function을 곱하고,<br />
 전체 영역으로 적분 = 0 즉, weak form 식을 세운다.<br />
-<img alt="Ch3 Discretization method - summary" src="./images/img-003.png" /><br />
+<img width="450" alt="Ch3 Discretization method - summary" src="./images/img-003.png" /><br />
 Method of Weight Residual<br />
 그리고 weight function은 우리가 이산화한<br />
 각 control volume마다 다르게 설정이 가능하므로,<br />
-<img alt="Ch3 Discretization method - summary" src="./images/img-004.jpg" /><br />
+<img width="540" alt="Ch3 Discretization method - summary" src="./images/img-004.jpg" /><br />
 Control volume of Node P 의 Weight function<br />
 노드 P의 control volume에 대해서 다음과 같이 식을 전환할 수 있다.<br />
-<img alt="Ch3 Discretization method - summary" src="./images/img-005.jpg" /><br />
+<img width="470" alt="Ch3 Discretization method - summary" src="./images/img-005.jpg" /><br />
 3. Choose Piecewise profile<br />
 위 식의 적분을 계산하면, 아직도 미분항 dT/dx를 of x = e, and x = w에서 구해야한다.<br />
 -&gt; which means we need to select piece wise profile for the T(x)<br />
-<img alt="Ch3 Discretization method - summary" src="./images/img-006.png" /><br />
+<img width="400" alt="Ch3 Discretization method - summary" src="./images/img-006.png" /><br />
 profile설정방법은 가장 간단한 함수부터 시작(유저 마음대로 설정가능)<br />
 (x=e,w에서 우리가 원하는 계산값을 얻을 수 있는 선 안에서)<br />
 이제 미분항을 위 Profile로 계산하고 대입하면,<br />
-<img alt="Ch3 Discretization method - summary" src="./images/img-007.png" /><br />
+<img width="230" alt="Ch3 Discretization method - summary" src="./images/img-007.png" /><br />
 general form of the algebraic Eq.<br />
 점 P일때를 기준으로 세운 위식을 이제 우리가 이산화한 모든 CV에 대해서 계산하면<br />
-<img alt="Ch3 Discretization method - summary" src="./images/img-008.png" /><br />
+<img width="420" alt="Ch3 Discretization method - summary" src="./images/img-008.png" /><br />
 we make 6 control volume for the problme we trynna solve.<br />
 4. Check 4 Basic rules.<br />
 1. consistenct at the control surface.<br />
@@ -86,4 +86,4 @@ we make 6 control volume for the problme we trynna solve.<br />
 4. Sum of the neighbor coefficients.<br />
 위 4가지를 모두 만족하는 algebraic eq이라면,<br />
 이제 physically realstic하게 전환시켰다고 할 수 있다.<br />
-<img alt="Ch3 Discretization method - summary" src="./images/img-009.png" /></p>{% endraw %}
+<img width="190" alt="Ch3 Discretization method - summary" src="./images/img-009.png" /></p>{% endraw %}

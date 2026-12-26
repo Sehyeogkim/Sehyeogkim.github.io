@@ -35,7 +35,7 @@ latent space로 dimension을 축소시킨후,<br />
 Decoder에서<br />
 다시 원래 inputdata와 최대한 비슷하게<br />
 복구시키는 작업도 진행해준다.<br />
-<img alt="Convolutional AutoEncoder(CAE)" src="./images/img-001.png" /><br />
+<img width="860" alt="Convolutional AutoEncoder(CAE)" src="./images/img-001.png" /><br />
 Scheme of Autoencoder<br />
 이렇게 되면 장점이 뭐냐하면,<br />
 Decoder<br />
@@ -49,7 +49,7 @@ ANN구조<br />
 Convolutional Neural Network<br />
 를 가진<br />
 Autoencoder를 분석해보자.<br />
-<img alt="Convolutional AutoEncoder(CAE)" src="./images/img-002.jpg" /><br />
+<img width="720" alt="Convolutional AutoEncoder(CAE)" src="./images/img-002.jpg" /><br />
 Autoencoder와 구조는 똑같고,<br />
 목적도 똑같다.<br />
 encoder에서 특징을 추출한후,<br />
@@ -58,7 +58,7 @@ decoder에서 원래 데이터로 복원시키는<br />
 여기서 Encoder의<br />
 Convolutional layer Process(사진축소 과정)은<br />
 CNN에서와 동일한 규칙으로 적용된다.<br />
-<img alt="Convolutional AutoEncoder(CAE)" src="./images/img-003.png" /><br />
+<img width="720" alt="Convolutional AutoEncoder(CAE)" src="./images/img-003.png" /><br />
 Kernel size = 3<em>3이고, strides = 1</em>1<br />
 인 공통적인 상황에서<br />
 (padding = valid<br />
@@ -74,19 +74,19 @@ padding이 한곂 추가)<br />
 여기서 기존,<br />
 CNN에는 없는 과정이 바로,<br />
 Decoder부분이다.<br />
-<img alt="Convolutional AutoEncoder(CAE)" src="./images/img-004.png" /><br />
+<img width="650" alt="Convolutional AutoEncoder(CAE)" src="./images/img-004.png" /><br />
 decoding part<br />
 이 부분에서, latent space의 작은 사이즈에서<br />
 오히려 크기를 키워주어야 한다.<br />
 아주 친절하게 tensorflow에 해당 함수가 존재하고,<br />
-<img alt="Convolutional AutoEncoder(CAE)" src="./images/img-005.png" /><br />
+<img width="410" alt="Convolutional AutoEncoder(CAE)" src="./images/img-005.png" /><br />
 library<br />
 사용하는 방법도 기존 encoder와 동일하다.<br />
 다음 그림처럼<br />
 (2<em>2) -&gt; (4</em>4)<br />
 로<br />
 크기를 키우는 상황에서.<br />
-<img alt="Convolutional AutoEncoder(CAE)" src="./images/img-006.png" /><br />
+<img width="630" alt="Convolutional AutoEncoder(CAE)" src="./images/img-006.png" /><br />
 반대로 [4<em>4] -&gt; [2</em>2] 로 전환시키는 encoder에서의<br />
 문법을 그대로 사용하면 된다.<br />
 즉, [4<em>4] 를 2</em>2로 축소시키기 위해서는<br />
@@ -99,7 +99,7 @@ when, strides = 1</em>1<br />
 Q<br />
 (3<em>3) 커널 사이즈, (2</em>2) stride, padding = 'same'<br />
 인 상황에서 (3<em>3) -&gt; ? 어떤 사이즈로 변화할 까?<br />
-<img alt="Convolutional AutoEncoder(CAE)" src="./images/img-007.png" /><br />
+<img width="660" alt="Convolutional AutoEncoder(CAE)" src="./images/img-007.png" /><br />
 역으로 생각해보자.<br />
 Encoder에서<br />
 stride (2</em>2), padding = 'same', kernelsize (3<em>3)으로<br />
@@ -108,10 +108,10 @@ stride (2</em>2), padding = 'same', kernelsize (3<em>3)으로<br />
 이어야 한다.<br />
 padding = 'same' -&gt; 1 layer 추가 (7</em>7)됨<br />
 거기서, stride = 2*2 이므로<br />
-<img alt="Convolutional AutoEncoder(CAE)" src="./images/img-008.png" /><br />
+<img width="600" alt="Convolutional AutoEncoder(CAE)" src="./images/img-008.png" /><br />
 이런 식으로 tensfor flow를 활용하여 모델을 구조화 하고,<br />
 l<br />
 oss function은 최종적으로 reconstructed 된 이미지와<br />
 기존의 input이미지의 차이를 가지고 계산한다.<br />
-<img alt="Convolutional AutoEncoder(CAE)" src="./images/img-009.png" /><br />
+<img width="700" alt="Convolutional AutoEncoder(CAE)" src="./images/img-009.png" /><br />
 reconstructed image from CAE</p>{% endraw %}

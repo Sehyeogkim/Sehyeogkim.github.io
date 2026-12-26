@@ -37,32 +37,32 @@ approximated Solution이다.<br />
 upwind shceme이 4basic rule은 잘 만족하지만,<br />
 exact solution과 비슷한지도 체크 해보기 위해서,<br />
 우리가 지난시간에 discretize -&gt; integral로 진해하였던<br />
-<img alt="Ch5 Convection and Diffusion - part2 (exact solution vs upwind scheme)" src="./images/img-001.png" /><br />
+<img width="380" alt="Ch5 Convection and Diffusion - part2 (exact solution vs upwind scheme)" src="./images/img-001.png" /><br />
 1D Steady convection diffusion Eq.<br />
 의 exact solution을 analytically 구해보자.<br />
 간단하게 적분을 먼저 두번 진행해주자.<br />
-<img alt="Ch5 Convection and Diffusion - part2 (exact solution vs upwind scheme)" src="./images/img-002.png" /><br />
+<img width="410" alt="Ch5 Convection and Diffusion - part2 (exact solution vs upwind scheme)" src="./images/img-002.png" /><br />
 여기서, boundary condition을 통해서 계수들을 구해주자.<br />
-<img alt="Ch5 Convection and Diffusion - part2 (exact solution vs upwind scheme)" src="./images/img-003.png" /><br />
+<img width="500" alt="Ch5 Convection and Diffusion - part2 (exact solution vs upwind scheme)" src="./images/img-003.png" /><br />
 간단한 Form으로 변환하기 위해서, 다음과 같이 연립해주면<br />
-<img alt="Ch5 Convection and Diffusion - part2 (exact solution vs upwind scheme)" src="./images/img-004.png" /><br />
-<img alt="Ch5 Convection and Diffusion - part2 (exact solution vs upwind scheme)" src="./images/img-005.png" /><br />
+<img width="290" alt="Ch5 Convection and Diffusion - part2 (exact solution vs upwind scheme)" src="./images/img-004.png" /><br />
+<img width="240" alt="Ch5 Convection and Diffusion - part2 (exact solution vs upwind scheme)" src="./images/img-005.png" /><br />
 Definition of Pecelt number.<br />
 4번 식을 잘 살펴보면 Pecelt number에 따라서 Function profile이 다르게 나타난다.<br />
-<img alt="Ch5 Convection and Diffusion - part2 (exact solution vs upwind scheme)" src="./images/img-006.png" /><br />
+<img width="630" alt="Ch5 Convection and Diffusion - part2 (exact solution vs upwind scheme)" src="./images/img-006.png" /><br />
 Pecelt numer -&gt; zero<br />
-<img alt="Ch5 Convection and Diffusion - part2 (exact solution vs upwind scheme)" src="./images/img-007.png" /><br />
+<img width="630" alt="Ch5 Convection and Diffusion - part2 (exact solution vs upwind scheme)" src="./images/img-007.png" /><br />
 Peclet number -&gt; + inf.<br />
-<img alt="Ch5 Convection and Diffusion - part2 (exact solution vs upwind scheme)" src="./images/img-008.png" /><br />
+<img width="600" alt="Ch5 Convection and Diffusion - part2 (exact solution vs upwind scheme)" src="./images/img-008.png" /><br />
 Peclet number -&gt; - inf<br />
 여기서 Pecelet number 에 따라 4번식을 그래프로 표현하면 다음과 같다<br />
-<img alt="Ch5 Convection and Diffusion - part2 (exact solution vs upwind scheme)" src="./images/img-009.png" /><br />
+<img width="470" alt="Ch5 Convection and Diffusion - part2 (exact solution vs upwind scheme)" src="./images/img-009.png" /><br />
 자세히 살펴보면,<br />
 p = 0 -&gt; central difference shceme<br />
 p = -inf, inf 에서가 upwind scheme.<br />
 위 그래프의 Exact solution의 물리적 의미를 이해하기 위해<br />
 Pecelt number를 살펴보면, 아주신기하게도 F,D의 비율이다.<br />
-<img alt="Ch5 Convection and Diffusion - part2 (exact solution vs upwind scheme)" src="./images/img-010.png" /><br />
+<img width="200" alt="Ch5 Convection and Diffusion - part2 (exact solution vs upwind scheme)" src="./images/img-010.png" /><br />
 Pe = Convection Strength / Diffusion conductance = F / D<br />
 즉 Pe 가 크다면 -&gt; 대류가 지배적이고,<br />
 작다면 -&gt; diffusion 이 지배적이다.<br />

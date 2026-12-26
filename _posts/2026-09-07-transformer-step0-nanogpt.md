@@ -28,7 +28,7 @@ math: true
 
 ---
 
-![Decoder-only Transformer 구조](images/img-001.png)
+![Decoder-only Transformer 구조](images/img-001.png){: w="530" }
 
 출처: [Google for Developers Blog - News about Web, Mobile, AI and Cloud](https://developers.googleblog.com/gemma-explained-overview-gemma-model-family-architectures/?utm_source=chatgpt.com)
 
@@ -40,7 +40,7 @@ math: true
 
 <div class="notion-gap" style="--gap: 1"></div>
 
-![Attention Is All You Need의 Transformer 구조](images/img-002.png)
+![Attention Is All You Need의 Transformer 구조](images/img-002.png){: w="520" }
 
 Reference: [Attention Is All You Need](https://arxiv.org/html/1706.03762v7)
 
@@ -354,7 +354,7 @@ $$
 
 <div class="notion-gap" style="--gap: 1"></div>
 
-![Decoder-only Transformer 구조](images/img-001.png)
+![Decoder-only Transformer 구조](images/img-001.png){: w="530" }
 
 <div class="notion-gap" style="--gap: 1"></div>
 
@@ -510,7 +510,7 @@ class Block(nn.Module):
 
 Block 하나가 구조 그림의 `N_X` 영역 한 층에 해당한다.
 
-![Decoder-only Transformer 구조](images/img-001.png)
+![Decoder-only Transformer 구조](images/img-001.png){: w="530" }
 
 ```python
 n_layer = 4

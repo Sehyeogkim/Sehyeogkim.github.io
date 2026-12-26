@@ -18,7 +18,7 @@ media_subpath: /blog/robotics/vla/vla-modeling-training/
 
 지난번 VLM 에 이어서 이번에는 VLA (Vision Language Action) 모델을 직접 설계해보자. 목표는 SmolVLA / Pi0 스타일 (A 방식: layer 별 KV 공유) 의 VLA 를 PushT 데이터로 돌리는 것이다. 
 
-![](images/img-001.png)
+![](images/img-001.png){: w="860" }
 
 SmolVLA 는 HuggingFace 가 공개한 450M 짜리 작은 VLA 다. 이번 구조는 거의 이걸 보고 따라 만들었다.
 
@@ -80,7 +80,7 @@ utills.py          # sinusoidal time emb, make_att_2d_masks, beta time sampling
 
 데이터는 gym-pusht라는 아주 심플한 VLA 벤치마크용 데이터를 사용해보자. T자 모형을 정답(초록색)에다가 맞추는 게임이라고 생각하면 된다.
 
-![](images/img-003.png)
+![](images/img-003.png){: w="860" }
 
 <div class="notion-gap" style="--gap: 2"></div>
 
@@ -327,7 +327,7 @@ params = [p for g in optimizer.param_groups for p in g["params"]]               
 
 실제 학습에 쓴 scheduler 그대로 lr 만 뽑아서 그려보면 이렇다. (두 그룹이 10 배 차이라 y 축은 log)
 
-![](images/img-005.png)
+![](images/img-005.png){: w="860" }
 
 - 두 그룹이 **모양은 같고 높이만 10 배** 차이. scheduler 는 비율만 곱해주는 것.
 - `best.pt` 가 나온 4,000 step 에서 lr 은 아직 **7.0e-5** (최대값의 70%). 즉 lr 이 충분히 내려가기 전에 val 이 올라가기 시작했다 → 뒤에서 말할 "짧은 학습 + 이른 overfit" 이야기.
@@ -464,7 +464,7 @@ step 300 | loss 0.1082 | lr 0.00e+00 | 2.08 it/s
 
 ---
 
-![](images/img-006.png)
+![](images/img-006.png){: w="860" }
 
 | step | 1000 | 2000 | 3000 | 4000 | 5000 |
 |---|---|---|---|---|---|
@@ -620,7 +620,7 @@ for step in range(300):
 
 ---
 
-![](images/img-007.png)
+![](images/img-007.png){: w="600" }
 
 왼쪽부터 시작 / 중간 (150 step) / 끝 (300 step). 파란 원이 로봇 (pusher), 빨간 + 가 action 목표 위치, 초록이 목표 T, 회색이 밀어야 할 T 블록이다. 처음엔 멀리 떨어져 있던 블록을 목표 위치까지 끌고 와서 각도까지 거의 맞췄는데 (96% 겹침), 마지막 몇 픽셀 / 몇 도를 못 맞추고 300 step 이 끝난다. 실패의 대부분이 이런 "거의 다 왔는데" 패턴이다.
 
@@ -691,7 +691,7 @@ def sample_time_beta(batch_size: int, device: str) -> torch.Tensor:
 
 ---
 
-![](images/img-009.png)
+![](images/img-009.png){: w="690" }
 
 > **결론: 기대값으로는 같은 걸 학습한다. 랜덤 t 하나가 더 효율적이고, 고정된 10 개 t 는 오히려 손해다.**
 

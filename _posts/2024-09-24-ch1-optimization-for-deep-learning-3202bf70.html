@@ -56,7 +56,7 @@ y: (단위: 시)<br />
 이때, 강력한 해결책이 바로,<br />
 Deep Learning<br />
 정확히 말하면, 딥러닝은<br />
-<img alt="Ch1. Optimization for Deep Learning" src="./images/img-001.png" /><br />
+<img width="550" alt="Ch1. Optimization for Deep Learning" src="./images/img-001.png" /><br />
 이렇게, 최소의 해(min)을<br />
 찾는 것을<br />
 가장 잘한다.<br />
@@ -74,22 +74,22 @@ Deep Learning<br />
 딥러닝을 사용하기 좋은 것이다.<br />
 이제, y=f(x) -&gt; min 값일때의 x<em>을 찾아내는 방법을 알아보자.<br />
 Gradient Decent Method<br />
-<img alt="Ch1. Optimization for Deep Learning" src="./images/img-002.png" /><br />
+<img width="860" alt="Ch1. Optimization for Deep Learning" src="./images/img-002.png" /><br />
 아주 간단하다,<br />
 x백터의, 그레이디언트 백터를 정의하고,<br />
-<img alt="Ch1. Optimization for Deep Learning" src="./images/img-003.png" /><br />
+<img width="270" alt="Ch1. Optimization for Deep Learning" src="./images/img-003.png" /><br />
 연속, 미분가능한 f에서<br />
 최적의 point는<br />
 기울기 = 0 인 지점일 것이다.<br />
 (unconstrained op 는 x에 제약 조건이 없는 것이다)<br />
 (e.g) x&gt;=0 조건이 있으면, constrained Op<br />
-<img alt="Ch1. Optimization for Deep Learning" src="./images/img-004.png" /><br />
+<img width="860" alt="Ch1. Optimization for Deep Learning" src="./images/img-004.png" /><br />
 그렇다면, x0에서 시작하고,<br />
 기울기에 alpha(step size)를 곱한 값만큼<br />
 x를 움직이는 것이다.<br />
 이 과정을 f'(x) = 0인 순간까지 진행하여<br />
 최적의 x</em>를 찾아내는 것이다<br />
-<img alt="Ch1. Optimization for Deep Learning" src="./images/img-005.png" /><br />
+<img width="720" alt="Ch1. Optimization for Deep Learning" src="./images/img-005.png" /><br />
 <img alt="Ch1. Optimization for Deep Learning" src="./images/img-006.png" /><br />
 보통 이렇게, x가 다차원인 경우가 많다.<br />
 x=(x1,x2,x3,...xn)<br />
@@ -102,12 +102,12 @@ Gradient Decent방법을 사용하면<br />
 alpha가 클수록, x 값이 급격하게 변화함을 알 수 있다.<br />
 따라서, step size 가 너무 작으면, 연산시간이 오래걸리고,<br />
 너무 크게 되면 가운데 사진처럼 overshoot 현상이 일어난다.<br />
-<img alt="Ch1. Optimization for Deep Learning" src="./images/img-008.png" /><br />
+<img width="860" alt="Ch1. Optimization for Deep Learning" src="./images/img-008.png" /><br />
 여기서, 하지만 한가지 짚고 넘어가야할 부분,<br />
 Gradient decent방법이<br />
 Convex인 경우는<br />
 local min = global min이지만,<br />
-<img alt="Ch1. Optimization for Deep Learning" src="./images/img-009.png" /><br />
+<img width="720" alt="Ch1. Optimization for Deep Learning" src="./images/img-009.png" /><br />
 Non-convex같은 경우는<br />
 local min != global min일 수 있다.<br />
 즉, 시작지점이 어디냐에 따라서, min값이 달라지게 된다는 것이다.<br />
