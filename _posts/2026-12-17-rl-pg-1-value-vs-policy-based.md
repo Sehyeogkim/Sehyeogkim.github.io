@@ -204,7 +204,7 @@ action = distribution.sample().item()
 
 ---
 
-정책을 직접 학습하면서, `그 정책의 개선을 돕는 가치 함수`도 함께 학습할 수 있다. 이것이 `Actor-Critic` 구조이다. (Q or V network와 policy를 같이 학습하는 것이고, 이게 현재 physical intelligence pi1.0 의 모델의 구조이다. [π1: Expanding the Horizon of Physical Autonomy](https://www.pi.website/blog/pi1))
+정책을 직접 학습하면서, `그 정책의 개선을 돕는 가치 함수`도 함께 학습할 수 있다. 이것이 `Actor-Critic` 구조이다. (Q or V network와 policy를 같이 학습하는 것이고, physical intelligence의 π\*0.6 모델도 이거랑 비슷한 구조이다. Value function이 Critic 역할을 해준다. [π\*0.6: a VLA That Learns From Experience](https://arxiv.org/abs/2511.14759))
 
 ![](images/img-004.png){: w="681" }
 
