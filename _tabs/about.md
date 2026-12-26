@@ -10,9 +10,11 @@ order: 6
 
 Hi, I'm Sehyeog Kim. You can call me Jeff.
 
-This blog is where I keep my study notes. I started in March 2024 with gas dynamics and fluid mechanics, then moved through solid mechanics, simulation and linear algebra. These days I write mostly about robotics: vision-language-action (VLA) models, world models and reinforcement learning.
+I want to understand how the world works right now, and where today's technology really stands. What interests me most is the place where the real and digital worlds meet, especially sim-to-real for robots: getting something that works in simulation to work on a real machine.
 
-What I want to work out is how to bring physics into these models accurately. Most notes are in Korean, with the technical terms in English.
+I came to this from the simulation side. I started this blog in March 2024 with gas dynamics and fluid mechanics, then moved through solid mechanics, simulation and linear algebra. These days I write mostly about robotics: vision-language-action (VLA) models, world models and reinforcement learning. The question I keep coming back to is how to get these models to respect real physics.
+
+This is where I keep my study notes as I work through all that. Most are in Korean, with the technical terms in English.
 
 ## Finding your way around
 

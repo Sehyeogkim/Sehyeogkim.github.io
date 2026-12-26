@@ -80,6 +80,7 @@ main.wrap { flex: 1; padding-bottom: 3rem; }
 .pager .off { opacity: .45; }
 .hero { padding: 2.2rem 0 1.6rem; border-bottom: 1px solid var(--border); }
 .hero h1 { font-size: 2.6rem; font-weight: 700; line-height: 1.25; margin-bottom: 1rem; }
+.hero p + p { margin-top: 1rem; }
 .hero p a:not(.icon-btn) { text-decoration: underline dashed; text-underline-offset: 4px; }
 .hero-social { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; margin-top: 1rem; }
 .home-section { padding-top: 2.2rem; }
