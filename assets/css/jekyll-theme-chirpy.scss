@@ -7,7 +7,7 @@
   color-scheme: light;
   --bg: #fdfdfd; --fg: #282728; --accent: #006cac; --muted: #e6e6e6; --muted-fg: #6b7280; --border: #ece9e9;
   --code-bg: #f4f4f5; --hl-c: #6b7280; --hl-k: #a626a4; --hl-s: #2f7a34; --hl-n: #986801; --hl-f: #2456c7;
-  --g-engineering: #257de0; --g-ai: #00b894; --g-robotics: #f47230;
+  --g-engineering: #0e53be; --g-math: #bf7cf4; --g-bio: #960157; --g-ai: #20ad91; --g-robotics: #eb6a13;
   --nc-gray: #f1f1ef; --nc-brown: #f4eeee; --nc-orange: #fbecdd; --nc-yellow: #fbf3db; --nc-green: #edf3ec;
   --nc-blue: #e7f3f8; --nc-purple: #f6f3f9; --nc-pink: #faf1f5; --nc-red: #fdebec;
 }
@@ -15,7 +15,7 @@
   color-scheme: dark;
   --bg: #212737; --fg: #eaedf3; --accent: #ff8534; --muted: #343f60; --muted-fg: #afb9ca; --border: #3b4664;
   --code-bg: #1a2030; --hl-c: #8b96ab; --hl-k: #d9a0f5; --hl-s: #9ad69a; --hl-n: #f0b775; --hl-f: #8ab8ff;
-  --g-engineering: #338ced; --g-ai: #00a888; --g-robotics: #e76624;
+  --g-engineering: #3aa5f4; --g-math: #8d54cb; --g-bio: #f066a3; --g-ai: #58b741; --g-robotics: #aa6122;
   --nc-gray: #2c3345; --nc-brown: #453a3c; --nc-orange: #4d3b33; --nc-yellow: #494232; --nc-green: #2b4340;
   --nc-blue: #25435a; --nc-purple: #3c3a58; --nc-pink: #4a3549; --nc-red: #4d343c;
 }
@@ -190,18 +190,18 @@ mark { background: color-mix(in srgb, var(--accent) 25%, transparent); color: in
 .kg-stage svg { display: block; width: 100%; overflow: visible; font-family: inherit; }
 .kg-edge { fill: none; stroke: var(--muted-fg); stroke-opacity: .38; stroke-width: 1.2; transition: opacity .25s, stroke-opacity .25s; }
 .kg-edge.on { stroke: var(--fg); stroke-opacity: .9; stroke-width: 2; }
-.kg-dot { stroke: var(--bg); stroke-width: 1.2; cursor: pointer; transition: transform .6s ease, opacity .25s; }
-.kg-dot:hover, .kg-dot.hit { stroke: var(--fg); stroke-width: 2; }
-.kg-base { fill: var(--bg); }
+.kg-ball { stroke: var(--bg); stroke-width: 1.5; transition: r .35s ease; }
+.kg-topic:hover .kg-ball:not(.kg-dot), .kg-topic.sel .kg-ball:not(.kg-dot), .kg-topic .kg-dot:hover { stroke: var(--fg); stroke-width: 2; }
+.kg-topic .kg-dot { stroke-width: 1; }
+.kg-topic .kg-ball.hit { stroke: var(--fg); stroke-width: 3; }
 .kg-note { margin-top: .5rem; color: var(--muted-fg); font-size: .85rem; }
-.kg-halo { fill-opacity: .1; stroke-opacity: .55; stroke-width: 1.2; }
 .kg-topic { cursor: pointer; transition: opacity .25s; }
-.kg-topic text { fill: var(--fg); font-weight: 500; paint-order: stroke; stroke: var(--bg); stroke-width: 4px; stroke-linejoin: round; }
+.kg-topic text { transition: transform .35s ease; fill: var(--fg); font-weight: 500; paint-order: stroke; stroke: var(--bg); stroke-width: 4px; stroke-linejoin: round; }
 .kg-topic .kg-count { fill: var(--muted-fg); font-weight: 400; }
 .kg-topic:hover text, .kg-topic.sel text { text-decoration: underline; }
 .kg-topic:focus-visible { outline: none; } .kg-topic:focus-visible text { text-decoration: underline; }
 .dim { opacity: .13; } .gone { opacity: 0; pointer-events: none; }
-.kg-grid { stroke: var(--border); } .kg-year { fill: var(--muted-fg); }
+.kg-axis { stroke: var(--muted-fg); } .kg-grid { stroke: var(--border); } .kg-year { fill: var(--muted-fg); }
 .kg-tip { position: absolute; z-index: 3; max-width: 19rem; padding: .5rem .7rem; background: var(--bg); border: 1px solid var(--muted-fg); border-radius: 4px; font-size: .85rem; line-height: 1.45; pointer-events: none; }
 .kg-tip small { display: block; font-size: .78rem; }
 .kg-time { display: flex; align-items: center; gap: 1rem; margin-top: 1rem; padding: .8rem 0; border-block: 1px solid var(--border); }
@@ -224,7 +224,7 @@ mark { background: color-mix(in srgb, var(--accent) 25%, transparent); color: in
   .kg-cols { grid-template-columns: 1fr; }
   .kg-time { flex-wrap: wrap; } .kg-time output { min-width: 0; width: 100%; text-align: left; }
 }
-@media (prefers-reduced-motion: reduce) { .kg-dot, .kg-edge, .kg-topic { transition: none; } }
+@media (prefers-reduced-motion: reduce) { .kg-ball, .kg-edge, .kg-topic, .kg-topic text { transition: none; } }
 
 /* Line numbers sit close to the left edge of a code block. */
 .prose .rouge-table td { padding: 0; }

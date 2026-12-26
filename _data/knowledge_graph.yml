@@ -1,11 +1,17 @@
-# The map on /graphs/. Dots (posts) are added by themselves from each post's `topic`.
+# The map on /graphs/. Posts are counted by themselves from each post's `topic`.
 # When a new topic appears, give it an area here and link it to what it builds on.
-#   areas: the three colours. Topics not listed anywhere use their study_area.
+#   areas: the colours. Topics not listed anywhere use their study_area.
 #   links: from = the foundation, to = what builds on it, why = shown on the page.
 areas:
   - id: engineering
-    name: Engineering & Math
-    topics: [Engineering Mathematics, Thermodynamics, Heat transfer, Gas Dynamics, Fluid Mechanics, Viscous Flow, Computational Fluid Dynamics, Continuum Mechanics, Solid Mechanics, Finite Element Method, Computational Linear Algebra, Blood Flow and Metabolism, CardioVascular Diseases]
+    name: Mechanical Engineering
+    topics: [Thermodynamics, Heat transfer, Gas Dynamics, Fluid Mechanics, Viscous Flow, Computational Fluid Dynamics, Continuum Mechanics, Solid Mechanics, Finite Element Method]
+  - id: math
+    name: Math
+    topics: [Engineering Mathematics, Computational Linear Algebra]
+  - id: bio
+    name: Biomechanics
+    topics: [Blood Flow and Metabolism, CardioVascular Diseases]
   - id: ai
     name: AI
     topics: [Machine Learning, Deep learning, Sensitivity Analysis, Transformer, LLM, Agentic AI Theory, Claude, Game]
